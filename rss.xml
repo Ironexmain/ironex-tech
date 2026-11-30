@@ -5,7 +5,23 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Сколько стоят токарные работы и как меняется цена при заказе партии</title>
+      <link>https://ironex.tech/blog/tokarnye-raboty-stoimost-detali-i-partii.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/tokarnye-raboty-stoimost-detali-i-partii.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0300</pubDate>
+      <category>Экономика заказа</category>
+      <description>Из чего складывается стоимость токарных работ по чертежу: материал, наладка, время станка и контроль. Как сравнить расчёты и снизить цену партии.</description>
+    </item>
+    <item>
+      <title>Как подобрать твердосплавные пластины под задачу точения</title>
+      <link>https://ironex.tech/blog/kupit-tverdosplavnye-plastiny-dlya-tokarnoy-obrabotki.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/kupit-tverdosplavnye-plastiny-dlya-tokarnoy-obrabotki.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Как подобрать токарную пластину по материалу заготовки, державке и режимам. Проверка маркировки, сравнение предложений и данные для заявки поставщику.</description>
+    </item>
     <item>
       <title>Зона термического влияния: что происходит с металлом при резке и сварке</title>
       <link>https://ironex.tech/blog/zona-termicheskogo-vliyaniya-pri-rezke-i-svarke.html</link>
@@ -149,22 +165,6 @@
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0300</pubDate>
       <category>Чертежи и допуски</category>
       <description>Виды сварных швов, размеры и обозначения на чертеже. Что учесть при выборе стандарта и какие требования передать подрядчику для изготовления и приёмки.</description>
-    </item>
-    <item>
-      <title>Сварные конструкции и узлы: как их проектируют и изготавливают по чертежу</title>
-      <link>https://ironex.tech/blog/svarnye-konstruktsii-proektirovanie-proizvodstvo.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/svarnye-konstruktsii-proektirovanie-proizvodstvo.html</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Как проектируют и варят узлы по чертежу: способы сварки, ГОСТы, контроль шва, допуски сборки, сроки и из чего складывается цена.</description>
-    </item>
-    <item>
-      <title>Что входит в обрабатывающую промышленность и какое место в ней занимает металлообработка</title>
-      <link>https://ironex.tech/blog/obrabatyvayushchaya-promyshlennost.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/obrabatyvayushchaya-promyshlennost.html</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Какие отрасли входят в обрабатывающую промышленность, чем она отличается от добычи и строительства и куда относится изготовление деталей по чертежам.</description>
     </item>
   </channel>
 </rss>
