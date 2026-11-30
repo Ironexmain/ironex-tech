@@ -16,38 +16,84 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://ironex.tech/#org",
-      "name": "IRONEX",
-      "url": "https://ironex.tech",
-      "telephone": "+79934904024",
-      "email": "info@ironex.tech",
-      "description": "Контрактное производство металлических деталей по чертежам. Токарная и фрезерная обработка ЧПУ, лазерная резка, гибка, сварка, КИМ-контроль.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "RU"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
+        "@type": "Organization",
+        "@id": "https://ironex.tech#organization",
+        "name": "IRONEX",
+        "url": "https://ironex.tech",
         "telephone": "+79934904024",
-        "contactType": "customer service",
-        "availableLanguage": "Russian"
-      }
-    },
+        "email": "info@ironex.tech",
+        "description": "Контрактное производство металлических деталей по чертежам. Токарная и фрезерная обработка ЧПУ, лазерная резка, гибка, сварка, КИМ-контроль.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "RU",
+          "addressLocality": "Санкт-Петербург",
+          "postalCode": "195271",
+          "streetAddress": "Кондратьевский пр-кт, д. 66, корп. 1, литера А"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+79934904024",
+          "contactType": "customer service",
+          "availableLanguage": "Russian"
+        },
+        "legalName": "ООО «Айронекс»",
+        "alternateName": [
+          "Айронекс",
+          "IRONEX"
+        ],
+        "taxID": "7804719856",
+        "identifier": [
+          {
+            "@type": "PropertyValue",
+            "propertyID": "ОГРН",
+            "value": "1267800011247"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "КПП",
+            "value": "780401001"
+          }
+        ],
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ironex.tech/apple-touch-icon.png",
+          "width": 180,
+          "height": 180
+        },
+        "image": "https://ironex.tech/images/og.webp",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Россия"
+        },
+        "knowsAbout": [
+          "токарная обработка ЧПУ",
+          "фрезерная обработка ЧПУ",
+          "5-осевая обработка",
+          "лазерная резка металла",
+          "гибка листового металла",
+          "сварка MIG/TIG",
+          "порошковая покраска",
+          "КИМ-контроль",
+          "изготовление деталей по чертежам"
+        ],
+        "sameAs": [
+          "https://t.me/+79819470402"
+        ]
+      },
     {
       "@type": "WebSite",
-      "@id": "https://ironex.tech/#website",
+      "@id": "https://ironex.tech#website",
       "name": "IRONEX",
       "url": "https://ironex.tech",
-      "publisher": { "@id": "https://ironex.tech/#org" }
+      "publisher": { "@id": "https://ironex.tech#organization" }
     },
     {
       "@type": "WebPage",
       "url": "https://ironex.tech/",
       "name": "Изготовление деталей по чертежам — IRONEX",
       "description": "Изготовление металлических деталей по чертежам: токарка и фрезеровка ЧПУ, резка, гибка, сварка и КИМ-контроль. Расчёт цены и срока за 3 дня.",
-      "isPartOf": { "@id": "https://ironex.tech/#website" },
-      "publisher": { "@id": "https://ironex.tech/#org" },
+      "isPartOf": { "@id": "https://ironex.tech#website" },
+      "publisher": { "@id": "https://ironex.tech#organization" },
       "dateModified": "2026-09-10"
     }
   ]

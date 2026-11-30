@@ -33,11 +33,47 @@
 - Telegram: https://t.me/+79819470402
 - WhatsApp: https://wa.me/79819470402
 
-## Страницы сайта
+## Компания
 
-- Главная: https://ironex.tech/
-- Услуги: https://ironex.tech/uslugi.html
-- Оборудование: https://ironex.tech/oborudovanie.html
-- Цены: https://ironex.tech/ceny.html
-- Блог: https://ironex.tech/blog.html
-- Контакты: https://ironex.tech/kontakty.html
+- Юридическое лицо: ООО «Айронекс», ИНН 7804719856, ОГРН 1267800011247
+- Работаем по всей России, доставка транспортными компаниями
+- Реквизиты и контакты: https://ironex.tech/kontakty.html
+
+## Услуги
+
+- [Услуги металлообработки](https://ironex.tech/uslugi.html): весь цикл — резка, гибка, токарка, фрезеровка, сварка, покрытия, КИМ-контроль
+- [Токарные работы по чертежам](https://ironex.tech/tokarnaya.html): токарная обработка на станках ЧПУ, валы, втулки, фланцы, резьба
+- [Фрезерные работы до 5 осей](https://ironex.tech/frezerovka.html): корпуса, пластины, сложные поверхности
+- [Серийное производство деталей](https://ironex.tech/serijnoe-proizvodstvo-detalej.html): партии, повторные заказы, приёмка первой детали
+- [Оборудование](https://ironex.tech/oborudovanie.html): парк станков и рабочие зоны
+- [Цены на металлообработку](https://ironex.tech/ceny.html): из чего складывается цена детали и как получить расчёт
+
+## База знаний для конструкторов и закупщиков
+
+- [Блог — все материалы](https://ironex.tech/blog.html)
+- [Чертежи и допуски](https://ironex.tech/razdel/chertezhi-i-dopuski.html)
+- [Материалы](https://ironex.tech/razdel/materialy.html)
+- [Технологии](https://ironex.tech/razdel/tehnologii.html)
+- [Контроль качества](https://ironex.tech/razdel/kontrol-kachestva.html)
+- [Экономика заказа](https://ironex.tech/razdel/ekonomika-zakaza.html)
+- [Заказчику](https://ironex.tech/razdel/zakazchiku.html)
+- [Автор материалов — Антон Рябчиков, инженер](https://ironex.tech/avtor/anton-ryabchikov.html)
+
+## Самые читаемые материалы
+
+- [Фаска на чертеже: как обозначить](https://ironex.tech/blog/faska-na-chertezhe.html)
+- [Радиальное и торцевое биение: допуск и измерение](https://ironex.tech/blog/radialnoe-torcevoe-bienie-dopusk-izmerenie.html)
+- [Допуск соосности на чертеже](https://ironex.tech/blog/dopusk-soosnosti-na-chertezhe.html)
+- [Обозначение резьбы на чертеже](https://ironex.tech/blog/oboznachenie-rezby-na-chertezhe.html)
+- [Какое сверло под резьбу: таблица М3–М30](https://ironex.tech/blog/otverstie-pod-rezbu-tablica-sverl-metricheskaya-rezba.html)
+- [Посадки с зазором, переходные и с натягом](https://ironex.tech/blog/posadki-s-zazorom-perehodnye-natyagom-kak-vybrat.html)
+- [Деталировка: что входит в комплект чертежей](https://ironex.tech/blog/detalirovka-pered-proizvodstvom.html)
+- [Цементация стали: для каких деталей](https://ironex.tech/blog/cementaciya-stali-dlya-kakih-detalej.html)
+- [Предел текучести и предел прочности](https://ironex.tech/blog/predel-tekuchesti-i-predel-prochnosti.html)
+- [Как составить заявку на изготовление деталей](https://ironex.tech/blog/kak-podgotovit-zapros-na-raschet-izgotovleniya-detaley.html)
+- [От чего зависит цена детали по чертежу](https://ironex.tech/blog/ot-chego-zavisit-cena-metalloobrabotki-po-chertezhu.html)
+
+## Служебное
+
+- Карта сайта: https://ironex.tech/sitemap.xml
+- Лента новых материалов: https://ironex.tech/rss.xml
