@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как обрабатывают заготовки фрезерованием: от чертежа до готовой детали</title>
+      <link>https://ironex.tech/blog/frezernaya-obrabotka-zagotovok.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/frezernaya-obrabotka-zagotovok.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Какие поверхности получают фрезерованием, как выбирают станок, фрезу и режимы. Разбираем маршрут детали, ограничения геометрии и контроль по чертежу.</description>
+    </item>
+    <item>
+      <title>Что называют алюминиевой кислотой и насколько корректно это название</title>
+      <link>https://ironex.tech/blog/alyuminievaya-kislota.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/alyuminievaya-kislota.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Разбираем название «алюминиевая кислота», записи H3AlO3 и Al(OH)3, свойства алюминатов и причины, по которым этот термин не подходит для выбора реагента.</description>
+    </item>
+    <item>
+      <title>Что означает 925 проба и как выбрать серебро под свою задачу</title>
+      <link>https://ironex.tech/blog/925-proba-chto-eto-za-metall.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/925-proba-chto-eto-za-metall.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Что означает 925 проба, чем серебряный сплав отличается от покрытия и как проверить маркировку. Состав, применение, уход и расчёт стоимости металла.</description>
+    </item>
     <item>
       <title>Сколько стоят токарные работы и как меняется цена при заказе партии</title>
       <link>https://ironex.tech/blog/tokarnye-raboty-stoimost-detali-i-partii.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0300</pubDate>
       <category>Чертежи и допуски</category>
       <description>Какой допуск реально держит лазерная резка листа: ширина реза, конусность, отверстия у кромки, размеры через гиб. И что писать в чертеже.</description>
-    </item>
-    <item>
-      <title>Как строят технологический процесс токарной обработки детали по чертежу</title>
-      <link>https://ironex.tech/blog/tekhnologicheskiy-protsess-tokarnoy-obrabotki.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/tekhnologicheskiy-protsess-tokarnoy-obrabotki.html</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Этапы токарной обработки на примере ступенчатого вала: выбор заготовки, базирование, расчёт режимов, карта переходов и контроль по чертежу.</description>
-    </item>
-    <item>
-      <title>Технологичность конструкции: как спроектировать деталь, чтобы её выгодно фрезеровали</title>
-      <link>https://ironex.tech/blog/tehnologichnost-konstrukcii-detali-pod-frezerovku.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/tehnologichnost-konstrukcii-detali-pod-frezerovku.html</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Чертежи и допуски</category>
-      <description>Внутренние радиусы, карманы, стенки, отверстия, допуски: что в конструкции детали удорожает фрезеровку и как исправить это до заказа.</description>
-    </item>
-    <item>
-      <title>Сварные швы: как различать виды и задавать требования на чертеже</title>
-      <link>https://ironex.tech/blog/svarnye-shvy-vidy-oboznacheniya-gost.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/svarnye-shvy-vidy-oboznacheniya-gost.html</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Чертежи и допуски</category>
-      <description>Виды сварных швов, размеры и обозначения на чертеже. Что учесть при выборе стандарта и какие требования передать подрядчику для изготовления и приёмки.</description>
     </item>
   </channel>
 </rss>
