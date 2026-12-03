@@ -5,7 +5,23 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Что такое дегазация металла и как она влияет на детали</title>
+      <link>https://ironex.tech/blog/degazatsiya-eto-udalenie-gazov-iz-metalla.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/degazatsiya-eto-udalenie-gazov-iz-metalla.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Как водород попадает в алюминиевый расплав, чем дегазация отличается от фильтрации и что указать в заявке, если важны поры и герметичность.</description>
+    </item>
+    <item>
+      <title>Сталь AISI 316L: как состав и свойства влияют на изготовление детали</title>
+      <link>https://ironex.tech/blog/aisi-316l-sostav-svoystva-obrabotka.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/aisi-316l-sostav-svoystva-obrabotka.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Состав, аналоги и свойства AISI 316L: что проверить в сертификате, как учитывать наклёп при обработке и сохранить коррозионную стойкость детали.</description>
+    </item>
     <item>
       <title>Как обрабатывают заготовки фрезерованием: от чертежа до готовой детали</title>
       <link>https://ironex.tech/blog/frezernaya-obrabotka-zagotovok.html</link>
@@ -149,22 +165,6 @@
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Вытяжные, забивные, резьбовые и структурные заклёпки: чем отличаются, как подобрать диаметр и длину под пакет и избежать гальванической коррозии.</description>
-    </item>
-    <item>
-      <title>Твёрдость HRC и HB: как записать требование на чертеже и как её проверяют</title>
-      <link>https://ironex.tech/blog/tverdost-hrc-hb-kak-ukazat-na-chertezhe.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/tverdost-hrc-hb-kak-ukazat-na-chertezhe.html</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Контроль качества</category>
-      <description>Как записать твёрдость HRC или HB на чертеже: диапазон, шкала, зона. Как её проверяют у исполнителя и что просить в протоколе.</description>
-    </item>
-    <item>
-      <title>Точность лазерной резки: какие допуски реально держит лист и от чего они зависят</title>
-      <link>https://ironex.tech/blog/tochnost-lazernoj-rezki-dopuski-lista.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/tochnost-lazernoj-rezki-dopuski-lista.html</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Чертежи и допуски</category>
-      <description>Какой допуск реально держит лазерная резка листа: ширина реза, конусность, отверстия у кромки, размеры через гиб. И что писать в чертеже.</description>
     </item>
   </channel>
 </rss>
