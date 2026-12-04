@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Инкрементальный — это: значение, примеры в ЧПУ и технике</title>
+  <meta name="description" content="Инкрементальный — связанный с приращением. На примерах ЧПУ и энкодеров разбираем смещение от текущей точки и отличие от абсолютного отсчёта." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/inkrementalnyy-eto.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/inkrementalnyy-eto.html#article",
+      "headline": "Что означает «инкрементальный» и как понимать этот термин в работе станка",
+      "description": "Инкрементальный — связанный с приращением. На примерах ЧПУ и энкодеров разбираем смещение от текущей точки и отличие от абсолютного отсчёта.",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/inkrementalnyy-eto.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/inkrementalnyy-eto-cover.webp",
+      "articleSection": "Заказчику",
+      "keywords": [
+        "инкрементальный это",
+        "инкрементальные координаты",
+        "режим G91",
+        "инкрементальный энкодер"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Что означает «инкрементальный» и как понимать этот термин в работе станка"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чем инкрементальная координата отличается от абсолютной?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Абсолютная координата называет точку относительно установленного начала. Инкрементальная называет смещение от текущего положения. В примере X100 в режиме G90 означает прийти в координату X100 мм. X20 в режиме G91 при старте с X80 мм означает пройти 20 мм в положительном направлении и попасть в ту же точку."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как в G91 перейти от X80 мм к X100 мм?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В кадр ставят смещение X20. Это 20 мм в плюс от текущего положения. Конечная точка совпадает с абсолютной координатой X100, в записи при этом стоит шаг, а не адрес назначения."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что будет, если не вернуть G90 после G91?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Режим остаётся прежним, пока его не переключат. Следующие координаты система примет за смещения от текущей точки. Инструмент уйдёт в позицию, отличную от той, которую автор программы считал абсолютной."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Зачем нужна опорная точка инкрементальному энкодеру после включения станка?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Положение считают по импульсам от известной опоры. После отключения питания и перезапуска исходное положение ищут заново, до продолжения работы. Поиск может остановить цикл и потребовать дополнительные устройства, например концевые выключатели."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Когда уместен абсолютный энкодер вместо инкрементального?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Абсолютный энкодер сообщает положение сразу при включении и обходится без референсного перемещения. Инкрементальный обычно проще и дешевле, если цикл допускает привязку к опоре: ему достаточно формировать импульсы. При сильной вибрации и сильных электромагнитных помехах у инкрементального датчика учитывают риск электрических помех и ухудшения сигнала."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Координата или смещение: что означает «инкрементальный»" />
+  <meta property="og:description" content="Инкрементальный — связанный с приращением. На примерах ЧПУ и энкодеров разбираем смещение от текущей точки и отличие от абсолютного отсчёта." />
+  <meta property="og:url" content="https://ironex.tech/blog/inkrementalnyy-eto.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/inkrementalnyy-eto-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta property="article:modified_time" content="2026-12-04" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Координата или смещение: что означает «инкрементальный»" />
+  <meta name="twitter:description" content="Инкрементальный — связанный с приращением. На примерах ЧПУ и энкодеров разбираем смещение от текущей точки и отличие от абсолютного отсчёта." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/inkrementalnyy-eto-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что означает «инкрементальный» и как понимать этот термин в работе станка">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Что означает «инкрементальный» и как понимать этот термин в работе станка</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#inkrementalnyy-svyazannyy-s-prirascheniem">Инкрементальный — связанный с приращением</a></li>
+<li><a href="#chem-inkrementalnyy-otschet-otlichaetsya-ot-absolyutnogo">Чем инкрементальный отсчёт отличается от абсолютного</a></li>
+<li><a href="#kak-inkrementalnye-koordinaty-rabotayut-v-chpu-g90-i-g91">Как инкрементальные координаты работают в ЧПУ: G90 и G91</a></li>
+<li><a href="#kogda-otnositelnye-peremescheniya-uproschayut-programmu">Когда относительные перемещения упрощают программу</a></li>
+<li><a href="#pochemu-vazhno-yavno-zadavat-i-proveryat-rezhim-koordinat">Почему важно явно задавать и проверять режим координат</a></li>
+<li><a href="#chto-izmeryaet-inkrementalnyy-enkoder">Что измеряет инкрементальный энкодер</a></li>
+<li><a href="#chto-uchityvat-pri-zapuske-oborudovaniya-i-vybore-enkodera">Что учитывать при запуске оборудования и выборе энкодера</a></li>
+<li><a href="#kakie-oshibki-i-usloviya-meshayut-pravilno-uchityvat-prirasc">Какие ошибки и условия мешают правильно учитывать приращения</a></li>
+<li><a href="#kak-ponyat-termin-v-drugom-kontekste-i-sformulirovat-zadachu">Как понять термин в другом контексте и сформулировать задачу</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что означает «инкрементальный» и как понимать этот термин в работе станка">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Что означает «инкрементальный» и как понимать этот термин в работе станка</h1>
+        <p class="lede">Инкрементальный — связанный с приращением. На примерах ЧПУ и энкодеров разбираем смещение от текущей точки и отличие от абсолютного отсчёта.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Заказчику</span>
+            <time datetime="2026-12-04">Опубликовано 4 декабря 2026</time>
+
+            <span>10 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/inkrementalnyy-eto-cover.webp" alt="Что означает «инкрементальный» и как понимать этот термин в работе станка" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+<p class="prose__lede">Инкрементальный — связанный с приращением, то есть с изменением относительно уже известного состояния. В программе ЧПУ такая координата задаёт смещение инструмента от текущего положения. Дальше разобрано, как читать это смещение в режимах станка и в сигнале энкодера и чем оно отличается от абсолютного отсчёта.</p>
+<h2 id="inkrementalnyy-svyazannyy-s-prirascheniem">Инкрементальный — связанный с приращением</h2>
+<p>Инкремент — приращение, изменение относительно выбранного состояния. Слово «инкрементальный» значит, что запись задаёт именно это изменение. Чтобы прочитать термин в документе, найдите две вещи: что меняется и с каким состоянием сравнивают результат. Для координат станка это положение инструмента и точка отсчёта.</p>
+<p>В инженерной речи близкая замена — «относительный». Инкрементальная координата сообщает, куда сместиться от текущей позиции. Замену сверяют с предметом фразы: в соседнем абзаце «относительный» может указывать уже на другой показатель.</p>
+<p>Приращение может идти в любую сторону оси.</p>
+<p>Величину, направление и единицы указывают отдельно. Скорость изменения и размер шага задают своими числами. Принцип отсчёта из термина уже ясен, а конкретный переход собирают из этих чисел.</p>
+<blockquote><p>Инкремент описывает изменение относительно выбранного состояния. Для чтения термина нужны само изменение и начало отсчёта.</p></blockquote>
+<div class="cta ui" data-cta="inline" id="cta">
+<div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+<div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+<a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что означает «инкрементальный» и как понимать этот термин в работе станка">Прислать чертёж на почту</a>
+</div>
+<h2 id="chem-inkrementalnyy-otschet-otlichaetsya-ot-absolyutnogo">Чем инкрементальный отсчёт отличается от абсолютного</h2>
+<p><img alt="Внутренняя часть настольного фрезерного станка с ЧПУ Roland DG monoFab SRM-20" decoding="async" height="750" loading="lazy" src="/images/blog/inkrementalnyy-eto-1.webp" width="1000"/></p>
+<p><em>Настольный фрезерный станок Roland DG monoFab SRM-20 на выставке 3D Printshow 2014 в Лондоне. Фото: <a href="https://commons.wikimedia.org/wiki/File:3D_Printshow_2014_London_-_Roland_DG_monoFab_SRM-20_Desktop_CNC_milling_machine_%28inside%29_%2815150501402%29.jpg" rel="nofollow noopener" target="_blank">Creative Tools from Halmstad, Sweden</a> · <a href="https://creativecommons.org/licenses/by/2.0" rel="nofollow noopener" target="_blank">CC BY 2.0</a></em></p>
+<p>Абсолютный и инкрементальный отсчёты задают положение инструмента разными способами. Абсолютная запись указывает конечную позицию относительно установленного начала координат. Инкрементальная запись указывает величину перехода от уже достигнутой точки. Пока неизвестно, откуда ведут отсчёт, одинаковые числа описывают разные перемещения и путают проверку программы.</p>
+<table><thead><tr><th>Термин</th><th>На какой вопрос отвечает</th><th>Простой пример</th><th>Что нужно заранее</th></tr></thead><tbody><tr><td>Инкрементальный отсчёт</td><td>На сколько сместиться?</td><td>Шаг от текущей точки</td><td>Известная текущая позиция</td></tr><tr><td>Абсолютный отсчёт</td><td>В какую координату прийти?</td><td>Положение от установленного начала</td><td>Заданная система координат</td></tr></tbody></table>
+<p>Точность детали и удобство обработки оценивают отдельными условиями, рядом со способом записи.</p>
+<h2 id="kak-inkrementalnye-koordinaty-rabotayut-v-chpu-g90-i-g91">Как инкрементальные координаты работают в ЧПУ: G90 и G91</h2>
+<p>В примере GCodeTutor с осью X режим G90 задаёт абсолютные координаты, а G91 — инкрементальные. Инструмент стоит в точке A на X80 мм и должен прийти в точку B на X100 мм. В G90 для этого пишут X100, координату назначения. В G91 пишут X20: 20 мм от текущего положения в положительном направлении оси.</p>
+<p>Конечная точка в обоих кадрах одна. X100 называет место, X20 — шаг до него от опоры X80.</p>
+<table><thead><tr><th>Начальное положение</th><th>Режим</th><th>Записанное значение X</th><th>Как понимать запись</th><th>Конечное положение</th></tr></thead><tbody><tr><td>X80 мм</td><td>G90</td><td>X100</td><td>Прийти в координату X100 мм</td><td>X100 мм</td></tr><tr><td>X80 мм</td><td>G91</td><td>X20</td><td>Сместиться на 20 мм в положительном направлении</td><td>X100 мм</td></tr></tbody></table>
+<blockquote><p><strong>Факт.</strong> Для перехода от X80 мм к X100 мм в режиме G91 задают положительное смещение X20 — на 20 мм.</p></blockquote>
+<p>В этом переходе направление положительное: ось проходит 20 мм в плюс. Единицы примера — миллиметры, и соседние кадры держат ту же единицу.</p>
+<p>Между участками программа может сменить G90 на G91.</p>
+<p>Перед чтением кадра смотрят, какой режим уже действует. Таблица поясняет смысл двух чисел. Подачи, коррекции и полный набор команд сверяют с руководством конкретной системы ЧПУ.</p>
+<h2 id="kogda-otnositelnye-peremescheniya-uproschayut-programmu">Когда относительные перемещения упрощают программу</h2>
+<p><img alt="Панель управления ЧПУ Güttinger Gipsy-400" decoding="async" height="1129" loading="lazy" src="/images/blog/inkrementalnyy-eto-2.webp" width="1000"/></p>
+<p><em>Панель Güttinger Gipsy-400 для управления станком с ЧПУ. Фото: <a href="https://commons.wikimedia.org/wiki/File:G%C3%BCttinger_CNC_Gipsy-400.jpg" rel="nofollow noopener" target="_blank">BBCLCD</a> · <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></em></p>
+<p>Относительные перемещения удобны для равномерного шага и повторяющихся элементов. После выхода в очередную точку следующую задают тем же смещением от неё. Программист описывает повтор шага один раз. Ряд элементов через равные промежутки читается по этому повтору, без нового перечня абсолютных координат на каждый переход.</p>
+<p>Инструмент доходит до первого элемента ряда и дальше шагает к соседу тем же смещением. Опорой следующего перехода становится позиция, которую только что достигли.</p>
+<p>Геометрия ряда видна и без выноски каждого размера.</p>
+<p>Машинное время задают маршрут и режимы резания. Цену заказа собирают из чертежа, материала и технологии. Допуски размеров остаются требованиями чертежа при любом режиме координат.</p>
+<p>Заказчику полезно передать геометрию, материал и требования контроля. Способ программирования технолог выбирает под конкретный станок. Пазы, плоскости и повторяющиеся элементы на детали можно сопоставить с услугой <a href="/frezerovka.html">фрезерных работ по металлу</a>.</p>
+<h2 id="pochemu-vazhno-yavno-zadavat-i-proveryat-rezhim-koordinat">Почему важно явно задавать и проверять режим координат</h2>
+<p>G90 и G91 сохраняют действие, пока режим не переключат. Пропущенный возврат из G91 меняет смысл следующих координат. Число, задуманное как положение от установленного начала, система читает как смещение от текущей точки. Инструмент приходит в другую позицию, хотя цифры в кадре набраны без опечатки.</p>
+<p>Сбой сидит в толковании кадра.</p>
+<p>В примере GCodeTutor первую заданную точку достигают в G90: положение шпинделя в этот момент неизвестно. После выхода в точку включают G91 и продолжают относительными перемещениями. Так отделяют подход к началу участка от повторов внутри него.</p>
+<p>Потерянный машинный отсчёт восстанавливают привязкой станка.</p>
+<p>Кадр G90 задаёт координату в программе и процедуру поиска нуля не заменяет. Сначала проверяют, известно ли положение и какая система координат активна. Затем смотрят режим на входе в участок, места переключения и режим на выходе. Траекторию сверяют по руководству конкретной системы ЧПУ.</p>
+<blockquote><p>Одинаковая запись X задаёт разные перемещения в G90 и G91. Активный режим входит в смысл команды.</p></blockquote>
+<p>Стык двух фрагментов программы проверяют отдельно. Новый участок наследует режим, который оставил предыдущий.</p>
+<h2 id="chto-izmeryaet-inkrementalnyy-enkoder">Что измеряет инкрементальный энкодер</h2>
+<p>Инкрементальный энкодер — датчик обратной связи по положению. Положение получают, считая импульсы от известной опорной точки. Инкремент в этом случае — порция зарегистрированного движения. Без заданного начала отсчёта суммарные импульсы ещё не показывают положение узла относительно нужной опоры, поэтому способ установить опору предусматривают заранее.</p>
+<p>Движение узла порождает импульсы. Система считает их и получает изменение положения относительно привязки.</p>
+<p>Датчик сообщает о движении, программа это движение задаёт.</p>
+<p>Тип обратной связи и режим кадров стоят на разных уровнях управления. Абсолютный кадр G90 описывает точку в программе. Режим кадра выбирают отдельно от типа датчика.</p>
+<p>В разговоре о датчике сразу называют величину и опору отсчёта.</p>
+<blockquote><p>G91 задаёт относительное перемещение в программе. Инкрементальный энкодер помогает системе учитывать движение относительно установленной опоры.</p></blockquote>
+<h2 id="chto-uchityvat-pri-zapuske-oborudovaniya-i-vybore-enkodera">Что учитывать при запуске оборудования и выборе энкодера</h2>
+<p>После отключения питания и нового запуска система с инкрементальным энкодером должна снова найти исходное положение, прежде чем продолжить работу. Поиск может вызвать простой. Иногда для него нужны дополнительные устройства, например концевые выключатели. Это часть рабочего цикла, и время привязки учитывают заранее.</p>
+<p>Timken описывает абсолютный энкодер так: точное положение приходит сразу при включении, без референсного перемещения. Это критерий, если в цикле недопустим поиск нуля на старте. Порядок остальной наладки берут из документации конкретного станка.</p>
+<table><thead><tr><th>Критерий</th><th>Инкрементальный энкодер</th><th>Абсолютный энкодер</th></tr></thead><tbody><tr><td>Определение положения</td><td>Подсчёт импульсов от известной опоры</td><td>Точное положение сразу при включении</td></tr><tr><td>После перезапуска</td><td>Нужен поиск исходного положения</td><td>Референсное перемещение не требуется</td></tr><tr><td>Рабочий цикл</td><td>Время привязки учитывают в цикле</td><td>Положение доступно в момент включения</td></tr><tr><td>Устройство и цена</td><td>Проще схема, обычно дешевле</td><td>Обычно дороже при более сложной схеме</td></tr></tbody></table>
+<p>По данным Timken, инкрементальный датчик формирует импульсы и обходится без хранения координаты. Схема проще, поэтому цена обычно ниже, чем у абсолютного. К цене датчика добавляют устройства привязки и время поиска нуля.</p>
+<p>Долю экономии для конкретного станка считают отдельно.</p>
+<blockquote><p><strong>Мнение.</strong> Если цикл допускает восстановление привязки, инкрементальный энкодер стоит включить в сравнение. Если положение нужно сразу при включении, сравнение начинают с абсолютного датчика.</p></blockquote>
+<h2 id="kakie-oshibki-i-usloviya-meshayut-pravilno-uchityvat-prirasc">Какие ошибки и условия мешают правильно учитывать приращения</h2>
+<p>Три разных сбоя по-разному уводят фактическое положение от расчётного. Неверный режим координат заставляет систему прочитать верное число как другое перемещение. Неверная привязка оставляет режим прежним и сдвигает ноль на чужую опору. Испорченный сигнал энкодера искажает сведения о движении, поэтому цепочку смотрят от кадра программы до замера детали.</p>
+<p>Timken указывает на восприимчивость инкрементальных энкодеров к электрическим помехам и к ухудшению сигнала. Риск относят к средам с сильной вибрацией и с высокими электромагнитными помехами. Потерю импульсов в конкретном случае подтверждают проверкой сигнала.</p>
+<p>Исполнение датчика, крепление и соединения сверяют с документацией изготовителя.</p>
+<p>Практическая сверка по пунктам:</p>
+<ul><li><strong>Режим координат.</strong> Числа X читают по активному G90 или G91, траектория совпадает с заданием.</li><li><strong>Точка отсчёта.</strong> Система держит предусмотренную опору, рабочая привязка совпадает с наладкой.</li><li><strong>Восстановление положения.</strong> После потери отсчёта выполнена привязка, предусмотренная изготовителем станка.</li><li><strong>Сигнал датчика.</strong> Исполнение, монтаж и соединения проверены для условий эксплуатации.</li><li><strong>Замер детали.</strong> Результат измерения сопоставлен с размерами и допусками чертежа.</li></ul>
+<p>Величину расхождения показывает замер детали.</p>
+<p>Схему защиты от помех выбирают по документации конкретной модели. Для разбора сохраняют активный режим, состояние привязки и момент появления отклонения.</p>
+<h2 id="kak-ponyat-termin-v-drugom-kontekste-i-sformulirovat-zadachu">Как понять термин в другом контексте и сформулировать задачу</h2>
+<p>За пределами конкретного кадра станка термин читают тем же приёмом. Сначала находят, какая величина меняется. Затем фиксируют состояние, с которым эту величину сравнивают. В другую задачу переносят только идею приращения и уточняют величину с опорой, если документ их не назвал.</p>
+<p>Для изготовления детали передают чертёж, материал и требования контроля. Единицы размеров согласуют до расчёта маршрута. При сверке записи миллиметров и сантиметров пригодится памятка <a href="/blog/15-mm-skolko-sm.html">как перевести миллиметры в сантиметры</a>.</p>
+<p>Если обсуждают управляющую программу или доработку оборудования, к комплекту добавляют модель системы ЧПУ. Рядом указывают способ отсчёта координат и порядок восстановления положения после выключения.</p>
+<p>Если планируете изготовление детали, пришлите чертёж с материалом и требованиями контроля — по ним можно предметно обсудить <a href="/blog/tokarnaya-ili-frezernaya-obrabotka-kak-vybrat-marshrut.html">маршрут обработки</a> и состав заказа.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq">
+<details open="">
+<summary>Чем инкрементальная координата отличается от абсолютной?</summary>
+<div class="faq__a"><p>Абсолютная координата называет точку относительно установленного начала. Инкрементальная называет смещение от текущего положения. В примере X100 в режиме G90 означает прийти в координату X100 мм. X20 в режиме G91 при старте с X80 мм означает пройти 20 мм в положительном направлении и попасть в ту же точку.</p></div>
+</details>
+<details>
+<summary>Как в G91 перейти от X80 мм к X100 мм?</summary>
+<div class="faq__a"><p>В кадр ставят смещение X20. Это 20 мм в плюс от текущего положения. Конечная точка совпадает с абсолютной координатой X100, в записи при этом стоит шаг, а не адрес назначения.</p></div>
+</details>
+<details>
+<summary>Что будет, если не вернуть G90 после G91?</summary>
+<div class="faq__a"><p>Режим остаётся прежним, пока его не переключат. Следующие координаты система примет за смещения от текущей точки. Инструмент уйдёт в позицию, отличную от той, которую автор программы считал абсолютной.</p></div>
+</details>
+<details>
+<summary>Зачем нужна опорная точка инкрементальному энкодеру после включения станка?</summary>
+<div class="faq__a"><p>Положение считают по импульсам от известной опоры. После отключения питания и перезапуска исходное положение ищут заново, до продолжения работы. Поиск может остановить цикл и потребовать дополнительные устройства, например концевые выключатели.</p></div>
+</details>
+<details>
+<summary>Когда уместен абсолютный энкодер вместо инкрементального?</summary>
+<div class="faq__a"><p>Абсолютный энкодер сообщает положение сразу при включении и обходится без референсного перемещения. Инкрементальный обычно проще и дешевле, если цикл допускает привязку к опоре: ему достаточно формировать импульсы. При сильной вибрации и сильных электромагнитных помехах у инкрементального датчика учитывают риск электрических помех и ухудшения сигнала.</p></div>
+</details>
+</div>
+<h2 id="istochniki">Источники</h2>
+<ul class="sources">
+<li><a href="https://gcodetutor.com/gcode-tutorial/g90-g91-gcode.html" rel="noopener" target="_blank">G90 and G91 G-code</a> — GCodeTutor. Переход от X80 мм к X100 мм смещением 20 мм в плюс, первый выход в G90 при неизвестном положении шпинделя, сохранение режима до смены.</li>
+<li><a href="https://www.timkenencoders.com/incremental-vs-absolute-position-encoders" rel="noopener" target="_blank">Incremental vs Absolute Position Encoders</a> — Timken Encoders. Подсчёт импульсов от известной опоры, привязка после перезапуска с возможным простоем и концевыми выключателями, чувствительность к помехам, более простая схема и обычно меньшая цена, старт абсолютного датчика без референсного хода.</li>
+</ul>
+</article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/ekvivalent-eto.html">
+            <img src="/images/blog/ekvivalent-eto-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Заказчику</span>
+              <span class="mat-card__title">Что означает «эквивалент» и когда равноценность допускает замену</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/minimalnyy-zakaz-metalloobrabotka-odna-detal.html">
+            <img src="/images/blog/minimalnyy-zakaz-metalloobrabotka-odna-detal-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Заказчику</span>
+              <span class="mat-card__title">Минимальный заказ в металлообработке: можно ли заказать одну деталь и от чего зависит порог</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/rezbofrezerovanie-ili-metchik-vnutrennyaya-rezba.html">
+            <img src="/images/blog/rezbofrezerovanie-ili-metchik-vnutrennyaya-rezba-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Резьбофрезерование или метчик: чем нарезать внутреннюю резьбу в вашей детали</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что означает «инкрементальный» и как понимать этот термин в работе станка">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>

@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Что означает «инкрементальный» и как понимать этот термин в работе станка</title>
+      <link>https://ironex.tech/blog/inkrementalnyy-eto.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/inkrementalnyy-eto.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Инкрементальный — связанный с приращением. На примерах ЧПУ и энкодеров разбираем смещение от текущей точки и отличие от абсолютного отсчёта.</description>
+    </item>
+    <item>
+      <title>Как определить длину и ширину детали по видам и размерным линиям</title>
+      <link>https://ironex.tech/blog/dlina-i-shirina-kak-opredelit-na-chertezhe.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/dlina-i-shirina-kak-opredelit-na-chertezhe.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Чертежи и допуски</category>
+      <description>Пошаговый разбор чертежа детали: как сопоставить виды, найти длину, ширину и толщину, учесть выступы и заметить недостающие размеры.</description>
+    </item>
+    <item>
+      <title>Чем и как варить нержавейку: от марки стали до проверки шва</title>
+      <link>https://ironex.tech/blog/chem-varit-nerzhaveyku.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/chem-varit-nerzhaveyku.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Как выбрать TIG, полуавтомат или электроды для нержавейки. Подбор присадки и газа, подготовка стыка, защита корня и проверка соединения.</description>
+    </item>
     <item>
       <title>Что такое дегазация металла и как она влияет на детали</title>
       <link>https://ironex.tech/blog/degazatsiya-eto-udalenie-gazov-iz-metalla.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0300</pubDate>
       <category>Материалы</category>
       <description>Из чего складывается цена детали: заготовка, время на станке, износ инструмента, защита. Как выбрать марку стали и не заплатить за лишнее.</description>
-    </item>
-    <item>
-      <title>Какой материал выбрать для детали: сравнение сталей и сплавов</title>
-      <link>https://ironex.tech/blog/vybor-materiala-dlya-detali-stal-alyuminiy-med.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vybor-materiala-dlya-detali-stal-alyuminiy-med.html</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Сравнение стали, нержавейки, алюминия и меди по прочности, обрабатываемости и цене. Какие данные нужны, чтобы выбрать марку под чертёж.</description>
-    </item>
-    <item>
-      <title>Как выбрать материал для детали: сталь, алюминий или нержавейка</title>
-      <link>https://ironex.tech/blog/vybor-materiala-detali-stal-alyuminiy-nerzhaveyka.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vybor-materiala-detali-stal-alyuminiy-nerzhaveyka.html</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Плотность, коррозия, обработка и цена: когда детали нужна сталь, когда алюминий, а когда нержавейка. Таблица сравнения и что указать в чертеже.</description>
-    </item>
-    <item>
-      <title>Виды заклёпок и заклёпочных соединений: что выбрать для листового изделия</title>
-      <link>https://ironex.tech/blog/vidy-zaklepok-zaklepochnye-soedineniya-dlya-lista.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vidy-zaklepok-zaklepochnye-soedineniya-dlya-lista.html</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Вытяжные, забивные, резьбовые и структурные заклёпки: чем отличаются, как подобрать диаметр и длину под пакет и избежать гальванической коррозии.</description>
     </item>
   </channel>
 </rss>
