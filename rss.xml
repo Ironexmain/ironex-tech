@@ -5,7 +5,23 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как проверить размеры и геометрию детали по чертежу</title>
+      <link>https://ironex.tech/blog/kontrol-razmerov-detalej.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/kontrol-razmerov-detalej.html</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Контроль качества</category>
+      <description>Как выбрать средство контроля размеров деталей, проверить геометрию и оформить приёмку. Таблица методов, пример расчёта и состав протокола.</description>
+    </item>
+    <item>
+      <title>Как научиться варить электродами с нуля: от первой дуги до соединения деталей</title>
+      <link>https://ironex.tech/blog/kak-pravilno-varit-svarkoy-elektrodami-novichku.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/kak-pravilno-varit-svarkoy-elektrodami-novichku.html</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Пошаговая тренировка сварки электродами: подготовка, подключение, настройка тока, первый валик и соединение деталей. Как распознать ошибки и проверить результат.</description>
+    </item>
     <item>
       <title>Что означает «инкрементальный» и как понимать этот термин в работе станка</title>
       <link>https://ironex.tech/blog/inkrementalnyy-eto.html</link>
@@ -149,22 +165,6 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0300</pubDate>
       <category>Контроль качества</category>
       <description>Станки, допуски, ОТК, сертификаты на металл и КП: что проверить на вашем чертеже и как отличить цех от посредника. Чек-лист заказчика.</description>
-    </item>
-    <item>
-      <title>Как выбрать подрядчика по металлообработке и не сорвать сроки: на что смотреть до договора</title>
-      <link>https://ironex.tech/blog/vybor-postavshchika-metalloobrabotki-sroki.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vybor-postavshchika-metalloobrabotki-sroki.html</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Загрузка станков, операции на стороне, документы на металл, пробная партия и неустойка — что проверить у подрядчика до подписания договора.</description>
-    </item>
-    <item>
-      <title>Как выбрать материал для детали и не переплатить за сталь</title>
-      <link>https://ironex.tech/blog/vybor-materiala-metalloobrabotka-ne-pereplatit.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vybor-materiala-metalloobrabotka-ne-pereplatit.html</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Из чего складывается цена детали: заготовка, время на станке, износ инструмента, защита. Как выбрать марку стали и не заплатить за лишнее.</description>
     </item>
   </channel>
 </rss>
