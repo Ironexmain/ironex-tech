@@ -5,7 +5,15 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Что такое экзотермическая реакция и как её тепло используют в металлургии</title>
+      <link>https://ironex.tech/blog/ekzotermicheskaya-reakciya-eto.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/ekzotermicheskaya-reakciya-eto.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Экзотермическая реакция выделяет теплоту. Разбираем знак ΔH, отличие от горения и применение в термитной сварке, выплавке стали и литье.</description>
+    </item>
     <item>
       <title>Как проверить размеры и геометрию детали по чертежу</title>
       <link>https://ironex.tech/blog/kontrol-razmerov-detalej.html</link>
@@ -157,14 +165,6 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Как проверить производителя деталей до заказа: порядок проверки, допуски и протоколы, сертификаты, договор и красные флаги. Есть чек-лист.</description>
-    </item>
-    <item>
-      <title>Выбор производителя деталей по чертежу: как проверить цех и не попасть на посредника</title>
-      <link>https://ironex.tech/blog/vybor-proizvoditelya-detalej-po-chertezhu.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vybor-proizvoditelya-detalej-po-chertezhu.html</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Контроль качества</category>
-      <description>Станки, допуски, ОТК, сертификаты на металл и КП: что проверить на вашем чертеже и как отличить цех от посредника. Чек-лист заказчика.</description>
     </item>
   </channel>
 </rss>
