@@ -5,7 +5,23 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как выбрать масло для закалки стали под деталь и оборудование</title>
+      <link>https://ironex.tech/blog/maslo-dlya-zakalki-stali.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/maslo-dlya-zakalki-stali.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Как выбирать закалочное масло по стали, геометрии детали и условиям охлаждения. Сравнение паспортных характеристик, температура ванны и проверка результата.</description>
+    </item>
+    <item>
+      <title>Как выбрать алюминиевый профиль для изготовления детали</title>
+      <link>https://ironex.tech/blog/alyuminievyy-profil.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/alyuminievyy-profil.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Сравнение алюминиевых профилей для деталей: сечение, сплав, состояние поставки, раскрой, фрезерование и гибка. Что указать в чертеже и заявке.</description>
+    </item>
     <item>
       <title>Что такое экзотермическая реакция и как её тепло используют в металлургии</title>
       <link>https://ironex.tech/blog/ekzotermicheskaya-reakciya-eto.html</link>
@@ -149,22 +165,6 @@
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0300</pubDate>
       <category>Заказчику</category>
       <description>Как отличить завод от посредника: вопросы для проверки, ЕГРЮЛ и ISO 9001, сертификат на металл и пробная партия перед серией.</description>
-    </item>
-    <item>
-      <title>Выборочный контроль: как принимают партию деталей по плану выборки</title>
-      <link>https://ironex.tech/blog/vyborochnyj-kontrol-partii-detalej-plan-vyborki.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vyborochnyj-kontrol-partii-detalej-plan-vyborki.html</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Контроль качества</category>
-      <description>Как принимают партию по выборке: уровень контроля, буква кода, объём n и числа Ac/Re на примере 2000 деталей. Что такое AQL и чего он не гарантирует.</description>
-    </item>
-    <item>
-      <title>Выбор производителя деталей: на что смотреть, прежде чем отдавать чертёж</title>
-      <link>https://ironex.tech/blog/vybor-proizvoditelya-detaley-kak-proverit-podryadchika.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vybor-proizvoditelya-detaley-kak-proverit-podryadchika.html</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Как проверить производителя деталей до заказа: порядок проверки, допуски и протоколы, сертификаты, договор и красные флаги. Есть чек-лист.</description>
     </item>
   </channel>
 </rss>

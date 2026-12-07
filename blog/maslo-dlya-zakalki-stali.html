@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Масло для закалки стали: свойства и критерии выбора</title>
+  <meta name="description" content="Как выбирать закалочное масло по стали, геометрии детали и условиям охлаждения. Сравнение паспортных характеристик, температура ванны и проверка результата." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/maslo-dlya-zakalki-stali.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/maslo-dlya-zakalki-stali.html#article",
+      "headline": "Как выбрать масло для закалки стали под деталь и оборудование",
+      "description": "Как выбирать закалочное масло по стали, геометрии детали и условиям охлаждения. Сравнение паспортных характеристик, температура ванны и проверка результата.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/maslo-dlya-zakalki-stali.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/maslo-dlya-zakalki-stali-cover.webp",
+      "articleSection": "Материалы",
+      "keywords": [
+        "масло для закалки стали",
+        "вязкость закалочного масла",
+        "температура масла при закалке стали",
+        "выбор масла для закалки стали",
+        "контроль закалочного масла"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Как выбрать масло для закалки стали под деталь и оборудование"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Какой должна быть температура масла при закалке стали?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Рабочую температуру берут из описания конкретного масла и из процесса на вашей установке. У Marquench Oil M DuBois указывает 121–177°C, у Vacuum Quench Oil — 54–71°C в вакуумной печи. Температура вспышки в тех же карточках стоит отдельной строкой."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем закалочное масло отличается от моторного?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "У закалочного масла в описании указаны роль в термообработке и состав. Hardcastle Petrofer для HIQUENCH называет базовое масло селективной очистки и присадки для управляемого охлаждения. Допуск моторного масла в ванну возможен после подтверждения технолога и изготовителя жидкости."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что делать, если деталь повело после закалки в масле?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сверьте материал, запись нагрева и температуру ванны у годной и дефектной деталей. DuBois для AAA Quench Oil связывает коробление с медленным неравномерным охлаждением: перепады температуры и смешанная структура на начальных стадиях. Hardcastle Petrofer для HIQUENCH связывает риск коробления и трещин со смачиванием стали и с теми же перепадами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Зачем смотреть вязкость закалочного масла?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Вязкость в карточке стоит рядом с температурой измерения. У AAA Quench Oil это 14,0–19,3 сСт при 100°F, у 420 Quench Oil — выше 54,0 сСт при 100°F. Более высокую вязкость 420 Quench Oil DuBois связывает с меньшей скоростью закалки и меньшим риском деформации."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Почему замена закалочного масла не всегда устраняет брак" />
+  <meta property="og:description" content="Как выбирать закалочное масло по стали, геометрии детали и условиям охлаждения. Сравнение паспортных характеристик, температура ванны и проверка результата." />
+  <meta property="og:url" content="https://ironex.tech/blog/maslo-dlya-zakalki-stali.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/maslo-dlya-zakalki-stali-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-07" />
+  <meta property="article:modified_time" content="2026-12-07" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Почему замена закалочного масла не всегда устраняет брак" />
+  <meta name="twitter:description" content="Как выбирать закалочное масло по стали, геометрии детали и условиям охлаждения. Сравнение паспортных характеристик, температура ванны и проверка результата." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/maslo-dlya-zakalki-stali-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать масло для закалки стали под деталь и оборудование">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Как выбрать масло для закалки стали под деталь и оборудование</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#vybirayte-maslo-pod-stal-i-detal-a-ne-po-nazvaniyu">Выбирайте масло под сталь и деталь, а не по названию</a></li>
+<li><a href="#pochemu-skorost-ohlazhdeniya-dolzhna-menyatsya-po-hodu-zakal">Почему скорость охлаждения должна меняться по ходу закалки</a></li>
+<li><a href="#chem-zakalochnoe-maslo-otlichaetsya-ot-motornogo-i-polimerno">Чем закалочное масло отличается от моторного и полимерной среды</a></li>
+<li><a href="#kak-sravnivat-masla-po-pasportnym-harakteristikam">Как сравнивать масла по паспортным характеристикам</a></li>
+<li><a href="#kakoy-dolzhna-byt-temperatura-masla-pri-zakalke-stali">Какой должна быть температура масла при закалке стали</a></li>
+<li><a href="#kakie-harakteristiki-nuzhny-raznym-stalyam-i-detalyam">Какие характеристики нужны разным сталям и деталям</a></li>
+<li><a href="#pochemu-podhodyaschee-maslo-vse-ravno-mozhet-dat-brak">Почему подходящее масло всё равно может дать брак</a></li>
+<li><a href="#kak-kontrolirovat-maslo-i-bezopasno-rabotat-s-vannoy">Как контролировать масло и безопасно работать с ванной</a></li>
+<li><a href="#chto-ukazat-v-zayavke-i-kak-prinyat-rezultat">Что указать в заявке и как принять результат</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать масло для закалки стали под деталь и оборудование">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Как выбрать масло для закалки стали под деталь и оборудование</h1>
+        <p class="lede">Как выбирать закалочное масло по стали, геометрии детали и условиям охлаждения. Сравнение паспортных характеристик, температура ванны и проверка результата.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Материалы</span>
+            <time datetime="2026-12-07">Опубликовано 7 декабря 2026</time>
+
+            <span>8 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/maslo-dlya-zakalki-stali-cover.webp" alt="Как выбрать масло для закалки стали под деталь и оборудование" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+<p class="prose__lede">Масло для закалки стали подбирают по марке, сечению детали, твёрдости на чертеже и температуре ванны из описания продукта. Рядом с вязкостью всегда стоит температура, при которой её измерили. Итог для заказчика — твёрдость, размеры и протокол на детали.</p>
+<h2 id="vybirayte-maslo-pod-stal-i-detal-a-ne-po-nazvaniyu">Выбирайте масло под сталь и деталь, а не по названию</h2>
+<p>Марка стали, сечение и чертёж вместе задают рамку для закалочного масла. На чертеже уже стоят твёрдость, размеры и состояние поверхности. Технолог собирает процесс под эти отметки с учётом формы заготовки и возможностей установки. В запросе вместе с маркой укажите зоны контроля твёрдости и места, где деталь легко уводит.</p>
+<p>Для технолога удобен такой порядок.</p>
+<ol><li>Зафиксировать марку стали и состояние поставки.</li><li>Разобрать сечения, перепады толщины, отверстия и участки, где легко получить коробление.</li><li>Выписать требуемую твёрдость и места её измерения.</li><li>Сопоставить описание масла с возможностями установки.</li><li>Проверить режим на <a href="/blog/probnaya-partiya-ili-seriynyy-zakaz-chto-ukazat-podryadchiku.html">пробной партии</a>.</li></ol>
+<p>Вал с массивной ступицей и тонкая втулка задают разные ограничения при одной марке стали. К запросу приложите чертёж и условия приёмки.</p>
+<p>Пригодность режима видна на пробной партии.</p>
+<div class="cta ui" data-cta="inline" id="cta">
+<div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+<div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+<a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать масло для закалки стали под деталь и оборудование">Прислать чертёж на почту</a>
+</div>
+<h2 id="pochemu-skorost-ohlazhdeniya-dolzhna-menyatsya-po-hodu-zakal">Почему скорость охлаждения должна меняться по ходу закалки</h2>
+<p>Скорость охлаждения в карточке закалочного масла привязана к конкретному температурному интервалу. В <a href="https://www.duboischemicals.com/solutions/quenchants/" rel="noopener" target="_blank">описании AAA Quench Oil</a> DuBois заявляет более медленное охлаждение в интервале мартенситного превращения Ms–Mf, чем у быстрых масел конкурентов. Это свойство названного продукта: сравнительных кривых других масел в статье нет.</p>
+<p>К цифре скорости приложите условия, при которых её получили.</p>
+<blockquote><p>Верхняя скорость без указанного интервала слабо помогает выбрать масло.</p></blockquote>
+<p>Пример с интервалом Ms–Mf взят из описания AAA Quench Oil.</p>
+<h2 id="chem-zakalochnoe-maslo-otlichaetsya-ot-motornogo-i-polimerno">Чем закалочное масло отличается от моторного и полимерной среды</h2>
+<p>Специальное закалочное масло выделяют по техническому описанию продукта: там указаны роль в термообработке и состав. <a href="https://www.hawcoindia.com/quenching-oils.php" rel="noopener" target="_blank">Hardcastle Petrofer описывает HIQUENCH</a> как смесь базового масла селективной очистки и специально подобранных присадок. Присадки в этой фразе нужны для быстрого и управляемого охлаждения в линейке HIQUENCH.</p>
+<table><thead><tr><th>Жидкость</th><th>Что проверить до закалки</th></tr></thead><tbody><tr><td>Закалочное масло</td><td>Вязкость с температурой замера, температура ванны, данные охлаждения</td></tr><tr><td>Моторное масло</td><td>Отдельное подтверждение режима от технолога и изготовителя жидкости</td></tr><tr><td>Отработанная жидкость</td><td>Происхождение, состав и загрязнения</td></tr><tr><td>Полимерная водная среда</td><td>Описание продукта, порядок приготовления и показатели контроля</td></tr></tbody></table>
+<p>Техническое описание показывает назначение продукта, а твёрдость детали подтверждают измерением на приёмке. Паспорт безопасности запрашивают отдельным документом.</p>
+<p>Смесь без документации изготовителя в закалочную ванну не берут.</p>
+<h2 id="kak-sravnivat-masla-po-pasportnym-harakteristikam">Как сравнивать масла по паспортным характеристикам</h2>
+<p>Масла сравнивают при одинаковых условиях измерения. Вязкость читают только вместе с температурой замера: у продуктов DuBois в таблице она дана при 100°F. Температуру вспышки держат отдельным полем от рабочего диапазона ванны и читают с методом, когда метод указан. Охлаждающие данные сопоставляют при сходной методике, а таблица собрана по описаниям DuBois, без отдельных испытаний этих масел.</p>
+<table><thead><tr><th>Продукт</th><th>Вязкость при 100°F</th><th>Температура в описании</th><th>Температура вспышки</th><th>Охлаждение</th></tr></thead><tbody><tr><td>AAA Quench Oil</td><td>14,0–19,3 сСт</td><td>Вакуум до 130°F; защитная атмосфера до 200°F</td><td>Выше 340°F</td><td>В интервале Ms–Mf медленнее быстрых масел конкурентов</td></tr><tr><td>420 Quench Oil</td><td>Выше 54,0 сСт</td><td>—</td><td>—</td><td>По DuBois, вязкость снижает скорость закалки и риск деформации</td></tr><tr><td>Marquench Oil M</td><td>—</td><td>121–177°C (250–350°F)</td><td>Выше 224°C (435°F)</td><td>—</td></tr><tr><td>Vacuum Quench Oil</td><td>—</td><td>54–71°C (130–160°F) в вакуумной печи</td><td>—</td><td>—</td></tr></tbody></table>
+<p>У 420 Quench Oil вязкость выше 54,0 сСт при 100°F. DuBois связывает её с меньшей скоростью закалки и меньшим риском деформации этой жидкости. Метод вспышки в цитатах со страницы DuBois не назван.</p>
+<p>Прочерк значит, что в привлечённых фрагментах этой цифры нет. Строки отвечают разным задачам.</p>
+<h2 id="kakoy-dolzhna-byt-temperatura-masla-pri-zakalke-stali">Какой должна быть температура масла при закалке стали</h2>
+<p>Температуру масла при закалке стали берут из описания конкретного продукта и из документации установки. Нагрев детали задают отдельно от карточки жидкости. DuBois указывает для Marquench Oil M рабочий диапазон 121–177°C (250–350°F) и температуру вспышки выше 224°C (435°F). Для Vacuum Quench Oil указаны вакуумные печи и температура масла 54–71°C (130–160°F).</p>
+<p>В описании AAA Quench Oil для работы в вакууме указана температура до 130°F, под защитной атмосферой — до 200°F.</p>
+<p>Температура вспышки и рабочий диапазон ванны в этих карточках стоят в разных полях. В протоколе цикла фиксируйте температуру ванны до погружения и дальше по ходу садки.</p>
+<h2 id="kakie-harakteristiki-nuzhny-raznym-stalyam-i-detalyam">Какие характеристики нужны разным сталям и деталям</h2>
+<p>Характеристики под задачу складываются из типа стали, сечения, формы и оборудования. Выбор масла для закалки стали здесь виден на линейке HIQUENCH: Hardcastle Petrofer делит её по скорости. NORMAL SPEED OILS он назначает для инструментальных сталей и общих применений: полуфабрикаты и поковки, преимущественно из легированных сталей. FAST SPEED OILS указаны для слаболегированных сталей, деталей большого сечения, углеродистых, подшипниковых и цементуемых сталей.</p>
+<p>MEDIUM SPEED OILS описаны для легированных, инструментальных и штамповых сталей. В тексте это связано с низкой вязкостью и долгим сроком службы ванны. MEDIUM FAST SPEED OILS отнесены к легированным сталям, крепежу и цементованным деталям. Для них указаны стабильность при испарении и пригодность к открытым и герметичным закалочным печам.</p>
+<p>Все четыре имени — категории линейки HIQUENCH. На тонкой стенке и резком перепаде сечения выбор категории проверяют пробной партией.</p>
+<p>Отдельно по марке 40Х есть материал <a href="/blog/rezhim-zakalki-stali-40h.html">режим закалки стали 40Х</a>. Он не переносит масла из этой статьи на любую деталь из 40Х.</p>
+<p>Если нужен поверхностный слой, сначала выберите способ обработки: <a href="/blog/azotirovanie-stali-chto-daet-i-chem-otlichaetsya-ot-zakalki.html">чем азотирование отличается от закалки</a>.</p>
+<h2 id="pochemu-podhodyaschee-maslo-vse-ravno-mozhet-dat-brak">Почему подходящее масло всё равно может дать брак</h2>
+<p>Совпадение с карточкой масла оставляет открытым вопрос коробления и трещин. DuBois в описании AAA Quench Oil связывает коробление при масляной закалке с медленным неравномерным охлаждением. Причина в тексте — температурные различия и смешанная микроструктура на начальных стадиях. Формулировка относится к этому продукту.</p>
+<p>Hardcastle Petrofer пишет, что масла HIQUENCH улучшают смачивание стали при закалке. По его тексту за счёт этого меньше нежелательных температурных и структурных перепадов. Такие перепады производитель допускает как путь к большему короблению и трещинам.</p>
+<p>Имя масла на двух садках и условия у поверхности — разные вещи.</p>
+<p>При браке положите рядом материал, запись нагрева и температуру ванны годной и дефектной партий. Замену масла оценивайте по этим записям.</p>
+<h2 id="kak-kontrolirovat-maslo-i-bezopasno-rabotat-s-vannoy">Как контролировать масло и безопасно работать с ванной</h2>
+<p>Контроль ванны ведут по показателям из описания масла и по их изменению от исходной пробы. Hardcastle Petrofer заявляет для HIQUENCH химическую и окислительную стабильность. В той же линейке указаны низкая летучесть и высокие температуры вспышки и воспламенения. Эти формулировки описывают линейку, а не ресурс конкретной садки.</p>
+<p>В карту контроля внесите:</p>
+<ul><li>Обозначение продукта и номер партии исходной пробы.</li><li>Вязкость и температуру её измерения.</li><li>Рабочую температуру ванны из описания.</li><li>Температуру вспышки, если описание её приводит.</li><li>Данные охлаждения и условия их получения.</li></ul>
+<p>Пороги отбраковки, периодичность проб и срок хранения в этих описаниях не приведены. Для своей марки масла три пункта возьмите из её документов.</p>
+<p>Хранение и действия при пожаре согласуйте по паспорту безопасности конкретного масла и по документации установки. Способ тушения согласуйте по тем же документам.</p>
+<p>Добавку в масло согласуют с его изготовителем отдельной процедурой.</p>
+<h2 id="chto-ukazat-v-zayavke-i-kak-prinyat-rezultat">Что указать в заявке и как принять результат</h2>
+<p>В заявке на термообработку свяжите требования чертежа с проверкой готовой детали. Подрядчику нужны материал, геометрия, <a href="/blog/pochemu-partiya-menyaet-tsenu-detali.html">объём партии</a> и свойства, которые вы измеряете на приёмке. Описание масла показывает, какую среду подрядчик заложил в процесс. Результат заказа виден в протоколе измерений по детали.</p>
+<p>В пакет исходных данных войдут:</p>
+<ul><li>Чертёж с обозначением действующей редакции.</li><li>Марка стали и состояние поставки.</li><li><a href="/blog/kak-opredelit-ekonomicheski-razumnyy-razmer-partii.html">Размер партии</a> и данные о предыдущей обработке.</li><li>Требуемая твёрдость и зоны измерения.</li><li>Допуски размеров и требования к поверхности.</li><li>Условия приёмки и недопустимые дефекты.</li></ul>
+<p>Полный маршрут от заготовки до термообработки описан в разделе <a href="/">изготовление деталей по чертежам</a>.</p>
+<p>Пробную партию и долю проверки согласуйте до запуска серии. Техническое описание масла и опора на документацию установки — часть этого согласования. Паспорт безопасности относится к обращению с жидкостью. Протокол измерений относится к годности детали.</p>
+<p>Замену марки стали, закалочной среды или схемы загрузки согласуйте до следующей партии. Тогда пробная и серийная садки остаются сопоставимыми.</p>
+<p>Пришлите чертёж и требования к приёмке — обсудим изготовление детали и проверки до запуска заказа.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq">
+<details open="">
+<summary>Какой должна быть температура масла при закалке стали?</summary>
+<div class="faq__a"><p>Рабочую температуру берут из описания конкретного масла и из процесса на вашей установке. У Marquench Oil M DuBois указывает 121–177°C, у Vacuum Quench Oil — 54–71°C в вакуумной печи. Температура вспышки в тех же карточках стоит отдельной строкой.</p></div>
+</details>
+<details>
+<summary>Чем закалочное масло отличается от моторного?</summary>
+<div class="faq__a"><p>У закалочного масла в описании указаны роль в термообработке и состав. Hardcastle Petrofer для HIQUENCH называет базовое масло селективной очистки и присадки для управляемого охлаждения. Допуск моторного масла в ванну возможен после подтверждения технолога и изготовителя жидкости.</p></div>
+</details>
+<details>
+<summary>Что делать, если деталь повело после закалки в масле?</summary>
+<div class="faq__a"><p>Сверьте материал, запись нагрева и температуру ванны у годной и дефектной деталей. DuBois для AAA Quench Oil связывает коробление с медленным неравномерным охлаждением: перепады температуры и смешанная структура на начальных стадиях. Hardcastle Petrofer для HIQUENCH связывает риск коробления и трещин со смачиванием стали и с теми же перепадами.</p></div>
+</details>
+<details>
+<summary>Зачем смотреть вязкость закалочного масла?</summary>
+<div class="faq__a"><p>Вязкость в карточке стоит рядом с температурой измерения. У AAA Quench Oil это 14,0–19,3 сСт при 100°F, у 420 Quench Oil — выше 54,0 сСт при 100°F. Более высокую вязкость 420 Quench Oil DuBois связывает с меньшей скоростью закалки и меньшим риском деформации.</p></div>
+</details>
+</div>
+<h2 id="istochniki">Источники</h2>
+<ul class="sources">
+<li><a href="https://www.duboischemicals.com/solutions/quenchants/" rel="noopener" target="_blank">Quenchants</a> — DuBois Chemicals. Карточки AAA Quench Oil, 420 Quench Oil, Marquench Oil M и Vacuum Quench Oil: вязкость, температуры ванны и вспышки, охлаждение в интервале Ms–Mf.</li>
+<li><a href="https://www.hawcoindia.com/quenching-oils.php" rel="noopener" target="_blank">Quenching Oils</a> — Hardcastle Petrofer. Состав, стабильность и категории масел HIQUENCH.</li>
+</ul>
+</article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/svarka-stali-40h.html">
+            <img src="/images/blog/svarka-stali-40h-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Можно ли сваривать сталь 40Х и как сохранить свойства детали</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/tehnologiya-zakalki-stalej.html">
+            <img src="/images/blog/tehnologiya-zakalki-stalej-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Как режим закалки стали определяет структуру и твёрдость детали</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/tverdost-hrc-hb-kak-ukazat-na-chertezhe.html">
+            <img src="/images/blog/tverdost-hrc-hb-kak-ukazat-na-chertezhe-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Контроль качества</span>
+              <span class="mat-card__title">Твёрдость HRC и HB: как записать требование на чертеже и как её проверяют</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать масло для закалки стали под деталь и оборудование">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>
