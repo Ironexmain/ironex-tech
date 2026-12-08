@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как правильно: фрейзер или фрезер — и что этим инструментом делают</title>
+      <link>https://ironex.tech/blog/freyzer-ili-frezer.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/freyzer-ili-frezer.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Правильное название — фрезер. Объясняем отличие от фрезы и фрезерного станка, задачи инструмента и ограничения при обработке металла.</description>
+    </item>
+    <item>
+      <title>Что такое CO2 и зачем углекислый газ нужен при сварке</title>
+      <link>https://ironex.tech/blog/co2-eto.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/co2-eto.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>CO2 защищает сварочную ванну от воздуха, но влияет на металл шва. Разбираем свойства газа, выбор защитной среды, причины пор и требования безопасности.</description>
+    </item>
+    <item>
+      <title>Какое предприятие стоит за названием АО «Технология» и чем оно занимается</title>
+      <link>https://ironex.tech/blog/ao-tehnologiya-profil-i-napravleniya-raboty.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/ao-tehnologiya-profil-i-napravleniya-raboty.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Как уточнить профиль АО «Технология»: сверить ИНН, город и сайт, затем проверить продукцию и приём заказов на детали по чертежам.</description>
+    </item>
     <item>
       <title>Как выбрать масло для закалки стали под деталь и оборудование</title>
       <link>https://ironex.tech/blog/maslo-dlya-zakalki-stali.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0300</pubDate>
       <category>Заказчику</category>
       <description>Почему железо относят к металлам, чем оно отличается от стали и чугуна и какие свойства материала нужно учитывать при заказе детали.</description>
-    </item>
-    <item>
-      <title>Жаропрочная сталь, никелевые сплавы и инконель: как выбрать материал для детали под нагрев</title>
-      <link>https://ironex.tech/blog/zharoprochnaya-stal-ili-inkonel-chto-vybrat.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/zharoprochnaya-stal-ili-inkonel-chto-vybrat.html</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Чем жаропрочность отличается от жаростойкости, до каких температур работают аустенитные и ферритные стали и когда пора переходить на инконель.</description>
-    </item>
-    <item>
-      <title>Зенкование отверстий: чем зенковка отличается от цековки и как обозначить каждую на чертеже</title>
-      <link>https://ironex.tech/blog/zenkovanie-otverstij-zenkovka-cekovka-oboznachenie.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/zenkovanie-otverstij-zenkovka-cekovka-oboznachenie.html</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Чертежи и допуски</category>
-      <description>Зенковка — конус под потайной винт, цековка — цилиндр под болт. Как обозначить каждую на чертеже, какой угол выбрать и что указать в заказе.</description>
-    </item>
-    <item>
-      <title>Завод-изготовитель деталей: как выбрать партнёра и проверить его до заказа</title>
-      <link>https://ironex.tech/blog/zavod-izgotovitel-kak-vybrat-partnera.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/zavod-izgotovitel-kak-vybrat-partnera.html</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Как отличить завод от посредника: вопросы для проверки, ЕГРЮЛ и ISO 9001, сертификат на металл и пробная партия перед серией.</description>
     </item>
   </channel>
 </rss>
