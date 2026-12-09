@@ -5,7 +5,23 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Что такое интерполяция и как она задаёт движение инструмента на станке с ЧПУ</title>
+      <link>https://ironex.tech/blog/interpolyaciya-eto.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/interpolyaciya-eto.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Интерполяция простыми словами: расчёт промежуточных точек, движение осей ЧПУ, линейные и круговые траектории. Примеры и причины отклонений детали.</description>
+    </item>
+    <item>
+      <title>Что такое коррозия металлов и как защитить деталь по чертежу</title>
+      <link>https://ironex.tech/blog/chto-takoe-korroziya.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/chto-takoe-korroziya.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Как возникает коррозия и чем она отличается от ржавчины. Выбор защиты с учётом среды, материала, посадок и резьб; требования к чертежу и приёмке.</description>
+    </item>
     <item>
       <title>Как правильно: фрейзер или фрезер — и что этим инструментом делают</title>
       <link>https://ironex.tech/blog/freyzer-ili-frezer.html</link>
@@ -149,22 +165,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0300</pubDate>
       <category>Материалы</category>
       <description>Как подобрать токарную пластину по материалу заготовки, державке и режимам. Проверка маркировки, сравнение предложений и данные для заявки поставщику.</description>
-    </item>
-    <item>
-      <title>Зона термического влияния: что происходит с металлом при резке и сварке</title>
-      <link>https://ironex.tech/blog/zona-termicheskogo-vliyaniya-pri-rezke-i-svarke.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/zona-termicheskogo-vliyaniya-pri-rezke-i-svarke.html</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Что такое ЗТВ, почему кромка после резки твердеет и как сузить зону: лазер, плазма, газ, гидроабразив. Что указать в чертеже.</description>
-    </item>
-    <item>
-      <title>Почему железо относится к металлам и чем отличается от стали</title>
-      <link>https://ironex.tech/blog/zhelezo-metall-ili-nemetall.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/zhelezo-metall-ili-nemetall.html</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Почему железо относят к металлам, чем оно отличается от стали и чугуна и какие свойства материала нужно учитывать при заказе детали.</description>
     </item>
   </channel>
 </rss>
