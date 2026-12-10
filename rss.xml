@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как перейти от поиска «металл 23» к закупке заготовки или готовой детали</title>
+      <link>https://ironex.tech/blog/metall-23.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/metall-23.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Чем закупка металлопроката отличается от изготовления детали по чертежу. Как указать материал, согласовать замену марки и сравнить состав предложений.</description>
+    </item>
+    <item>
+      <title>Как выбрать медный материал под ток, нагрузку и обработку детали</title>
+      <link>https://ironex.tech/blog/mednyy-material-dlya-detalej.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/mednyy-material-dlya-detalej.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Сравниваем медь, латунь и бронзу для деталей: проводимость, прочность, обработка и сборка. Что указать в чертеже, чтобы заказать подходящий материал.</description>
+    </item>
+    <item>
+      <title>Магний и его сплавы: когда из них стоит изготавливать детали</title>
+      <link>https://ironex.tech/blog/magniy-eto-metall.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/magniy-eto-metall.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Магний — это металл. Для деталей выбирают сплав: как считать массу, что проверить при обработке и коррозии и какие данные внести в чертёж и заявку.</description>
+    </item>
     <item>
       <title>Что такое интерполяция и как она задаёт движение инструмента на станке с ЧПУ</title>
       <link>https://ironex.tech/blog/interpolyaciya-eto.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0300</pubDate>
       <category>Материалы</category>
       <description>Разбираем название «алюминиевая кислота», записи H3AlO3 и Al(OH)3, свойства алюминатов и причины, по которым этот термин не подходит для выбора реагента.</description>
-    </item>
-    <item>
-      <title>Что означает 925 проба и как выбрать серебро под свою задачу</title>
-      <link>https://ironex.tech/blog/925-proba-chto-eto-za-metall.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/925-proba-chto-eto-za-metall.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Что означает 925 проба, чем серебряный сплав отличается от покрытия и как проверить маркировку. Состав, применение, уход и расчёт стоимости металла.</description>
-    </item>
-    <item>
-      <title>Сколько стоят токарные работы и как меняется цена при заказе партии</title>
-      <link>https://ironex.tech/blog/tokarnye-raboty-stoimost-detali-i-partii.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/tokarnye-raboty-stoimost-detali-i-partii.html</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Экономика заказа</category>
-      <description>Из чего складывается стоимость токарных работ по чертежу: материал, наладка, время станка и контроль. Как сравнить расчёты и снизить цену партии.</description>
-    </item>
-    <item>
-      <title>Как подобрать твердосплавные пластины под задачу точения</title>
-      <link>https://ironex.tech/blog/kupit-tverdosplavnye-plastiny-dlya-tokarnoy-obrabotki.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/kupit-tverdosplavnye-plastiny-dlya-tokarnoy-obrabotki.html</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Как подобрать токарную пластину по материалу заготовки, державке и режимам. Проверка маркировки, сравнение предложений и данные для заявки поставщику.</description>
     </item>
   </channel>
 </rss>
