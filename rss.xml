@@ -5,7 +5,23 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Что такое никель и как его свойства влияют на выбор материала для детали</title>
+      <link>https://ironex.tech/blog/nikel-eto-svoystva-splavy-primenenie.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/nikel-eto-svoystva-splavy-primenenie.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Свойства никеля, его сплавы и применение в деталях. Чем металл отличается от покрытия, как выбрать марку и что указать в заявке на изготовление.</description>
+    </item>
+    <item>
+      <title>Из чего состоит металлокомпозит и что учитывать при обработке детали</title>
+      <link>https://ironex.tech/blog/metallokompozit.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/metallokompozit.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Чем промышленные металлокомпозиты отличаются от сплавов, как матрица и армирование влияют на свойства и какие данные нужны для изготовления детали.</description>
+    </item>
     <item>
       <title>Как перейти от поиска «металл 23» к закупке заготовки или готовой детали</title>
       <link>https://ironex.tech/blog/metall-23.html</link>
@@ -149,22 +165,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0300</pubDate>
       <category>Материалы</category>
       <description>Состав, аналоги и свойства AISI 316L: что проверить в сертификате, как учитывать наклёп при обработке и сохранить коррозионную стойкость детали.</description>
-    </item>
-    <item>
-      <title>Как обрабатывают заготовки фрезерованием: от чертежа до готовой детали</title>
-      <link>https://ironex.tech/blog/frezernaya-obrabotka-zagotovok.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/frezernaya-obrabotka-zagotovok.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Какие поверхности получают фрезерованием, как выбирают станок, фрезу и режимы. Разбираем маршрут детали, ограничения геометрии и контроль по чертежу.</description>
-    </item>
-    <item>
-      <title>Что называют алюминиевой кислотой и насколько корректно это название</title>
-      <link>https://ironex.tech/blog/alyuminievaya-kislota.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/alyuminievaya-kislota.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Разбираем название «алюминиевая кислота», записи H3AlO3 и Al(OH)3, свойства алюминатов и причины, по которым этот термин не подходит для выбора реагента.</description>
     </item>
   </channel>
 </rss>
