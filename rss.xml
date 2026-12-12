@@ -5,7 +5,23 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как выполнить и обозначить местный разрез на чертеже детали</title>
+      <link>https://ironex.tech/blog/mestnyj-razrez-na-chertezhe.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/mestnyj-razrez-na-chertezhe.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Чертежи и допуски</category>
+      <description>Как ограничить местный разрез, оформить штриховку и показать внутреннюю форму детали. Порядок построения, сравнение изображений и проверка перед заказом.</description>
+    </item>
+    <item>
+      <title>Как задать допуск на шероховатость поверхности и проверить деталь</title>
+      <link>https://ironex.tech/blog/dopusk-na-sherohovatost-poverhnosti.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/dopusk-na-sherohovatost-poverhnosti.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Чертежи и допуски</category>
+      <description>Как читать требования к шероховатости, различать Ra и Rz, выбирать пределы и согласовывать контроль детали. Примеры для чертежа и заказа обработки.</description>
+    </item>
     <item>
       <title>Что такое никель и как его свойства влияют на выбор материала для детали</title>
       <link>https://ironex.tech/blog/nikel-eto-svoystva-splavy-primenenie.html</link>
@@ -149,22 +165,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0300</pubDate>
       <category>Материалы</category>
       <description>Как выбрать TIG, полуавтомат или электроды для нержавейки. Подбор присадки и газа, подготовка стыка, защита корня и проверка соединения.</description>
-    </item>
-    <item>
-      <title>Что такое дегазация металла и как она влияет на детали</title>
-      <link>https://ironex.tech/blog/degazatsiya-eto-udalenie-gazov-iz-metalla.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/degazatsiya-eto-udalenie-gazov-iz-metalla.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Как водород попадает в алюминиевый расплав, чем дегазация отличается от фильтрации и что указать в заявке, если важны поры и герметичность.</description>
-    </item>
-    <item>
-      <title>Сталь AISI 316L: как состав и свойства влияют на изготовление детали</title>
-      <link>https://ironex.tech/blog/aisi-316l-sostav-svoystva-obrabotka.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/aisi-316l-sostav-svoystva-obrabotka.html</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Состав, аналоги и свойства AISI 316L: что проверить в сертификате, как учитывать наклёп при обработке и сохранить коррозионную стойкость детали.</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Местный разрез на чертеже: граница, обозначение и ошибки</title>
+  <meta name="description" content="Как ограничить местный разрез, оформить штриховку и показать внутреннюю форму детали. Порядок построения, сравнение изображений и проверка перед заказом." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/mestnyj-razrez-na-chertezhe.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/mestnyj-razrez-na-chertezhe.html#article",
+      "headline": "Как выполнить и обозначить местный разрез на чертеже детали",
+      "description": "Как ограничить местный разрез, оформить штриховку и показать внутреннюю форму детали. Порядок построения, сравнение изображений и проверка перед заказом.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/mestnyj-razrez-na-chertezhe.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/mestnyj-razrez-na-chertezhe-cover.webp",
+      "articleSection": "Чертежи и допуски",
+      "keywords": [
+        "местный разрез на чертеже",
+        "как обозначается разрез на чертеже",
+        "линия границы местного разреза",
+        "секущая плоскость"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Как выполнить и обозначить местный разрез на чертеже детали"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли передать только снимок экрана с местным разрезом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для предварительного разговора снимок подходит. Для согласования изготовления нужен чертёж, на котором читаются размеры и требования."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Поможет ли цветная штриховка при печати?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Проверьте монохромный вывод: смысл изображения должен сохраняться и без цвета."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно ли присылать модель вместе с чертежом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Формат согласуйте с исполнителем до расчёта. Расхождения между моделью и чертежом уберите заранее, чтобы оба файла описывали одну и ту же геометрию."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Как показать внутреннюю форму детали местным разрезом" />
+  <meta property="og:description" content="Как ограничить местный разрез, оформить штриховку и показать внутреннюю форму детали. Порядок построения, сравнение изображений и проверка перед заказом." />
+  <meta property="og:url" content="https://ironex.tech/blog/mestnyj-razrez-na-chertezhe.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/mestnyj-razrez-na-chertezhe-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-12" />
+  <meta property="article:modified_time" content="2026-12-12" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Как показать внутреннюю форму детали местным разрезом" />
+  <meta name="twitter:description" content="Как ограничить местный разрез, оформить штриховку и показать внутреннюю форму детали. Порядок построения, сравнение изображений и проверка перед заказом." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/mestnyj-razrez-na-chertezhe-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выполнить и обозначить местный разрез на чертеже детали">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Как выполнить и обозначить местный разрез на чертеже детали</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#kak-oboznachaetsya-mestnyy-razrez-na-chertezhe">Как обозначается местный разрез на чертеже</a></li>
+<li><a href="#chem-mestnyy-razrez-otlichaetsya-ot-vida-i-secheniya">Чем местный разрез отличается от вида и сечения</a></li>
+<li><a href="#kakie-standarty-proverit-pered-oformleniem">Какие стандарты проверить перед оформлением</a></li>
+<li><a href="#chto-podgotovit-i-gde-raspolozhit-mestnyy-razrez">Что подготовить и где расположить местный разрез</a></li>
+<li><a href="#kak-pokazat-otverstie-vypolnit-shtrihovku-i-nanesti-razmery">Как показать отверстие, выполнить штриховку и нанести размеры</a></li>
+<li><a href="#kakie-oshibki-delayut-razrez-neodnoznachnym">Какие ошибки делают разрез неоднозначным</a></li>
+<li><a href="#kak-postroit-mestnyy-razrez-v-kompas-3d">Как построить местный разрез в КОМПАС-3D</a></li>
+<li><a href="#kak-proverit-chertezh-pered-peredachey-v-proizvodstvo">Как проверить чертёж перед передачей в производство</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выполнить и обозначить местный разрез на чертеже детали">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Как выполнить и обозначить местный разрез на чертеже детали</h1>
+        <p class="lede">Как ограничить местный разрез, оформить штриховку и показать внутреннюю форму детали. Порядок построения, сравнение изображений и проверка перед заказом.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Чертежи и допуски</span>
+            <time datetime="2026-12-12">Опубликовано 12 декабря 2026</time>
+
+            <span>9 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/mestnyj-razrez-na-chertezhe-cover.webp" alt="Как выполнить и обозначить местный разрез на чертеже детали" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+<p class="prose__lede">Местный разрез на чертеже раскрывает внутреннюю форму детали на ограниченном участке изображения. Он помогает показать отверстие, полость или уступ, сохранив остальную часть вида. Для изготовления нужны ясная граница, различимые материал и пустоты, а также размеры, по которым геометрию читают однозначно.</p>
+<h2 id="kak-oboznachaetsya-mestnyy-razrez-na-chertezhe">Как обозначается местный разрез на чертеже</h2>
+<p>Местный разрез ограничивайте внутри выбранного изображения: на раскрытом участке покажите внутренние контуры. Материал, пересечённый секущей плоскостью, выделите штриховкой. Тип линии границы, стрелки, след плоскости и буквенную надпись возьмите из применимого стандарта после проверки его текста. До этой проверки конкретное начертание оставьте конструктору.</p>
+<p>Такое изображение уместно, когда внутреннюю форму достаточно раскрыть в одном месте. <a href="https://help.ascon.ru/KOMPAS/22/ru-RU/cm_create_local_section_view.html" rel="noopener" target="_blank">Справка АСКОН</a> определяет местный разрез через ограниченную область модели, которую пересекает секущая плоскость. На боковом виде корпуса глухое отверстие можно показать вместе с дном, а остальную наружную поверхность оставить без рассечения.</p>
+<p>При чтении отделяйте контур детали от линии границы: первая описывает геометрию, вторая ограничивает раскрытую область. Секущая плоскость задаёт положение мысленного рассечения и не становится поверхностью готовой детали.</p>
+<p>По очертанию границы форму поверхности не назначают.</p>
+<p>Границу располагайте так, чтобы её не приняли за уступ, кромку или продолжение отверстия. Когда условное ограничение сливается с другим элементом, форму приходится угадывать.</p>
+<blockquote><p>Линия границы показывает предел раскрытой области.</p></blockquote>
+<p>Отдельно проверьте обозначение секущей плоскости. Стрелки и буквы с полного разреза копируйте только если проверенный текст стандарта это разрешает. Похожая задача ещё не означает одинаковое оформление.</p>
+<div class="cta ui" data-cta="inline" id="cta">
+<div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+<div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+<a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выполнить и обозначить местный разрез на чертеже детали">Прислать чертёж на почту</a>
+</div>
+<h2 id="chem-mestnyy-razrez-otlichaetsya-ot-vida-i-secheniya">Чем местный разрез отличается от вида и сечения</h2>
+<p><img alt="Планетарные шестерни двигателя Maybach-Motors VL2" decoding="async" height="750" loading="lazy" src="/images/blog/mestnyj-razrez-na-chertezhe-1.webp" width="1000"/></p>
+<p><em>Планетарные шестерни Maybach-Motors VL2 в музее Zeppelin во Фридрихсхафене, Германия. Фото: <a href="https://commons.wikimedia.org/wiki/File:Planetary_gears,_Maybach-Motors_VL2_-_Zeppelin_Museum_Friedrichshafen_-_DSC06814.jpg" rel="nofollow noopener" target="_blank">Daderot</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="nofollow noopener" target="_blank">CC0 1.0</a></em></p>
+<p>Выбирайте изображение по той геометрии, которую нужно объяснить исполнителю. Местный вид раскрывает наружный участок поверхности, сечение показывает фигуру в секущей плоскости. Местный разрез открывает внутреннее устройство ограниченной области, включая элементы за плоскостью рассечения. Часть вида с частью разреза совмещает наружную оболочку и полость на одном изображении.</p>
+<p>Направление взгляда показывает, с какой стороны рассматривают предмет. Плоскости проекций переносят пространственную форму на лист. Смена направления сама по себе полость не открывает: скрытую форму даёт мысленное рассечение.</p>
+<p>Сначала выберите задачу изображения, потом ищите место на листе.</p>
+<table><thead><tr><th>Изображение</th><th>Что показывает</th><th>Мысленное рассечение</th><th>Ограничение изображения</th><th>Подходящая задача</th></tr></thead><tbody><tr><td>Местный вид</td><td>Наружный участок детали</td><td>Не требуется</td><td>Выбранный участок поверхности</td><td>Показать форму наружного прилива</td></tr><tr><td>Местный разрез</td><td>Внутреннюю форму участка</td><td>Требуется</td><td>Граница раскрытой области</td><td>Показать дно глухого отверстия</td></tr><tr><td>Сечение</td><td>Фигуру в секущей плоскости</td><td>Требуется</td><td>Контур полученной фигуры</td><td>Объяснить поперечную форму</td></tr><tr><td>Часть вида с частью разреза</td><td>Наружную и внутреннюю форму совместно</td><td>Для части разреза</td><td>Разделение частей изображения</td><td>Сопоставить оболочку и полость</td></tr></tbody></table>
+<p>Возьмём корпус с приливом и глухим отверстием. Местный вид прилива показывает наружную площадку, а глубина отверстия остаётся скрытой. Поперечное сечение через отверстие объясняет форму поперечника и не показывает продольный профиль дна.</p>
+<p>Местный разрез вдоль отверстия связывает вход, цилиндрическую часть и окончание полости. Выбирать изображение только из-за свободного места на листе недостаточно.</p>
+<p>Форму исполнитель восстанавливает по чертежу, без выбора между догадками.</p>
+<h2 id="kakie-standarty-proverit-pered-oformleniem">Какие стандарты проверить перед оформлением</h2>
+<p>Оформляйте рабочий чертёж по применимым стандартам ЕСКД и по требованиям комплекта документации. Для местного разреза сверьте правила изображений, линий и штриховки. У выбранного документа проверьте статус, область применения, изменения и заменяющие документы. Имя файла с текстом само по себе нужную редакцию не подтверждает.</p>
+<p>В проверенном тексте найдите допустимую линию границы и её стыки с другими линиями. Там же посмотрите оформление секущей плоскости, направление и шаг штриховки. Отдельно выпишите элементы, для которых действуют специальные правила изображения.</p>
+<p>Статус уточняйте по официальному изданию и по основанию из заказа.</p>
+<p>Если заказчик сослался на определённую редакцию, сначала найдите основание её применения. Замена оформления без этого основания создаёт расхождение внутри комплекта.</p>
+<p>Ниже разобраны геометрический смысл разреза и работа с ним в КОМПАС-3D v22. Начертание линии, буквенное обозначение и численный шаг штриховки для рабочего чертежа выбирайте по документу, принятому в заказе. Учебная схема и настройка программы сами по себе не подтверждают соответствие этому документу.</p>
+<h2 id="chto-podgotovit-i-gde-raspolozhit-mestnyy-razrez">Что подготовить и где расположить местный разрез</h2>
+<p><img alt="Геометрическая линейка-транспортир Rotring 822442 1980-х годов" decoding="async" height="578" loading="lazy" src="/images/blog/mestnyj-razrez-na-chertezhe-2.webp" width="1000"/></p>
+<p><em>Линейка-транспортир Rotring 822442, изготовленная в Западной Германии в 1980-х годах. Фото: <a href="https://commons.wikimedia.org/wiki/File:1980s_Rotring_822442_geometric_rule_protractor_made_in_West_Germany.jpg" rel="nofollow noopener" target="_blank">R. Henrik Nilsson</a> · <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow noopener" target="_blank">CC BY 4.0</a></em></p>
+<p>Построение начинайте с вопроса, на который должен ответить местный разрез. У корпуса с глухим отверстием это форма дна, переход между диаметрами или толщина материала за полостью. Секущую плоскость ставьте так, чтобы эта геометрия попала в раскрытую область и читалась рядом с размерами. Под рукой держите исходный вид, требования к отверстию и данные сопрягаемой детали.</p>
+<p>Если модель и чертёж расходятся, сначала уберите противоречие. Иначе аккуратное изображение закрепит одну из спорных версий.</p>
+<ol><li>Определите скрытый элемент. Запишите, что именно не читается снаружи: окончание отверстия, внутренний уступ или взаимное положение полостей.</li><li>Выберите рассечение. Для продольного профиля отверстия удобна плоскость через его ось, если остальные элементы детали этому не мешают.</li><li>Наметьте область раскрытия. Оставьте место для контуров, штриховки и размеров так, чтобы соседние поверхности остались читаемыми.</li></ol>
+<p>Область разреза охватывает именно ту геометрию, ради которой начато построение.</p>
+<p>Если показать только стенки глухого отверстия и оставить дно за границей, вопрос об окончании сохранится. Без отдельной задачи область не расширяйте.</p>
+<p>Когда отверстия пересекаются в разных направлениях или уступы перекрывают друг друга, одного участка мало. Добавьте отдельный разрез, ещё одно изображение или сечение. Скрытые переходы должны восстанавливаться без предположений.</p>
+<h2 id="kak-pokazat-otverstie-vypolnit-shtrihovku-i-nanesti-razmery">Как показать отверстие, выполнить штриховку и нанести размеры</h2>
+<p>После выбора области постройте внутренний контур, отделите материал от пустоты и задайте размеры. У глухого отверстия отдельно читаются цилиндрическая часть и форма дна. Слово «глубина» без ясной точки отсчёта оставляет две трактовки. Привяжите размер к конкретной поверхности и к базе.</p>
+<p>Дальше уточните контуры, границу, штриховку и размеры.</p>
+<p><strong>Шаг 4. Постройте внутренние контуры.</strong> Покажите вход, стенки, уступы и дно. Форму окончания задаёт конструктор, а не привычный след сверла.</p>
+<p><strong>Шаг 5. Оформите границу.</strong> Возьмите начертание из проверенного текста и проследите, чтобы рядом с осевой, кромками и выносными линиями ограничение оставалось различимым.</p>
+<p><strong>Шаг 6. Добавьте штриховку.</strong> Она обозначает материал, который пересекла секущая плоскость. Внутреннюю пустоту оставьте чистой. Это различие показано в <a href="https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/pages/related-resources/drawing_and_sketching/" rel="noopener" target="_blank">руководстве MIT, раздел Cross-Sectional Views</a>. Направление и шаг возьмите из применимого стандарта, учитывая особые правила для отдельных элементов.</p>
+<blockquote><p>Штриховка отмечает пересечённый материал. Полость отверстия к этому материалу не относится.</p></blockquote>
+<p><strong>Шаг 7. Нанесите размеры.</strong> В условном примере D означает диаметр, L — глубину до явно указанной поверхности, A — положение оси от базы. Буквы поясняют смысл параметров и не подменяют размеры рабочего чертежа.</p>
+<p>Если дно коническое, отдельно укажите, что ограничивает размер L: цилиндрическую часть или всю полость. Для резьбового отверстия добавьте <a href="/blog/oboznachenie-rezby-na-chertezhe.html">обозначение резьбы</a> и её параметры. Если вход обрабатывают, проверьте <a href="/blog/zenkovanie-otverstij-zenkovka-cekovka-oboznachenie.html">обозначения зенкования и цековки</a>.</p>
+<h2 id="kakie-oshibki-delayut-razrez-neodnoznachnym">Какие ошибки делают разрез неоднозначным</h2>
+<p>Местный разрез теряет смысл, когда нельзя отделить материал от пустоты, границу от контура и понять след плоскости. Исправление убирает конкретную неоднозначность. Смены цвета линии в CAD мало: смотрите файл, который уйдёт в производство. Всю геометрию читатель восстанавливает прямо по листу.</p>
+<p><strong>Граница сливается с контуром.</strong> Читатель принимает условное ограничение за реальную кромку. Сдвиньте область раскрытия и оформите линию по проверенному правилу.</p>
+<p><strong>Штриховка попала внутрь отверстия.</strong> На месте полости тогда показан материал, и чертёж сообщает обратное. Верните штриховку на пересечённое тело и проверьте замкнутость контуров, включая пропуск штриховки на теле детали.</p>
+<p><strong>Рассечение не раскрыло дно или уступ.</strong> Плоскость прошла мимо дна или уступа, поэтому окончание осталось скрытым. Перенесите её или добавьте другое изображение, а элемент вне выбранного рассечения не дорисовывайте.</p>
+<blockquote><p>Если форму приходится пояснять устно, доработайте изображение до передачи заказа.</p></blockquote>
+<p><strong>Ребро или тонкую стенку заштриховали по общему шаблону.</strong> Для таких элементов проверьте специальные правила и направление рассечения. Приём для одного положения ребра не копируют на любой тонкий участок.</p>
+<p>Дальше исполнитель запрашивает пояснение или выбирает одну из трактовок. Убрать расхождение до расчёта проще, чем спорить о форме уже изготовленной детали.</p>
+<h2 id="kak-postroit-mestnyy-razrez-v-kompas-3d">Как построить местный разрез в КОМПАС-3D</h2>
+<p>Для КОМПАС-3D v22 порядок описан в <a href="https://help.ascon.ru/KOMPAS/22/ru-RU/cm_create_local_section_view.html" rel="noopener" target="_blank">официальной справке «Местный разрез»</a>. Операция работает с ассоциативным видом модели. До вызова команды подготовьте в этом виде замкнутую границу без самопересечений. Для задания плоскости рассечения нужен другой ассоциативный вид с перпендикулярной плоскостью проекций.</p>
+<p>Сначала выясните, перед вами ассоциативный вид модели или линии, построенные вручную.</p>
+<ol><li>Найдите опорный вид и проверьте его связь с нужной моделью.</li><li>Вызовите команду «Местный разрез» и выберите подготовленную границу.</li><li>Задайте параметры изображения и штриховки. В v22 <a href="https://help.ascon.ru/KOMPAS/22/ru-RU/436_128_8_1_strihovka_razreza_sechenia.html" rel="noopener" target="_blank">штриховку берут из модели или настраивают вручную</a>; при ручной настройке доступны стиль, цвет, шаг и угол.</li><li>На другом виде укажите положение секущей плоскости.</li><li>Сверьте результат с геометрией модели, затем проверьте экспорт чертежа.</li></ol>
+<p>Если операция не строится, проверьте замкнутость границы и отсутствие самопересечений, принадлежность линии опорному виду и положение второго вида. Для другой версии программы сверьте эти условия с её справкой.</p>
+<p>Вспомогательный контур задаёт область операции.</p>
+<p>Линия границы на готовом чертеже нужна для чтения. После экспорта проверьте, что вспомогательная геометрия не выглядит поверхностью детали, а граница совпадает с принятым оформлением.</p>
+<p>Выполненная команда ещё не доказывает верное оформление.</p>
+<h2 id="kak-proverit-chertezh-pered-peredachey-v-proizvodstvo">Как проверить чертёж перед передачей в производство</h2>
+<p>Чертёж можно передавать в обсуждение изготовления, когда по изображениям и требованиям документации уже видны форма, размеры и положение внутреннего элемента. Местный разрез помогает прочитать геометрию и не подменяет размеры, допуски и требования к поверхностям. Смотрите итоговый PDF рядом с файлом CAD. После экспорта линии иногда читаются иначе.</p>
+<p><strong>Шаг 8. Восстановите форму по чертежу.</strong> Представьте, что модель закрыта, а автор не отвечает. Сведений должно хватить, чтобы отличить отверстие от варианта с другим дном или другой глубиной. В <a href="https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/pages/related-resources/drawing_and_sketching/" rel="noopener" target="_blank">разделе Dimensioning руководства MIT</a> полнота и однозначность размеров названы условиями описания детали для изготовления.</p>
+<ul><li>Проверьте окончание отверстия: форма дна видна и согласована с размером глубины.</li><li>Сверьте положение: базы и размеры позволяют найти ось.</li><li>Различите материал и пустоту: штриховка лежит только на теле детали.</li><li>Осмотрите границу разреза: она отличима от кромки детали.</li><li>Сопоставьте изображения: уступы и отверстия согласованы между видами.</li><li>Откройте экспортированный файл: линии, размеры и обозначения читаются.</li></ul>
+<p>Если для расчёта не хватает данных, откройте раздел о том, <a href="/razdel/chertezhi-i-dopuski.html">что должно быть на чертеже для расчёта изготовления</a>. Сверьте изображения с этим перечнем до отправки файла.</p>
+<blockquote><p>Внутренний элемент читается по чертежу: заданы форма дна, глубина и положение от баз.</p></blockquote>
+<p>Для обсуждения <a href="/">изготовления деталей по чертежам</a> подготовьте проверенный файл, материал и <a href="/blog/pochemu-partiya-menyaet-tsenu-detali.html">объём партии</a>. Пришлите комплект документации, чтобы согласовать недостающие данные перед расчётом.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq">
+<details open="">
+<summary>Можно ли передать только снимок экрана с местным разрезом?</summary>
+<div class="faq__a"><p>Для предварительного разговора снимок подходит. Для согласования изготовления нужен чертёж, на котором читаются размеры и требования.</p></div>
+</details>
+<details>
+<summary>Поможет ли цветная штриховка при печати?</summary>
+<div class="faq__a"><p>Проверьте монохромный вывод: смысл изображения должен сохраняться и без цвета.</p></div>
+</details>
+<details>
+<summary>Нужно ли присылать модель вместе с чертежом?</summary>
+<div class="faq__a"><p>Формат согласуйте с исполнителем до расчёта. Расхождения между моделью и чертежом уберите заранее, чтобы оба файла описывали одну и ту же геометрию.</p></div>
+</details>
+</div>
+<h2 id="istochniki">Источники</h2>
+<ul class="sources">
+<li><a href="https://help.ascon.ru/KOMPAS/22/ru-RU/cm_create_local_section_view.html" rel="noopener" target="_blank">АСКОН — КОМПАС-3D v22: «Местный разрез»</a> — область разреза, замкнутая граница, опорный и дополнительный виды, выбор секущей плоскости.</li>
+<li><a href="https://help.ascon.ru/KOMPAS/22/ru-RU/436_128_8_1_strihovka_razreza_sechenia.html" rel="noopener" target="_blank">АСКОН — КОМПАС-3D v22: «Штриховка»</a> — получение параметров из модели и ручная настройка штриховки.</li>
+<li><a href="https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/pages/related-resources/drawing_and_sketching/" rel="noopener" target="_blank">MIT OpenCourseWare — Engineering Drawing and Sketching</a> — , разделы Sectioning, Cross-Sectional Views и Dimensioning — мысленное рассечение, обозначение пересечённого материала и полнота размеров.</li>
+</ul>
+</article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/dlina-i-shirina-kak-opredelit-na-chertezhe.html">
+            <img src="/images/blog/dlina-i-shirina-kak-opredelit-na-chertezhe-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Чертежи и допуски</span>
+              <span class="mat-card__title">Как определить длину и ширину детали по видам и размерным линиям</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/osnovnaya-nadpis-chertezha.html">
+            <img src="/images/blog/osnovnaya-nadpis-chertezha-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Чертежи и допуски</span>
+              <span class="mat-card__title">Как выбрать форму основной надписи чертежа и заполнить её графы</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/izgotovlenie-rezbovyh-shpilek-po-chertezhu.html">
+            <img src="/images/blog/izgotovlenie-rezbovyh-shpilek-po-chertezhu-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Чертежи и допуски</span>
+              <span class="mat-card__title">Как заказать резьбовые шпильки по чертежу и согласовать требования</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выполнить и обозначить местный разрез на чертеже детали">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>
