@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как рассчитать норму времени на токарную обработку детали и партии</title>
+      <link>https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Экономика заказа</category>
+      <description>Порядок расчёта нормы времени: проходы, закрепление, измерения и наладка. Формулы, пример на деталь и партию, различия универсального станка и ЧПУ.</description>
+    </item>
+    <item>
+      <title>Что означает номинальная мощность оборудования и как оценить нагрузку</title>
+      <link>https://ironex.tech/blog/nominalnaya-moshchnost-oborudovaniya.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/nominalnaya-moshchnost-oborudovaniya.html</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Что означает номинальная мощность: различия кВт, кВА и кВт·ч, расчёт тока и момента, режимы двигателя и проверка характеристик станка перед заказом.</description>
+    </item>
+    <item>
+      <title>Как выбрать металлический лист для изготовления детали</title>
+      <link>https://ironex.tech/blog/metallicheskie-listy.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/metallicheskie-listy.html</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Сравнение металлических листов для изготовления деталей: материал, прокатка, покрытие, толщина, гибка и сварка. Расход заготовок и проверка перед заказом.</description>
+    </item>
     <item>
       <title>Как выполнить и обозначить местный разрез на чертеже детали</title>
       <link>https://ironex.tech/blog/mestnyj-razrez-na-chertezhe.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Пошаговая тренировка сварки электродами: подготовка, подключение, настройка тока, первый валик и соединение деталей. Как распознать ошибки и проверить результат.</description>
-    </item>
-    <item>
-      <title>Что означает «инкрементальный» и как понимать этот термин в работе станка</title>
-      <link>https://ironex.tech/blog/inkrementalnyy-eto.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/inkrementalnyy-eto.html</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Инкрементальный — связанный с приращением. На примерах ЧПУ и энкодеров разбираем смещение от текущей точки и отличие от абсолютного отсчёта.</description>
-    </item>
-    <item>
-      <title>Как определить длину и ширину детали по видам и размерным линиям</title>
-      <link>https://ironex.tech/blog/dlina-i-shirina-kak-opredelit-na-chertezhe.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/dlina-i-shirina-kak-opredelit-na-chertezhe.html</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Чертежи и допуски</category>
-      <description>Пошаговый разбор чертежа детали: как сопоставить виды, найти длину, ширину и толщину, учесть выступы и заметить недостающие размеры.</description>
-    </item>
-    <item>
-      <title>Чем и как варить нержавейку: от марки стали до проверки шва</title>
-      <link>https://ironex.tech/blog/chem-varit-nerzhaveyku.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/chem-varit-nerzhaveyku.html</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Как выбрать TIG, полуавтомат или электроды для нержавейки. Подбор присадки и газа, подготовка стыка, защита корня и проверка соединения.</description>
     </item>
   </channel>
 </rss>

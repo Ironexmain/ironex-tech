@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Нормы времени на токарную обработку: расчёт детали и партии</title>
+  <meta name="description" content="Порядок расчёта нормы времени: проходы, закрепление, измерения и наладка. Формулы, пример на деталь и партию, различия универсального станка и ЧПУ." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html#article",
+      "headline": "Как рассчитать норму времени на токарную обработку детали и партии",
+      "description": "Порядок расчёта нормы времени: проходы, закрепление, измерения и наладка. Формулы, пример на деталь и партию, различия универсального станка и ЧПУ.",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/normy-vremeni-na-tokarnuyu-obrabotku-cover.webp",
+      "articleSection": "Экономика заказа",
+      "keywords": [
+        "нормы времени на токарную обработку",
+        "расчёт времени токарной обработки",
+        "машинное время токарной обработки",
+        "нормативы времени токарных работ",
+        "штучно-калькуляционное время"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Как рассчитать норму времени на токарную обработку детали и партии"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как посчитать норму времени на токарную деталь?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сложите машинное время проходов и неперекрываемые действия по выбранной методике. Подготовку партии разделите на число деталей и прибавьте к штучному времени. У каждой величины оставьте источник: чертёж, карту, хронометраж или пометку, что число учебное."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем штучное время отличается от штучно-калькуляционного?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Штучное время повторяется с каждой деталью: резание и действия вне него. Штучно-калькуляционное в этой модели больше на долю подготовки партии. При партии из одной детали эта доля равна всей подготовке. При большой партии та же наладка даёт меньше минут на деталь."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли оценить заказ только по времени резания?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, для заказа этого мало. Время резания составляет только часть нормы. Закрепление, контроль, обслуживание и подготовка способны занять больше самого прохода. Для сравнения заказов нужен одинаковый состав затрат."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что меняется в расчёте для токарного станка с ЧПУ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Отдельно считают цикл программы, занятость станка и труд оператора. Действие, которое оператор делает во время цикла, целиком ко времени станка не прибавляют. В расчёт попадают программирование, наладка, пробная деталь, быстрые ходы и смены инструмента, если методика относит их к этой норме."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему учебный пример нельзя переносить в производство?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В нём нет материала, твёрдости, допуска и шероховатости, а режимы и добавки заданы для проверки арифметики. Нормативная карта не использовалась. Для заказа эти данные выясняют и заново считают проходы."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Почему время резания ещё не показывает трудоёмкость детали" />
+  <meta property="og:description" content="Порядок расчёта нормы времени: проходы, закрепление, измерения и наладка. Формулы, пример на деталь и партию, различия универсального станка и ЧПУ." />
+  <meta property="og:url" content="https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/normy-vremeni-na-tokarnuyu-obrabotku-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-13" />
+  <meta property="article:modified_time" content="2026-12-13" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Почему время резания ещё не показывает трудоёмкость детали" />
+  <meta name="twitter:description" content="Порядок расчёта нормы времени: проходы, закрепление, измерения и наладка. Формулы, пример на деталь и партию, различия универсального станка и ЧПУ." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/normy-vremeni-na-tokarnuyu-obrabotku-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как рассчитать норму времени на токарную обработку детали и партии">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Как рассчитать норму времени на токарную обработку детали и партии</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#iz-chego-skladyvaetsya-norma-vremeni-na-detal">Из чего складывается норма времени на деталь</a></li>
+<li><a href="#shag-1-soberite-dannye-chertezha-zagotovki-i-partii">Шаг 1. Соберите данные чертежа, заготовки и партии</a></li>
+<li><a href="#shag-2-proverte-chto-uzhe-vklyucheno-v-normativ">Шаг 2. Проверьте, что уже включено в норматив</a></li>
+<li><a href="#shag-3-razbeyte-obrabotku-na-perehody-i-prohody">Шаг 3. Разбейте обработку на переходы и проходы</a></li>
+<li><a href="#shag-4-rasschitayte-mashinnoe-vremya-kazhdogo-prohoda">Шаг 4. Рассчитайте машинное время каждого прохода</a></li>
+<li><a href="#shag-5-dobavte-deystviya-vne-rezaniya">Шаг 5. Добавьте действия вне резания</a></li>
+<li><a href="#shag-6-raspredelite-podgotovku-na-partiyu">Шаг 6. Распределите подготовку на партию</a></li>
+<li><a href="#chto-pereschitat-dlya-stanka-s-chpu">Что пересчитать для станка с ЧПУ?</a></li>
+<li><a href="#shag-7-proverte-oshibki-i-granitsy-rascheta">Шаг 7. Проверьте ошибки и границы расчёта</a></li>
+<li><a href="#kak-ispolzovat-normu-pri-raschete-stoimosti-zakaza">Как использовать норму при расчёте стоимости заказа?</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как рассчитать норму времени на токарную обработку детали и партии">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Как рассчитать норму времени на токарную обработку детали и партии</h1>
+        <p class="lede">Порядок расчёта нормы времени: проходы, закрепление, измерения и наладка. Формулы, пример на деталь и партию, различия универсального станка и ЧПУ.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Экономика заказа</span>
+            <time datetime="2026-12-13">Опубликовано 13 декабря 2026</time>
+
+            <span>12 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/normy-vremeni-na-tokarnuyu-obrabotku-cover.webp" alt="Как рассчитать норму времени на токарную обработку детали и партии" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+<p class="prose__lede">Нормы времени на токарную обработку считают по переходам. Сначала берут время резания, затем неперекрываемые действия и остальные затраты по выбранной методике. Подготовку делят на партию. Для проверки нужны чертёж, маршрут, режимы и список затрат, которые норматив уже включает.</p>
+<h2 id="iz-chego-skladyvaetsya-norma-vremeni-na-detal">Из чего складывается норма времени на деталь</h2>
+<p>В этом расчёте норма времени на токарную обработку складывается из машинного времени, действий вне резания и доли подготовки партии. Машинное время — движение инструмента по металлу на рабочих режимах. К действиям вне резания относят закрепление, подводы, измерения и смену пластины, если они не идут параллельно с резанием. Штучное время повторяют на каждой детали, а к штучно-калькуляционному прибавляют подготовку, делённую на <a href="/blog/kak-opredelit-ekonomicheski-razumnyy-razmer-partii.html">размер партии</a>.</p>
+<p>Одно время резания полную норму не покрывает.</p>
+<p>Расчёт ведут технолог, нормировщик и заказчик, который сверяет калькуляцию подрядчика. Берут чертёж, маршрут и режимы, затем раскладывают обработку на проходы. К машинному времени прибавляют остальные затраты и получают минуты на деталь и на партию.</p>
+<p>У каждой строки оставляют основание: геометрию, карту, хронометраж или явное учебное допущение. Второй специалист тогда восстановит сумму без устных пояснений.</p>
+<blockquote><p>Сокращение времени резания уменьшает только эту часть нормы. Подготовку и действия вне резания оценивают отдельно.</p></blockquote>
+<p>По составу нормы видно трудоёмкость детали и загрузку станка. Срок заказа по календарю считают отдельно: в него входят очередь и свободные ресурсы.</p>
+<div class="cta ui" data-cta="inline" id="cta">
+<div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+<div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+<a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как рассчитать норму времени на токарную обработку детали и партии">Прислать чертёж на почту</a>
+</div>
+<h2 id="shag-1-soberite-dannye-chertezha-zagotovki-i-partii">Шаг 1. Соберите данные чертежа, заготовки и партии</h2>
+<p><img alt="Патрик Кёниг обрабатывает металл на токарном станке в мастерской авианосца «Гарри С. Трумэн»" decoding="async" height="784" loading="lazy" src="/images/blog/normy-vremeni-na-tokarnuyu-obrabotku-1.webp" width="1000"/></p>
+<p><em>Токарная обработка металла в механической мастерской авианосца «Гарри С. Трумэн», 2007 год. Фото: <a href="https://commons.wikimedia.org/wiki/File:US_Navy_070822-N-8923M-142_Machinery_Repairman_2nd_Class_Patrick_Koenig_machines_metal_on_a_lathe_in_the_machine_shop_of_Nimitz-class_aircraft_carrier_USS_Harry_S._Truman_%28CVN_75%29.jpg" rel="nofollow noopener" target="_blank">U.S. Navy photo by Seaman Kevin T. Murray Jr.</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>Повторяемый расчёт начинается с детали, заготовки и условий цеха. Чертёж фиксирует результат, маршрут — способ его получить. Вал с теми же наружными размерами может требовать другого закрепления, инструмента и контроля. Партию указывают до арифметики: на её размер делят подготовку, без этого штучно-калькуляционные минуты не собрать.</p>
+<p>Соберите пять групп сведений:</p>
+<ul><li>По чертежу и спецификации: материал, размеры, допуски, <a href="/blog/dopuski-i-sherohovatost-bez-lishnego-udorozhaniya.html">шероховатость</a>, правила приёмки.</li><li>По заготовке: размеры, состояние поставки, твёрдость, состояние поверхности.</li><li>По маршруту: базы, закрепление, установы, переходы, контрольные действия.</li><li>По оборудованию: станок, обороты, подачи, оснастка, режущий инструмент.</li><li>По заказу: число деталей, повторяемость запуска, состав сопроводительных документов.</li></ul>
+<p>В учебном примере один оператор ведёт детали по одной на универсальном станке. Условно берём диаметр заготовки 60 мм, конечный диаметр 55 мм, длину обработки 90 мм и партию 20 деталей.</p>
+<p>Все эти числа — допущения, чтобы проверить арифметику.</p>
+<p>Материал, твёрдость, допуск и шероховатость в примере не заданы. Поэтому выбранные режимы остаются учебными и в цеховой расчёт не идут.</p>
+<h2 id="shag-2-proverte-chto-uzhe-vklyucheno-v-normativ">Шаг 2. Проверьте, что уже включено в норматив</h2>
+<p>Карта нормативов показывает, для какого оборудования и какой работы взято время, и какие действия это время уже покрывает. Измерение, обслуживание и смена инструмента могут входить в табличную величину или стоять отдельной строкой. Одно название сборника без номера карты состав затрат не раскрывает.</p>
+<p>Дифференцированные карты дробят действия мельче, а укрупнённые собирают их в крупные элементы. Выбор зависит от задачи и от устройства цеха. Степень укрупнения сама по себе полноту нормы не доказывает.</p>
+<p>В расчёте записывают название справочника, издание, год, номер карты, тип производства, группу оборудования и условия применения. Отдельно отмечают, куда отнесены подготовка, контроль и замена инструмента.</p>
+<blockquote><p>Сначала выясните, какие действия таблица уже учла. Затем решайте, что ставить отдельной строкой.</p></blockquote>
+<p>Без конкретной карты расчёт остаётся оценкой.</p>
+<p>Процент на обслуживание или отдых ставят только вместе с величиной, базой начисления и условиями применения. В учебном примере карту не открываем и задаём добавки явно, без скрытых коэффициентов.</p>
+<h2 id="shag-3-razbeyte-obrabotku-na-perehody-i-prohody">Шаг 3. Разбейте обработку на переходы и проходы</h2>
+<p>Время считают по конкретному маршруту детали. Сначала выделяют установы, затем переходы и проходы. Установ связан с закреплением, переход — с обработкой поверхности, проход — с отдельным движением резания. Несколько черновых проходов и чистовой часто идут при одном закреплении, поэтому эти три количества учитывают раздельно.</p>
+<p>Для сборки маршрута пригодится разбор, <a href="/blog/tekhnologicheskiy-protsess-tokarnoy-obrabotki.html">как составить технологический процесс токарной обработки</a>. В маршрут кладут нужные переходы: черновое и чистовое точение, растачивание, торцевание, канавки, отрезку, резьбу.</p>
+<p>Припуск снимают по переходам. В примере разница диаметров 60 - 55 = 5 мм, радиальный припуск 5 / 2 = 2,5 мм.</p>
+<p>Радиальный припуск условно делим на два черновых прохода по 1 мм и чистовой проход 0,5 мм.</p>
+<p>Глубины проходов здесь нужны для арифметики примера.</p>
+<p>Путь каждого прохода берём 100 мм: 90 мм рабочей длины и 10 мм на врезание и перебег.</p>
+<p>Для торца проверяют радиальный путь. У канавки и отрезки смотрят направление подачи, у резьбы — шаг, число проходов и возвраты. Формулу продольного точения на другое движение переносят только после проверки пути.</p>
+<h2 id="shag-4-rasschitayte-mashinnoe-vremya-kazhdogo-prohoda">Шаг 4. Рассчитайте машинное время каждого прохода</h2>
+<p>Основное машинное время зависит от подачи, оборотов и пути инструмента. При постоянных оборотах и подаче на оборот время прохода равно пути, делённому на минутную подачу. Разные режимы считают отдельно и складывают. Каждый новый проход прибавляет к сумме своё собственное время.</p>
+<p>Формулы оборотов и времени одного прохода приведены в <a href="https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-turning-metric-enu.pdf" rel="noopener" target="_blank">метрическом справочнике Sandvik Coromant</a>. Обороты согласуют со скоростью резания так:</p>
+<p><strong>n = 1000 × V / (π × D)</strong></p>
+<p>V — скорость в м/мин, D — диаметр участка в мм, n — обороты в минуту. Диаметр берут по тому участку, который режут. Расчётные обороты сверяют со станком: в паспорте может не оказаться точной величины.</p>
+<p>Для нескольких проходов время суммируют:</p>
+<p><strong>Tо = Σ[Lj / (sj × nj)]</strong></p>
+<p>L — путь в мм, s — подача в мм/об, индекс j — номер прохода. Результат получается в минутах.</p>
+<p>Все числа таблицы условные.</p>
+<table><thead><tr><th>Проход</th><th>Путь, мм</th><th>Подача, мм/об</th><th>Обороты, об/мин</th><th>Расчёт, мин</th></tr></thead><tbody><tr><td>Черновой первый</td><td>100</td><td>0,25</td><td>800</td><td>100 / (0,25 × 800) = 0,5</td></tr><tr><td>Черновой второй</td><td>100</td><td>0,25</td><td>800</td><td>100 / (0,25 × 800) = 0,5</td></tr><tr><td>Чистовой</td><td>100</td><td>0,1</td><td>1000</td><td>100 / (0,1 × 1000) = 1</td></tr><tr><td>Всего</td><td>300</td><td>Разная</td><td>Разные</td><td>2</td></tr></tbody></table>
+<p>Время 2 мин собрано из трёх отдельных расчётов.</p>
+<p>Если подача и обороты совпадают, запись короче: <strong>Tо = L × i / (s × n)</strong>. Буква i — число одинаковых проходов.</p>
+<p>Разгон, торможение и холостые ходы в эти 2 минуты не входят. Торцевание при постоянной скорости резания считают отдельно: обороты меняются по радиусу и упираются в предел станка.</p>
+<h2 id="shag-5-dobavte-deystviya-vne-rezaniya">Шаг 5. Добавьте действия вне резания</h2>
+<p>Штучное время в этой модели собирают из машинного времени и затрат, которые резание не перекрывает. Сюда входят закрепление и снятие, управление станком, подводы, измерения и замена инструмента. Для каждого действия нужны длительность и место в составе нормы. Повторно то же действие не добавляют, если выбранная карта его уже содержит.</p>
+<p>Состав штучного времени разобран в <a href="https://repo.ssau.ru/bitstream/Uchebnye-izdaniya/Osnovy-organizacii-proizvodstva-114332/1/978-5-7883-2153-0_2024.pdf#page=55" rel="noopener" target="_blank">пособии Самарского университета, с. 55–56</a>: основное и вспомогательное время, обслуживание, отдых и личные надобности. В нашем примере эти части заданы отдельно.</p>
+<p>Длительность берут из применимой карты или из описанного хронометража. В протоколе замера фиксируют станок, оснастку, деталь, порядок действий и границы интервала.</p>
+<p>В учебной модели на деталь условно кладём 0,8 мин вспомогательного времени, 0,2 мин обслуживания и 0,1 мин на отдых и личные нужды.</p>
+<p><strong>Tшт = 2 + 0,8 + 0,2 + 0,1 = 3,1 мин.</strong></p>
+<p>Эти добавки показывают сложение. Нормативными величинами они не служат.</p>
+<p>В случае из статьи Modern Machine Shop число деталей на инструмент выросло с 10–15 до 75. От этого меняется, как часто в партии меняют инструмент. Сколько минут длится одна замена, статья не пишет.</p>
+<p>Из стойкости в деталях минуты простоя не вывести.</p>
+<p>Ещё нужно понять, какие действия при замене останавливают станок, а какие оператор делает параллельно. Сумма всех длительностей без проверки перекрытий завышает занятость оборудования.</p>
+<h2 id="shag-6-raspredelite-podgotovku-na-partiyu">Шаг 6. Распределите подготовку на партию</h2>
+<p>Подготовку партии делят на число деталей и прибавляют к штучному времени. Для последовательной работы без перекрытий хватает двух формул. Штучно-калькуляционное время равно Tшт + Tпз / N, а время всей партии равно Tпз + N × Tшт. N обозначает число деталей, Tпз — подготовку сразу на всю партию.</p>
+<p>Соотношение Tшт-к = Tшт + Tпз / N соответствует формуле (19) в <a href="https://repo.ssau.ru/bitstream/Uchebnye-izdaniya/Osnovy-organizacii-proizvodstva-114332/1/978-5-7883-2153-0_2024.pdf#page=55" rel="noopener" target="_blank">пособии Самарского университета, с. 55</a>. Формулу времени партии получаем умножением этого выражения на N. Здесь Tпз включает подготовительные и заключительные действия для партии.</p>
+<p>Условно берём подготовку 30 мин. На партию из 20 деталей приходится 30 / 20 = 1,5 мин.</p>
+<p>Исходные величины в таблице учебные.</p>
+<table><thead><tr><th>Показатель</th><th>Значение</th><th>Основание</th></tr></thead><tbody><tr><td>Основное время</td><td>2 мин</td><td>Сумма трёх проходов</td></tr><tr><td>Штучное время</td><td>3,1 мин</td><td>2 + 0,8 + 0,2 + 0,1</td></tr><tr><td>Подготовка партии</td><td>30 мин</td><td>Условное допущение</td></tr><tr><td>Размер партии</td><td>20 деталей</td><td>Условие примера</td></tr><tr><td>Штучно-калькуляционное время</td><td>4,6 мин/деталь</td><td>3,1 + 30 / 20</td></tr><tr><td>Время партии</td><td>92 мин</td><td>30 + 20 × 3,1</td></tr></tbody></table>
+<p>Встречная проверка даёт те же 92 мин.</p>
+<p>Если подготовка остаётся прежней, её доля на деталь сокращается с ростом партии, но для нового запуска ту же величину Tпз нужно обосновать отдельно. Повторный заказ иногда обходится без полной наладки.</p>
+<p>В 92 минуты не входят прочие переходы, перевозка между участками, ожидание материала и очередь к станку. Наладку второй раз внутрь штучного времени не кладут.</p>
+<h2 id="chto-pereschitat-dlya-stanka-s-chpu">Что пересчитать для станка с ЧПУ?</h2>
+<p>На токарном станке с ЧПУ раздельно считают автоматический цикл, занятость станка и труд оператора. Программа ведёт движения, однако подготовка, закрепление, контроль и обслуживание остаются в маршруте. Ручную работу, которую оператор успевает сделать во время цикла, целиком к занятости станка не прибавляют.</p>
+<p>На универсальном станке проверьте, где оператор сам ведёт переход и подачу. На ЧПУ отдельно смотрят программирование, наладку, пробную деталь, быстрые ходы, разгоны и смену инструмента. Контроль и подготовку разносят по методике, принятой для данного расчёта.</p>
+<p>Режимы зависят от пластины и условий резания. Другая пластина может изменить минутную подачу и частоту остановок на замену.</p>
+<blockquote><p><strong>Факт.</strong> В случае из статьи Modern Machine Shop замена инструмента сократила цикл. Было 8 мин 5 с, стало 1 мин 23 с.</p></blockquote>
+<p>В том же случае шероховатость улучшилась с 38 до 20 микродюймов Ra. Цикл сократился, и поверхность стала ровнее.</p>
+<p>На произвольный заказ этот случай не переносят.</p>
+<p>Оценку программы сверяют с фактическим прогоном. Расхождение разбирают по событиям: предел оборотов, разгон, останов, смена инструмента, контроль.</p>
+<p>Для загрузки станка нужен интервал его занятости. Для нормы оператора нужен список его действий и пометка, что из них перекрыто циклом. Один показатель другой не заменяет.</p>
+<h2 id="shag-7-proverte-oshibki-i-granitsy-rascheta">Шаг 7. Проверьте ошибки и границы расчёта</h2>
+<p>Расчёт готов к согласованию, когда другой человек восстанавливает каждый переход и конечную сумму по общим единицам. Должны быть ясны происхождение чисел и состав нормы: путь, подача, обороты и добавки вне резания. Ошибку смотрят вместе с последствием, иначе пометка «проверено» не показывает, откуда разошлись минуты.</p>
+<p>Перед согласованием пройдите список:</p>
+<ul><li>Припуск на диаметр принят за радиальный. Появятся лишние проходы. Пересчитайте разность диаметров и разделите её пополам.</li><li>Число проходов стоит в знаменателе. Время падает, хотя объём обработки больше. Сложите время каждого прохода отдельно.</li><li>Перепутаны мм/об и мм/мин. Подача выходит неверной. Подпишите единицу у каждого числа.</li><li>Измерения попали в норму дважды. Сумма завышена. Сопоставьте отдельные строки с составом карты.</li><li>Перекрытия не учтены. Длительности сложили лишний раз. Отметьте, что идёт последовательно, а что параллельно.</li><li>Подготовку начислили повторно. Итог партии завышен. Сверьте Tпз и состав штучного времени.</li></ul>
+<p>Поправки на материал, твёрдость, поверхность, охлаждение и жёсткость ставят только при известных условиях.</p>
+<p>Множителя «для <a href="/blog/obrabotka-nerzhaveyuschey-stali-na-chpu-chto-ukazat-v-zayavke.html">нержавейки</a>» в расчёте нет.</p>
+<p>Сравнивая точение с фрезерованием, сверлением или шлифованием, берите одинаково собранные показатели одного маршрута. Таблица минут без геометрии, режимов и состава операций разницу трудоёмкости не объяснит.</p>
+<h2 id="kak-ispolzovat-normu-pri-raschete-stoimosti-zakaza">Как использовать норму при расчёте стоимости заказа?</h2>
+<p>Перед умножением нормы на ставку сначала выясните, какие затраты эта ставка уже закрывает. В ставку могут входить труд оператора, занятость станка или более широкий набор расходов предприятия. Чужие коммерческие предложения имеет смысл сравнивать после сверки состава времени и состава ставки.</p>
+<p>Одинаковая цена минуты часто прячет разный состав работ.</p>
+<p>Отдельно проверяют наладку, инструмент, контроль и накладные расходы. Если ставка их уже включает, повторная строка требует пояснения. Материал и работы на стороне показывают так, как устроена конкретная калькуляция.</p>
+<blockquote><p><strong>Мнение.</strong> Сравнивая предложения подрядчиков, сначала запросите состав работ и затрат. По одной итоговой норме цену не выбрать.</p></blockquote>
+<p>Из каких статей складывается цена металлообработки, видно на странице <a href="/ceny.html">цен</a>. Учебные 92 минуты описывают только модель партии из примера. Календарный срок дополнительно зависит от снабжения, очереди, внешних операций и приёмки.</p>
+<p>Если нужны <a href="/tokarnaya.html">токарные работы по чертежу</a>, передайте чертёж, материал, размер партии, сведения о заготовке и требования приёмки. Попросите указать в ответе переходы, подготовку, контроль и границы нормы.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq">
+<details open="">
+<summary>Как посчитать норму времени на токарную деталь?</summary>
+<div class="faq__a"><p>Сложите машинное время проходов и неперекрываемые действия по выбранной методике. Подготовку партии разделите на число деталей и прибавьте к штучному времени. У каждой величины оставьте источник: чертёж, карту, хронометраж или пометку, что число учебное.</p></div>
+</details>
+<details>
+<summary>Чем штучное время отличается от штучно-калькуляционного?</summary>
+<div class="faq__a"><p>Штучное время повторяется с каждой деталью: резание и действия вне него. Штучно-калькуляционное в этой модели больше на долю подготовки партии. При партии из одной детали эта доля равна всей подготовке. При большой партии та же наладка даёт меньше минут на деталь.</p></div>
+</details>
+<details>
+<summary>Можно ли оценить заказ только по времени резания?</summary>
+<div class="faq__a"><p>Нет, для заказа этого мало. Время резания составляет только часть нормы. Закрепление, контроль, обслуживание и подготовка способны занять больше самого прохода. Для сравнения заказов нужен одинаковый состав затрат.</p></div>
+</details>
+<details>
+<summary>Что меняется в расчёте для токарного станка с ЧПУ?</summary>
+<div class="faq__a"><p>Отдельно считают цикл программы, занятость станка и труд оператора. Действие, которое оператор делает во время цикла, целиком ко времени станка не прибавляют. В расчёт попадают программирование, наладка, пробная деталь, быстрые ходы и смены инструмента, если методика относит их к этой норме.</p></div>
+</details>
+<details>
+<summary>Почему учебный пример нельзя переносить в производство?</summary>
+<div class="faq__a"><p>В нём нет материала, твёрдости, допуска и шероховатости, а режимы и добавки заданы для проверки арифметики. Нормативная карта не использовалась. Для заказа эти данные выясняют и заново считают проходы.</p></div>
+</details>
+</div>
+<h2 id="istochniki">Источники</h2>
+<ul class="sources">
+<li><a href="https://www.mmsonline.com/articles/changing-cutting-tools-reduces-cycle-time-by-7-minutes-in-hard-turning-application" rel="noopener" target="_blank">Changing Cutting Tools Reduces Cycle Time by 7 Minutes in Hard Turning Application</a> — Modern Machine Shop. Подтверждающие фрагменты: “Cycle time was reduced from 8 minutes, 5 seconds to 1 minute, 23 seconds”; “turn 75 parts per tool instead of 10 to 15”; “improved the surface finish from 38- to 20-microinch Ra.”</li>
+<li><a href="https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-turning-metric-enu.pdf" rel="noopener" target="_blank">Formulas and definitions for turning — Metric</a> — Sandvik Coromant: обороты шпинделя, время одного прохода и единицы величин.</li>
+<li><a href="https://repo.ssau.ru/bitstream/Uchebnye-izdaniya/Osnovy-organizacii-proizvodstva-114332/1/978-5-7883-2153-0_2024.pdf#page=55" rel="noopener" target="_blank">Основы организации производства машиностроительного предприятия</a> — И. Г. Абрамова, Самарский университет, 2024, с. 55–56: состав штучного времени и доля подготовки партии. Учебные режимы и добавки нашего примера из пособия не заимствованы.</li>
+</ul>
+</article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/kupit-tverdosplavnye-plastiny-dlya-tokarnoy-obrabotki.html">
+            <img src="/images/blog/kupit-tverdosplavnye-plastiny-dlya-tokarnoy-obrabotki-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Как подобрать твердосплавные пластины под задачу точения</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/tekhnologicheskiy-protsess-tokarnoy-obrabotki.html">
+            <img src="/images/blog/tekhnologicheskiy-protsess-tokarnoy-obrabotki-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Как строят технологический процесс токарной обработки детали по чертежу</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/obrabotka-na-tokarnom-stanke.html">
+            <img src="/images/blog/obrabotka-na-tokarnom-stanke-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Как обрабатывают детали на токарном станке: от заготовки до контроля</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как рассчитать норму времени на токарную обработку детали и партии">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>
