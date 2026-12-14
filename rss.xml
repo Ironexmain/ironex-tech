@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как выбрать режим отпуска стали после закалки и проверить результат</title>
+      <link>https://ironex.tech/blog/otpusk-stali-posle-zakalki.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/otpusk-stali-posle-zakalki.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Для чего нужен отпуск стали после закалки, как выбирают температуру, выдержку и охлаждение. Что сверить у сталей 45, 40Х и Р6М5 и как принимают детали.</description>
+    </item>
+    <item>
+      <title>Что такое олово и когда для детали нужен металл, сплав или покрытие</title>
+      <link>https://ironex.tech/blog/olovo-eto-svoystva-i-primenenie.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/olovo-eto-svoystva-i-primenenie.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Свойства и применение олова: чем чистый металл отличается от припоя и бронзы, зачем нужно лужение и что проверить при выборе материала для детали.</description>
+    </item>
+    <item>
+      <title>Как работает аргонодуговая сварка и что определяет качество шва</title>
+      <link>https://ironex.tech/blog/obzor-argonodugovoy-svarki.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/obzor-argonodugovoy-svarki.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Принцип работы TIG, виды аргонодуговой сварки и особенности швов. Как связаны материал, газовая защита и дефекты, что указать в заказе на сварной узел.</description>
+    </item>
     <item>
       <title>Как рассчитать норму времени на токарную обработку детали и партии</title>
       <link>https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0300</pubDate>
       <category>Материалы</category>
       <description>Сравнение алюминиевых профилей для деталей: сечение, сплав, состояние поставки, раскрой, фрезерование и гибка. Что указать в чертеже и заявке.</description>
-    </item>
-    <item>
-      <title>Что такое экзотермическая реакция и как её тепло используют в металлургии</title>
-      <link>https://ironex.tech/blog/ekzotermicheskaya-reakciya-eto.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/ekzotermicheskaya-reakciya-eto.html</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Экзотермическая реакция выделяет теплоту. Разбираем знак ΔH, отличие от горения и применение в термитной сварке, выплавке стали и литье.</description>
-    </item>
-    <item>
-      <title>Как проверить размеры и геометрию детали по чертежу</title>
-      <link>https://ironex.tech/blog/kontrol-razmerov-detalej.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/kontrol-razmerov-detalej.html</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Контроль качества</category>
-      <description>Как выбрать средство контроля размеров деталей, проверить геометрию и оформить приёмку. Таблица методов, пример расчёта и состав протокола.</description>
-    </item>
-    <item>
-      <title>Как научиться варить электродами с нуля: от первой дуги до соединения деталей</title>
-      <link>https://ironex.tech/blog/kak-pravilno-varit-svarkoy-elektrodami-novichku.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/kak-pravilno-varit-svarkoy-elektrodami-novichku.html</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Пошаговая тренировка сварки электродами: подготовка, подключение, настройка тока, первый валик и соединение деталей. Как распознать ошибки и проверить результат.</description>
     </item>
   </channel>
 </rss>

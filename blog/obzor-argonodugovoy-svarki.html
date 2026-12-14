@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Обзор аргонодуговой сварки: принцип работы, виды и швы</title>
+  <meta name="description" content="Принцип работы TIG, виды аргонодуговой сварки и особенности швов. Как связаны материал, газовая защита и дефекты, что указать в заказе на сварной узел." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/obzor-argonodugovoy-svarki.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/obzor-argonodugovoy-svarki.html#article",
+      "headline": "Как работает аргонодуговая сварка и что определяет качество шва",
+      "description": "Принцип работы TIG, виды аргонодуговой сварки и особенности швов. Как связаны материал, газовая защита и дефекты, что указать в заказе на сварной узел.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/obzor-argonodugovoy-svarki.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/obzor-argonodugovoy-svarki-cover.webp",
+      "articleSection": "Технологии",
+      "keywords": [
+        "обзор аргонодуговой сварки",
+        "принцип работы аргонодуговой сварки",
+        "виды аргонодуговой сварки",
+        "швы аргонодуговой сварки"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Как работает аргонодуговая сварка и что определяет качество шва"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Почему алюминий при TIG варят переменным током?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В аргоне оксид снимает фаза с положительным электродом, а плавит металл фаза с отрицательным. Постоянный ток только с отрицательным электродом очищающей половины не даёт. В описанной практике на алюминий переключаются на переменный ток. Пруток подают после удаления оксидной плёнки, иначе оксиды попадают в шов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли варить TIG смесью аргона с углекислым газом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Такие смеси применяют в MIG. В TIG они сразу загрязняют шов."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Зачем закрывать аргоном обратную сторону шва на нержавейке?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Горячую обратную сторону нержавейки закрывают аргоном, чтобы исключить контакт с кислородом. Эту подачу указывают в технологии стыка."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой расход аргона ставят на аргонодуговую сварку?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Один источник даёт ориентир 15–20 куб. футов/ч, около 7,1–9,4 л/мин. Другой приводит расход своей мастерской: около 20–25 куб. футов/ч, или 9,4–11,8 л/мин. Это пример одного поста. Аргон тяжелее гелия, и при аргоне расход меньше."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что приложить к чертежу, когда заказываете сварной узел?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Приложите редакцию чертежа, марки и толщины, число узлов и будет ли повтор. Напишите среду работы, нужна ли герметичность, допуски и поверхности под обработку. Укажите, как защищён корень и открыт ли стык для горелки. Трудоёмкость считают по подготовке, доступу, контролю и длине шва вместе."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Ровный TIG-шов ещё не означает прочное соединение" />
+  <meta property="og:description" content="Принцип работы TIG, виды аргонодуговой сварки и особенности швов. Как связаны материал, газовая защита и дефекты, что указать в заказе на сварной узел." />
+  <meta property="og:url" content="https://ironex.tech/blog/obzor-argonodugovoy-svarki.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/obzor-argonodugovoy-svarki-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-14" />
+  <meta property="article:modified_time" content="2026-12-14" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ровный TIG-шов ещё не означает прочное соединение" />
+  <meta name="twitter:description" content="Принцип работы TIG, виды аргонодуговой сварки и особенности швов. Как связаны материал, газовая защита и дефекты, что указать в заказе на сварной узел." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/obzor-argonodugovoy-svarki-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как работает аргонодуговая сварка и что определяет качество шва">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Как работает аргонодуговая сварка и что определяет качество шва</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#kogda-tig-podhodit-dlya-izgotovleniya-uzla-po-chertezhu">Когда TIG подходит для изготовления узла по чертежу</a></li>
+<li><a href="#kak-duga-elektrod-i-argon-formiruyut-svarochnuyu-vannu">Как дуга, электрод и аргон формируют сварочную ванну</a></li>
+<li><a href="#vidy-argonodugovoy-svarki-chto-imenno-razlichaetsya">Виды аргонодуговой сварки: что именно различается</a></li>
+<li><a href="#kak-material-menyaet-podgotovku-i-gazovuyu-zaschitu">Как материал меняет подготовку и газовую защиту</a></li>
+<li><a href="#kak-oborudovanie-i-podacha-gaza-vliyayut-na-shov">Как оборудование и подача газа влияют на шов</a></li>
+<li><a href="#stykovye-tavrovye-i-drugie-soedineniya-gde-formiruetsya-shov">Стыковые, тавровые и другие соединения: где формируется шов</a></li>
+<li><a href="#ot-podgotovki-kromok-do-kontrolya-razmerov-uzla">От подготовки кромок до контроля размеров узла</a></li>
+<li><a href="#chto-vidno-po-poverhnosti-shva-i-chto-trebuet-proverki">Что видно по поверхности шва и что требует проверки</a></li>
+<li><a href="#komu-podhodit-tig-i-chto-peredat-podryadchiku">Кому подходит TIG и что передать подрядчику</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как работает аргонодуговая сварка и что определяет качество шва">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Как работает аргонодуговая сварка и что определяет качество шва</h1>
+        <p class="lede">Принцип работы TIG, виды аргонодуговой сварки и особенности швов. Как связаны материал, газовая защита и дефекты, что указать в заказе на сварной узел.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Технологии</span>
+            <time datetime="2026-12-14">Опубликовано 14 декабря 2026</time>
+
+            <span>10 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/obzor-argonodugovoy-svarki-cover.webp" alt="Как работает аргонодуговая сварка и что определяет качество шва" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+<p class="prose__lede">Аргонодуговая сварка TIG плавит кромки дугой неплавящегося вольфрамового электрода, а аргон закрывает горячую зону от воздуха. Присадку подают отдельным прутком, когда металла кромок мало. Проплавление оценивают отдельно от ровного рисунка валика.</p>
+<h2 id="kogda-tig-podhodit-dlya-izgotovleniya-uzla-po-chertezhu">Когда TIG подходит для изготовления узла по чертежу</h2>
+<p>TIG смотрят для узла по чертежу, когда нагрев кромок и подачу прутка ведут по отдельности. Решение дают материал, толщина, форма стыка и то, что записано в чертеже. Ровный валик на фотографии пригодность процесса не показывает. До заказа сверяют доступ горелки, тепловложение, газовую защиту и порядок приёмки.</p>
+<p>Чертёж фиксирует положение шва, размеры, допуски и условия приёмки.</p>
+<p>Технолог собирает маршрут под эти условия: оснастку, порядок проходов и контроль. Открытый стык и шов в закрытом корпусе оставляют разный доступ к корню.</p>
+<p>Горелка может дойти до места, а корень после сборки уже скрыт.</p>
+<p>Режимы и типичные срывы шва ниже взяты из разборов Miller и The Fabricator. Собственных замеров режимов и испытаний аппаратов для статьи не проводили.</p>
+<p>Отличие TIG от полуавтомата разобрано отдельно: <a href="/blog/argonodugovaya-svarka-tig-i-poluavtomat.html">чем TIG отличается от полуавтоматической сварки</a>.</p>
+<blockquote><p>Пригодность TIG определяют требования к соединению и условия изготовления. Рисунок поверхности — только часть оценки готового шва.</p></blockquote>
+<div class="cta ui" data-cta="inline" id="cta">
+<div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+<div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+<a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как работает аргонодуговая сварка и что определяет качество шва">Прислать чертёж на почту</a>
+</div>
+<h2 id="kak-duga-elektrod-i-argon-formiruyut-svarochnuyu-vannu">Как дуга, электрод и аргон формируют сварочную ванну</h2>
+<p><img alt="Сварщик соединяет две стальные детали методом TIG в судовой мастерской" decoding="async" height="665" loading="lazy" src="/images/blog/obzor-argonodugovoy-svarki-1.webp" width="1000"/></p>
+<p><em>TIG-сварка двух стальных деталей в мастерской на борту авианосца. Фото: <a href="https://commons.wikimedia.org/wiki/File:US_Navy_120209-N-RG587-154_Hull_Maintenance_Technician_Fireman_Adam_Garcia_uses_a_tig_welder_to_join_two_pieces_of_steel_in_the_metalsmithing_shop.jpg" rel="nofollow noopener" target="_blank">U.S. Navy photo by Mass Communication Specialist Seaman Dean M. Cates</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>Источник держит дугу между вольфрамовым электродом и деталью. Дуга плавит основной металл и собирает сварочную ванну. Пруток вводят отдельно, когда кромкам нужен дополнительный металл: электрод при этом только держит дугу. Аргон выходит из сопла и отсекает воздух от горячей зоны.</p>
+<p>Аргон разжигает дугу легче гелия и держит её плавнее и устойчивее. Материал детали и задача шва всё равно важнее удобного старта.</p>
+<p>На схеме отдельно смотрят сопло, электрод, дугу, ванну и пруток.</p>
+<h2 id="vidy-argonodugovoy-svarki-chto-imenno-razlichaetsya">Виды аргонодуговой сварки: что именно различается</h2>
+<p>При изготовлении узла по чертежу виды TIG отличаются сразу по нескольким независимым признакам. В заявке описывают сочетание, которое подходит конкретному стыку. Механизация, присадка, род тока и импульс комбинируются свободно. Ручная сварка может идти на переменном токе с прутком, автоматическая — на постоянном без него.</p>
+<table><thead><tr><th>Признак</th><th>Варианты</th><th>Что меняется в процессе</th></tr></thead><tbody><tr><td>Степень механизации</td><td>Ручное, механизированное, автоматическое ведение</td><td>Кто ведёт горелку и команды</td></tr><tr><td>Подача присадки</td><td>Без прутка, вручную или механизмом</td><td>Как пополняется ванна</td></tr><tr><td>Род тока</td><td>Постоянный DC или переменный AC</td><td>Как дуга действует на металл</td></tr><tr><td>Изменение тока</td><td>Непрерывная дуга или импульсный режим</td><td>Характер нагрева по ходу шва</td></tr></tbody></table>
+<p>Аргон в сопле ещё не называет процесс TIG. Тот же газ используют и в сварке плавящейся проволокой.</p>
+<p>На алюминии в аргоне оксид снимает фаза с положительным электродом, а металл плавит фаза с отрицательным. Постоянный ток только с отрицательным электродом очищающей фазы не содержит. В описанной практике на алюминий поэтому берут переменный ток.</p>
+<blockquote><p><strong>Факт.</strong> При TIG-сварке алюминия фаза EP очищает поверхность от оксидного слоя, а фаза EN плавит основной металл.</p></blockquote>
+<p>Слишком большая доля EP сильно оплавляет конец вольфрама и расширяет зону травления.</p>
+<p>Импульс задаёт рисунок тока по ходу шва. Годный режим для детали собирают из материала, толщины и чертежа.</p>
+<h2 id="kak-material-menyaet-podgotovku-i-gazovuyu-zaschitu">Как материал меняет подготовку и газовую защиту</h2>
+<p>Углеродистая сталь, нержавейка и алюминий проходят TIG с разной подготовкой. Меняются род тока, очистка кромок, выбор прутка и защита корня. Доступ к обратной стороне часто решает маршрут раньше, чем марка аппарата. Таблица собирает вопросы подрядчику, карту процесса пишут отдельно под узел.</p>
+<table><thead><tr><th>Материал</th><th>Ток в примере источника</th><th>Кромки и пруток</th><th>Корень</th></tr></thead><tbody><tr><td>Углеродистая сталь, малое сечение до 1/4 дюйма (около 6,35 мм)</td><td>DCEN, электрод отрицательный</td><td>Очистка кромок, пруток под марку стали</td><td>По чертежу соединения</td></tr><tr><td>Нержавеющая сталь, тот же диапазон толщин</td><td>DCEN</td><td>Очистка кромок, пруток под марку</td><td>Аргон на горячей обратной стороне</td></tr><tr><td>Алюминий и его сплавы</td><td>Переменный ток AC</td><td>Пруток после удаления оксидной плёнки</td><td>По технологии стыка</td></tr></tbody></table>
+<p>Диапазон до 1/4 дюйма — учебный пример источника для малого сечения, не режим на любую толщину.</p>
+<p>Пруток на алюминии подают после снятия оксидной плёнки. Если подать его раньше, оксиды загрязняют металл шва.</p>
+<p>Горячую обратную сторону <a href="/blog/obrabotka-nerzhaveyuschey-stali-na-chpu-chto-ukazat-v-zayavke.html">нержавейки</a> закрывают отдельной струёй аргона, чтобы убрать кислород.</p>
+<p>Марку прутка выбирают по марке основного металла. В заявке её пишут полностью, как в сертификате на материал.</p>
+<h2 id="kak-oborudovanie-i-podacha-gaza-vliyayut-na-shov">Как оборудование и подача газа влияют на шов</h2>
+<p>Пост собирают так, чтобы он держал выбранный ток и ровную подачу газа. Источник подбирают по диапазону тока, наличию AC и DC и по сети. Горелку подбирают по рабочему току, продолжительности нагрузки и охлаждению. Газ ведут через баллон, редуктор с расходомером, шланги и плотные стыки.</p>
+<p>В комплекте также электрод, пруток, оснастка и защита сварщика. Водяной контур, если горелка его требует, входит в пост. Нагрузку горелки читают в паспорте.</p>
+<p>Торированные вольфрамовые электроды источник советует обходить: при повышенном воздействии они несут риски для здоровья и окружающей среды.</p>
+<p>Смеси аргона с CO2, привычные для MIG, в TIG сразу загрязняют шов. Один источник ставит ориентир расхода 15–20 куб. футов/ч, около 7,1–9,4 л/мин. В мастерской другого автора выходит около 20–25 куб. футов/ч, или 9,4–11,8 л/мин. Вторая вилка — рабочий пример этой мастерской.</p>
+<p>Аргон тяжелее гелия, поэтому при аргоне нужен меньший расход, чем при гелии. До покупки поста проверяют сеть, вентиляцию и место для баллона.</p>
+<h2 id="stykovye-tavrovye-i-drugie-soedineniya-gde-formiruetsya-shov">Стыковые, тавровые и другие соединения: где формируется шов</h2>
+<p>Соединение — это взаимное положение деталей, шов — металл, который их связывает. В стыке кромки сходятся торцами, в тавре одна деталь примыкает к плоскости другой. В нахлёстке листы перекрываются, в угловом соединении детали стоят под углом. От геометрии зависят ход горелки, место корня и путь газа с обратной стороны.</p>
+<p>Угловой шов и стыковой шов относятся к форме самого шва, а не к типу соединения. Угловой шов встречается и в тавре, и в нахлёстке. Катет и разделку берут из чертежа конкретного узла.</p>
+<p>Корень лежит в глубине сечения, дальше от лицевой поверхности. Его задают зазор, разделка и направление дуги.</p>
+<p>Схему стыка читают как разрез: детали, горелка, корень, ход газа сзади.</p>
+<p>Корневой проход формирует корень, заполняющие набирают сечение, облицовочный закрывает поверхность. Цепочка из нескольких проходов относится к многопроходному шву.</p>
+<p>Короткая дуга лучше держит направление нагрева и улучшает проплавление. Разделку кромок и доступ горелки фиксируют в документации до старта.</p>
+<h2 id="ot-podgotovki-kromok-do-kontrolya-razmerov-uzla">От подготовки кромок до контроля размеров узла</h2>
+<p>Изготовление узла начинают с чертежа, марки металла и правил приёмки. Затем готовят кромки, собирают детали, включают газовую защиту и варят. После остывания проверяют геометрию и швы. Прихватки, зажимы и порядок проходов сдвигают размеры вместе с погрешностью заготовок, поэтому маршрут закрывают до запуска.</p>
+<p>Последовательность удобно записать в маршрут:</p>
+<ul><li>Сверить редакцию чертежа, комплект деталей и марки материала.</li><li>Подготовить кромки и очистить стыкуемые поверхности.</li><li>Выставить зазоры, закрепить детали, поставить прихватки.</li><li>Включить защиту лица шва и корня там, где она нужна.</li><li>Выполнить проходы в согласованном порядке и закрыть окончание шва.</li><li>Проверить размеры узла и потребность в обработке.</li></ul>
+<p>Фиксация удерживает детали во время сварки. Итоговые размеры узла сверяют уже по готовой сборке.</p>
+<p>Посадочные места, если чертёж это задаёт, обрабатывают после сварки. Операцию закладывают в маршрут заранее.</p>
+<p>Перегрев нержавеющей стали меняет её цвет. Вместе с цветом падают стойкость к коррозии и механические свойства.</p>
+<p>В конце шва ток снижают постепенно и продолжают подавать пруток, чтобы не оставить кратер.</p>
+<blockquote><p>Размеры сварного узла зависят от сборки, фиксации и порядка проходов. Геометрию проверяют после сварки, даже когда заготовки пришли по чертежу.</p></blockquote>
+<h2 id="chto-vidno-po-poverhnosti-shva-i-chto-trebuet-proverki">Что видно по поверхности шва и что требует проверки</h2>
+<p>Осмотр фиксирует доступную поверхность и форму валика. Проплавление, защиту газом и корень сверяют с режимом и с чертежом. Ровная лицевая сторона описывает только то, что открыто глазу. Причину отклонения собирают из материала, режима, доступа к корню и правил приёмки в документации.</p>
+<table><thead><tr><th>Признак</th><th>Откуда он берётся</th></tr></thead><tbody><tr><td>Смена цвета нержавейки</td><td>Перегрев: вместе с цветом падают стойкость к коррозии и механические свойства</td></tr><tr><td>Кратер в конце шва</td><td>Ток оборвали резко или рано убрали пруток</td></tr><tr><td>Горячий корень нержавейки открыт воздуху</td><td>Нужна отдельная струя аргона с обратной стороны</td></tr><tr><td>Загрязнение металла шва</td><td>Пруток подан до снятия оксидной плёнки или в газе была смесь аргона с CO2</td></tr><tr><td>Искажённый шов или прожог</td><td>Слишком высокий ток</td></tr><tr><td>Сильно оплавленный конец вольфрама и широкое травление</td><td>Слишком большая доля времени EP</td></tr></tbody></table>
+<p>Допустимые отклонения и правила приёмки записывают в документации до запуска партии. На алюминии избыточный ток искажает шов и способен прожечь стенку.</p>
+<p>Подробнее о срывах шва: <a href="/blog/defekty-svarnyh-shvov-vidy-prichiny-profilaktika.html">причины и профилактика дефектов сварных швов</a>.</p>
+<h2 id="komu-podhodit-tig-i-chto-peredat-podryadchiku">Кому подходит TIG и что передать подрядчику</h2>
+<p>TIG подходит, когда узлу нужны раздельный нагрев и аккуратное формирование шва, а горелка с газом доходят до стыка. При большом объёме наплавки и жёстком сроке тот же узел сравнивают с другими процессами. Выбор делают по материалу, размеру партии, приёмке и обработке после сварки.</p>
+<blockquote><p><strong>Мнение.</strong> Для узла с жёстким корнем и точной геометрией сначала согласуют сборку, защиту и приёмку. Аппарат выбирают после этих трёх решений.</p></blockquote>
+<p>Для расчёта работ подготовьте пакет данных:</p>
+<ul><li>Чертёж с обозначением редакции и модель, если она поясняет геометрию.</li><li>Марки материала и толщины каждой стыкуемой детали.</li><li>Число узлов и ожидание повторного заказа.</li><li>Назначение, рабочую среду и требования к герметичности.</li><li>Размеры, допуски и поверхности под обработку после сварки.</li><li>Требования к швам, контролю и документам приёмки.</li></ul>
+<p>Защиту корня и доступ горелки согласуют отдельно. Закрытую корпусом обратную сторону указывают в заявке до разработки маршрута.</p>
+<p>Подготовка, оснастка, длина швов и проверки вместе задают трудоёмкость. Отсюда же видно, <a href="/ceny.html">от чего зависят цены на металлообработку</a>.</p>
+<p>Передайте чертёж на <a href="/">изготовление деталей и узлов по чертежам</a> вместе с требованиями к приёмке: обсудим процесс и состав работ.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq">
+<details open="">
+<summary>Почему алюминий при TIG варят переменным током?</summary>
+<div class="faq__a"><p>В аргоне оксид снимает фаза с положительным электродом, а плавит металл фаза с отрицательным. Постоянный ток только с отрицательным электродом очищающей половины не даёт. В описанной практике на алюминий переключаются на переменный ток. Пруток подают после удаления оксидной плёнки, иначе оксиды попадают в шов.</p></div>
+</details>
+<details>
+<summary>Можно ли варить TIG смесью аргона с углекислым газом?</summary>
+<div class="faq__a"><p>Нет. Такие смеси применяют в MIG. В TIG они сразу загрязняют шов.</p></div>
+</details>
+<details>
+<summary>Зачем закрывать аргоном обратную сторону шва на нержавейке?</summary>
+<div class="faq__a"><p>Горячую обратную сторону нержавейки закрывают аргоном, чтобы исключить контакт с кислородом. Эту подачу указывают в технологии стыка.</p></div>
+</details>
+<details>
+<summary>Какой расход аргона ставят на аргонодуговую сварку?</summary>
+<div class="faq__a"><p>Один источник даёт ориентир 15–20 куб. футов/ч, около 7,1–9,4 л/мин. Другой приводит расход своей мастерской: около 20–25 куб. футов/ч, или 9,4–11,8 л/мин. Это пример одного поста. Аргон тяжелее гелия, и при аргоне расход меньше.</p></div>
+</details>
+<details>
+<summary>Что приложить к чертежу, когда заказываете сварной узел?</summary>
+<div class="faq__a"><p>Приложите редакцию чертежа, марки и толщины, число узлов и будет ли повтор. Напишите среду работы, нужна ли герметичность, допуски и поверхности под обработку. Укажите, как защищён корень и открыт ли стык для горелки. Трудоёмкость считают по подготовке, доступу, контролю и длине шва вместе.</p></div>
+</details>
+</div>
+<h2 id="istochniki">Источники</h2>
+<ul class="sources">
+<li><a href="https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/common-tig-weld-problems" rel="noopener" target="_blank">Common TIG Weld Problems</a> — Miller.</li>
+<li><a href="https://www.thefabricator.com/thewelder/article/arcwelding/what-is-tig-welding-an-overview" rel="noopener" target="_blank">What is TIG welding? An overview</a> — The Welder, The Fabricator.</li>
+</ul>
+</article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/kupit-apparat-argonodugovoy-svarki.html">
+            <img src="/images/blog/kupit-apparat-argonodugovoy-svarki-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Как выбрать аппарат аргонодуговой сварки под материалы и задачи мастерской</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/passivaciya-nerzhaveyushchey-stali.html">
+            <img src="/images/blog/passivaciya-nerzhaveyushchey-stali-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Пассивация нержавеющей стали: зачем она нужна и как её делают на производстве</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/argonodugovaya-svarka-tig-i-poluavtomat.html">
+            <img src="/images/blog/argonodugovaya-svarka-tig-i-poluavtomat-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Аргонодуговая сварка (TIG): для каких деталей она нужна и когда хватит полуавтомата</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как работает аргонодуговая сварка и что определяет качество шва">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>
