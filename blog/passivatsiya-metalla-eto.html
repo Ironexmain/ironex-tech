@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Пассивация металла: что это и как проверить результат</title>
+  <meta name="description" content="Как пассивация защищает металл, чем отличается от травления и какие требования к обработке и приёмке детали стоит записать в заказе." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/passivatsiya-metalla-eto.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/passivatsiya-metalla-eto.html#article",
+      "headline": "Что такое пассивация металла и зачем она нужна детали после изготовления",
+      "description": "Как пассивация защищает металл, чем отличается от травления и какие требования к обработке и приёмке детали стоит записать в заказе.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/passivatsiya-metalla-eto.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/passivatsiya-metalla-eto-cover.webp",
+      "articleSection": "Заказчику",
+      "keywords": [
+        "пассивация металла",
+        "пассивация нержавеющей стали",
+        "химическая пассивация",
+        "методы пассивации",
+        "контроль пассивации",
+        "требования к пассивации"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Что такое пассивация металла и зачем она нужна детали после изготовления"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что такое пассивация металла?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Пассивация металла — защитное состояние поверхности и финиш на нержавеющей детали. Плёнка появляется на чистом металле при хроме более 10,5 % и доступе кислорода. В заказе термин раскрывают маркой, режимом и способом приёмки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему пассивацию ставят в конец изготовления?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Источник называет пассивацию последним шагом изготовления нержавеющих деталей. Расточка, сварка или контакт со стальной оснасткой после этого шага снова ставят вопрос о поверхности."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Через какое время пассивный слой становится стабильным?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "На чистом металле плёнка начинает появляться сразу, в воздухе или в среде с кислородом. До однородного стабильного слоя обычно проходит 24–48 часов. Осмотр в день обработки показывает пятна и остатки раствора. Стабильность смотрят уже после выдержки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем пассивация отличается от электрополирования?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Пассивация открывает металл для плёнки. Электрополирование поднимает блеск и меняет измеренную шероховатость примерно на 30 %. Допуск по Ra подтверждают замером."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой инструмент опасен для нержавеющей детали?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Стальной инструмент оставляет свободное железо, и это железо корродирует. Шлифовка цветов побежалости оставляет такой же след. Пескоструй вбивает в поверхность посторонние частицы. Для нержавейки держат отдельную оснастку, а случайный контакт закрывают очисткой до пассивации."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как проверяют пассивацию выдержкой в воде?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В разборе деталь циклично выдерживают в дистиллированной воде: час в воде и час на воздухе, общий срок от 24 часов. Если пробу включают в сдачу, цикл и воду переносят в процедуру партии дословно."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Почему нержавеющая деталь ржавеет и когда поможет пассивация" />
+  <meta property="og:description" content="Как пассивация защищает металл, чем отличается от травления и какие требования к обработке и приёмке детали стоит записать в заказе." />
+  <meta property="og:url" content="https://ironex.tech/blog/passivatsiya-metalla-eto.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/passivatsiya-metalla-eto-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-15" />
+  <meta property="article:modified_time" content="2026-12-15" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Почему нержавеющая деталь ржавеет и когда поможет пассивация" />
+  <meta name="twitter:description" content="Как пассивация защищает металл, чем отличается от травления и какие требования к обработке и приёмке детали стоит записать в заказе." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/passivatsiya-metalla-eto-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что такое пассивация металла и зачем она нужна детали после изготовления">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Что такое пассивация металла и зачем она нужна детали после изготовления</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#chto-takoe-passivatsiya-metalla-i-dlya-chego-ee-primenyayut">Что такое пассивация металла и для чего её применяют</a></li>
+<li><a href="#kak-obrazuetsya-passivnaya-plenka-i-pochemu-vazhna-chistota">Как образуется пассивная плёнка и почему важна чистота</a></li>
+<li><a href="#kakie-metally-passiviruyutsya-i-pochemu-sposoby-razlichayuts">Какие металлы пассивируются и почему способы различаются</a></li>
+<li><a href="#chem-passivatsiya-otlichaetsya-ot-travleniya-i-elektropoliro">Чем пассивация отличается от травления и электрополирования</a></li>
+<li><a href="#kak-vyglyadit-marshrut-detali-posle-mehanoobrabotki-i-svarki">Как выглядит маршрут детали после механообработки и сварки</a></li>
+<li><a href="#kakie-oshibki-ostavlyayut-ochagi-korrozii-na-gotovom-izdelii">Какие ошибки оставляют очаги коррозии на готовом изделии</a></li>
+<li><a href="#kogda-passivnaya-plenka-perestaet-zaschischat-metall">Когда пассивная плёнка перестаёт защищать металл</a></li>
+<li><a href="#kak-proveryayut-rezultat-i-prinimayut-partiyu">Как проверяют результат и принимают партию</a></li>
+<li><a href="#chto-ukazat-v-chertezhe-i-zayavke-na-obrabotku">Что указать в чертеже и заявке на обработку</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что такое пассивация металла и зачем она нужна детали после изготовления">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Что такое пассивация металла и зачем она нужна детали после изготовления</h1>
+        <p class="lede">Как пассивация защищает металл, чем отличается от травления и какие требования к обработке и приёмке детали стоит записать в заказе.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Заказчику</span>
+            <time datetime="2026-12-15">Опубликовано 15 декабря 2026</time>
+
+            <span>8 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/passivatsiya-metalla-eto-cover.webp" alt="Что такое пассивация металла и зачем она нужна детали после изготовления" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+<p class="prose__lede">Пассивация металла переводит поверхность в состояние, где защитная плёнка замедляет коррозию. На <a href="/blog/obrabotka-nerzhaveyuschey-stali-na-chpu-chto-ukazat-v-zayavke.html">нержавеющей стали</a> плёнка появляется при хроме более 10,5 % и контакте чистого металла с кислородом. Операцию ставят последней в маршруте детали. Однородный стабильный слой обычно складывается за 24–48 часов.</p>
+<h2 id="chto-takoe-passivatsiya-metalla-i-dlya-chego-ee-primenyayut">Что такое пассивация металла и для чего её применяют</h2>
+<p>Пассивация металла в цехе — финиш нержавеющей детали. Инженерный источник называет её последним шагом изготовления таких деталей. К этому моменту геометрия уже готова, а на поверхности ещё могут остаться масло, пыль оснастки и свободное железо. Это железо корродирует на уже готовой детали.</p>
+<p>Между активным участком и соседней пассивной поверхностью источник фиксирует потенциал 0,78 В. В задание поэтому вносят всю поверхность, которую сдают пассивной: стенки, каналы, зоны у шва.</p>
+<p>Штангенциркуль пятно свободного железа пропускает.</p>
+<p>Плёнка растёт на самом металле. В строке «пассивировать» фиксируют результат обработки и способ проверки.</p>
+<div class="cta ui" data-cta="inline" id="cta">
+<div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+<div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+<a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что такое пассивация металла и зачем она нужна детали после изготовления">Прислать чертёж на почту</a>
+</div>
+<h2 id="kak-obrazuetsya-passivnaya-plenka-i-pochemu-vazhna-chistota">Как образуется пассивная плёнка и почему важна чистота</h2>
+<p><img alt="Очистка деталей" decoding="async" height="783" loading="lazy" src="/images/blog/passivatsiya-metalla-eto-1.webp" width="1000"/></p>
+<p><em>Очистка деталей в 1990-е годы. Фото: <a href="https://commons.wikimedia.org/wiki/File:Catalog_26_0005528_410783707_Piction_ID_-Parts_Cleaning_1990s_%2855620059965%29.jpg" rel="nofollow noopener" target="_blank">San Diego Air &amp; Space Museum Archives</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>Защитная плёнка на нержавеющей стали развивается, когда в сплаве больше 10,5 % хрома и очищенная поверхность встречает воздух или среду с кислородом. После очистки плёнка появляется сразу. Грязь оставляет участок без плёнки. Порог по хрому показывает, откуда берётся защита, а работу детали в среде оценивают по марке и заданию.</p>
+<p>После очистки до однородного стабильного слоя обычно проходит 24–48 часов. Осмотр сразу после ванны показывает остатки раствора и грубые пятна. Стабильность слоя проверяют после выдержки, указанной в процедуре партии.</p>
+<p>Старт плёнки и стабильный слой — разные моменты.</p>
+<h2 id="kakie-metally-passiviruyutsya-i-pochemu-sposoby-razlichayuts">Какие металлы пассивируются и почему способы различаются</h2>
+<p>Для нержавеющей стали плёнка связана с хромом выше 10,5 %, кислородом и чистой поверхностью. Для другого сплава в заявке пишут собственный маршрут и собственный критерий годности. Даже на нержавейке азотная обработка, лимонная обработка и светлый отжиг — разные операции. Рядом с маркой указывают состояние поверхности, которое цех сдаёт.</p>
+<p>На нержавеющей поверхности свободное железо корродирует, если его принёс инструмент. Очистку этих следов ставят до финиша. Азотная ванна, лимонная ванна и светлый отжиг в источнике заданы разными режимами. Состав, температура и влияние на <a href="/blog/dopuski-i-sherohovatost-bez-lishnego-udorozhaniya.html">шероховатость</a> собраны в следующем разделе.</p>
+<p>Марка без описания поверхности оставляет цеху слишком много свободы.</p>
+<h2 id="chem-passivatsiya-otlichaetsya-ot-travleniya-i-elektropoliro">Чем пассивация отличается от травления и электрополирования</h2>
+<p><img alt="Синий и красный карабины, не предназначенные для скалолазания" decoding="async" height="750" loading="lazy" src="/images/blog/passivatsiya-metalla-eto-2.webp" width="1000"/></p>
+<p><em>Бытовые карабины синего и красного цвета, не предназначенные для скалолазания. Фото: <a href="https://commons.wikimedia.org/wiki/File:Cheap_carabiners.JPG" rel="nofollow noopener" target="_blank">User:Polyparadigm</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>Травление в маршруте — снятие цветов побежалости до пассивации. Сразу под поверхностью хрома меньше, и стойкость к коррозии может упасть. Пассивация идёт по уже открытому металлу: на воздухе плёнка появляется сразу. Электрополирование меняет вид сильнее, чем цифру Ra: шероховатость сдвигается примерно на 30 %.</p>
+<p>Пескоструй снимает цвет побежалости и вбивает загрязнения в сталь. Шлифовка цвет тоже снимает и оставляет свободное железо. Свободное железо затем корродирует. Химические и термические режимы из источника собраны в таблице.</p>
+<p>Требование по Ra закрывают замером на согласованных участках.</p>
+<table><thead><tr><th>Процесс</th><th>Данные источника</th><th>Что контролировать</th></tr></thead><tbody><tr><td>Азотная пассивация</td><td>20 % азотной кислоты, 20–50 °C, 20–120 мин</td><td>Проведение режима и испытание результата</td></tr><tr><td>Лимонная пассивация</td><td>4–10 % лимонной кислоты и 0,5–2,0 % ЭДТА, 77 °C, 1–10 ч</td><td>Проведение режима и испытание результата</td></tr><tr><td>Светлый отжиг</td><td>Обычно выше 1040 °C в сухом водороде; быстрое охлаждение через 870–425 °C, чтобы сдержать выделение карбидов</td><td>Температуру, атмосферу и скорость охлаждения</td></tr><tr><td>Электрополирование</td><td>Выше блеск, измеренная шероховатость меняется примерно на 30 %</td><td>Замер Ra на заданных участках</td></tr></tbody></table>
+<p>В карте партии оставляют один режим из таблицы. ЭДТА в лимонном составе — этилендиаминтетрауксусная кислота. Для светлого отжига проверяют газ и скорость прохода через интервал карбидов. Для электрополирования в ту же карту ставят допуск по Ra.</p>
+<h2 id="kak-vyglyadit-marshrut-detali-posle-mehanoobrabotki-i-svarki">Как выглядит маршрут детали после механообработки и сварки</h2>
+<p>Пассивацию ставят после операций, которые пачкают или режут поверхность. Сначала сверяют марку, швы и доступ в полости. Затем снимают масло и цвета побежалости, выполняют выбранный режим, промывают, сушат и проверяют слой после выдержки. У сварного шва отдельная причина: под цветом побежалости хрома меньше, и стойкость на этом месте может упасть.</p>
+<p>Глухой канал проверяют до ванны: жидкость должна и входить, и выходить. Иначе наружная стенка пройдёт обработку, а внутри останется раствор.</p>
+<p>Практичный порядок для заявки:</p>
+<ol><li>Проверить марку, геометрию, сварные швы и доступ в полости.</li><li>Обезжирить деталь и снять технологические загрязнения.</li><li>Убрать цвета побежалости там, где они остались после сварки.</li><li>Выполнить пассивацию согласованным режимом.</li><li>Промыть каналы и наружные поверхности, затем высушить.</li><li>Провести контроль после выдержки из процедуры партии.</li><li>Закрыть изделие от повторного загрязнения при хранении и перевозке.</li></ol>
+<p>В источнике пассивация — последний шаг изготовления нержавеющих деталей.</p>
+<p>Если потом деталь растачивают или к ней приваривают штуцер, поверхность оценивают заново. Этот шаг лучше увидеть в общем маршруте <a href="/">изготовления деталей по чертежам</a>, пока операции не разъехались по разным цехам.</p>
+<h2 id="kakie-oshibki-ostavlyayut-ochagi-korrozii-na-gotovom-izdelii">Какие ошибки оставляют очаги коррозии на готовом изделии</h2>
+<p>Очаг ржавчины после пассивации начинают разбирать с инструмента и абразива. Стальной инструмент оставляет на нержавеющей поверхности свободное железо, и железо корродирует. Шлифовка снимает цвета побежалости и оставляет то же свободное железо. Пескоструй цвет убирает и вбивает в поверхность посторонние частицы.</p>
+<p>Свободное железо прячется под чистым видом зачистки.</p>
+<p>Для нержавеющей стали держат отдельный инструмент. После контакта со стальной оснасткой поверхность очищают до пассивации. Чужой круг или дробь переносят частицы тем же путём, поэтому в карте партии фиксируют, чем зачищали шов.</p>
+<p>Раствор в глухом канале портит сдачу изнутри, пока снаружи деталь уже сухая. На упаковке железо садится снова: с тары, с прокладок, со стола. Соседние срывы собраны в разборе <a href="/blog/brak-pri-obrabotke-metalla-prichiny-oshibki.html">причин брака при обработке металла</a>. Новую партию пускают после устранения причины.</p>
+<blockquote><p>Блеск и ровный цвет ещё оставляют вопрос свободного железа открытым.</p></blockquote>
+<h2 id="kogda-passivnaya-plenka-perestaet-zaschischat-metall">Когда пассивная плёнка перестаёт защищать металл</h2>
+<p>Стойкость в работе опирается на марку сплава, на среду и на то, пассивна ли вся заданная поверхность. Плёнка возникает на чистом металле с хромом выше 10,5 %, когда есть кислород. Приёмка после обработки подтверждает признаки из согласованной процедуры. Выбор сплава под рабочую среду делают раньше, на стадии чертежа.</p>
+<p>Чистая поверхность в среде с кислородом снова получает плёнку, и источник описывает это как немедленный процесс. Удар инструментом, сварочный нагрев или новое загрязнение возвращают деталь на оценку. В заявке на повтор указывают марку, зону и прежний маршрут. Снимка пятна мало без среды, места на узле и сведений о прошлой обработке.</p>
+<blockquote><p>Пассивная плёнка держится на выбранном сплаве, чистой поверхности и кислороде.</p></blockquote>
+<h2 id="kak-proveryayut-rezultat-i-prinimayut-partiyu">Как проверяют результат и принимают партию</h2>
+<p>Партию принимают по процедуре, которую зафиксировали до запуска. Инженерный источник ссылается на ASTM A967: там описаны испытания с критериями, и ими показывают успешную пассивацию. Тот же разбор даёт пробу дистиллированной водой: циклы по часу в воде и часу на воздухе, общий срок от 24 часов. Метод и критерий годности конкретной партии записывают в заказ.</p>
+<p>Критерий без метода превращает сдачу в спор.</p>
+<p>В протоколе партии удобно держать шесть строк.</p>
+<ul><li>Обозначение деталей и номер партии.</li><li>Марка материала и данные для прослеживаемости.</li><li>Режим обработки, которым пользовались на партии.</li><li>Метод контроля, зоны проверки и объём выборки.</li><li>Выдержка до испытания и условия проведения пробы.</li><li>Критерий годности, результаты и отклонения.</li></ul>
+<p>Протокол фиксирует договорённость по этой партии. Вода в описанной пробе — дистиллированная.</p>
+<h2 id="chto-ukazat-v-chertezhe-i-zayavke-na-obrabotku">Что указать в чертеже и заявке на обработку</h2>
+<p>В заявке на пассивацию указывают марку сплава, число деталей, исходную поверхность и среду, в которой узел будет работать. К письму прикладывают чертёж со швами, полостями и зонами особой сдачи. По этим данным цех собирает маршрут и видит, заденет ли обработка размеры и шероховатость. Зоны и критерий годности дописывают к короткой фразе «пассивация деталей».</p>
+<p>На чертеже отмечают участки, которые защищают, и поверхности, чей вид нужно сохранить. Разные зоны подписывают отдельно. Для полостей указывают, как подать и слить жидкость. Рядом согласуют режим, испытание, документы сдачи и упаковку.</p>
+<p>Трудоёмкость заготовки без окалины и сварного корпуса с глухими каналами различается. Срок и цена собираются из подготовки, геометрии, <a href="/blog/pochemu-partiya-menyaet-tsenu-detali.html">объёма партии</a>, испытаний и упаковки. Статьи трудоёмкости видны по чертежу. Последующая расточка, сварка или сборка на стальной оснастке снова открывают вопрос поверхности.</p>
+<p>Приложите к заявке чертёж, марку и требования к поверхности. Попросите включить в предложение подготовку, контроль и упаковку.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq">
+<details open="">
+<summary>Что такое пассивация металла?</summary>
+<div class="faq__a"><p>Пассивация металла — защитное состояние поверхности и финиш на нержавеющей детали. Плёнка появляется на чистом металле при хроме более 10,5 % и доступе кислорода. В заказе термин раскрывают маркой, режимом и способом приёмки.</p></div>
+</details>
+<details>
+<summary>Почему пассивацию ставят в конец изготовления?</summary>
+<div class="faq__a"><p>Источник называет пассивацию последним шагом изготовления нержавеющих деталей. Расточка, сварка или контакт со стальной оснасткой после этого шага снова ставят вопрос о поверхности.</p></div>
+</details>
+<details>
+<summary>Через какое время пассивный слой становится стабильным?</summary>
+<div class="faq__a"><p>На чистом металле плёнка начинает появляться сразу, в воздухе или в среде с кислородом. До однородного стабильного слоя обычно проходит 24–48 часов. Осмотр в день обработки показывает пятна и остатки раствора. Стабильность смотрят уже после выдержки.</p></div>
+</details>
+<details>
+<summary>Чем пассивация отличается от электрополирования?</summary>
+<div class="faq__a"><p>Пассивация открывает металл для плёнки. Электрополирование поднимает блеск и меняет измеренную шероховатость примерно на 30 %. Допуск по Ra подтверждают замером.</p></div>
+</details>
+<details>
+<summary>Какой инструмент опасен для нержавеющей детали?</summary>
+<div class="faq__a"><p>Стальной инструмент оставляет свободное железо, и это железо корродирует. Шлифовка цветов побежалости оставляет такой же след. Пескоструй вбивает в поверхность посторонние частицы. Для нержавейки держат отдельную оснастку, а случайный контакт закрывают очисткой до пассивации.</p></div>
+</details>
+<details>
+<summary>Как проверяют пассивацию выдержкой в воде?</summary>
+<div class="faq__a"><p>В разборе деталь циклично выдерживают в дистиллированной воде: час в воде и час на воздухе, общий срок от 24 часов. Если пробу включают в сдачу, цикл и воду переносят в процедуру партии дословно.</p></div>
+</details>
+</div>
+<h2 id="istochniki">Источники</h2>
+<ul class="sources">
+<li><a href="https://www.thefabricator.com/tubepipejournal/article/tubepipeproduction/keeping-stainless-steels-stainless" rel="noopener" target="_blank">Keeping stainless steels stainless</a> — The Tube &amp; Pipe Journal, The Fabricator. Плёнка при хроме более 10,5 %, потенциал 0,78 В между активным и пассивным участками, азотный и лимонный режимы, светлый отжиг и охлаждение через 870–425 °C.</li>
+<li><a href="https://www.thefabricator.com/thefabricator/article/testingmeasuring/passivation-basics-will-this-stainless-steel-rust-" rel="noopener" target="_blank">Passivation basics: Will this stainless steel rust?</a> — The Fabricator. Срок 24–48 часов, пассивация как последний шаг, ASTM A967, свободное железо от инструмента и шлифовки, электрополирование и проба дистиллированной водой.</li>
+</ul>
+</article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/aisi-304-i-316-raznica-vybor-nerzhaveyki.html">
+            <img src="/images/blog/aisi-304-i-316-raznica-vybor-nerzhaveyki-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">AISI 304 или 316: какую нержавейку выбрать для детали по чертежу</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/passivaciya-nerzhaveyushchey-stali.html">
+            <img src="/images/blog/passivaciya-nerzhaveyushchey-stali-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Пассивация нержавеющей стали: зачем она нужна и как её делают на производстве</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/passivaciya-metalla.html">
+            <img src="/images/blog/passivaciya-metalla-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Заказчику</span>
+              <span class="mat-card__title">Что такое пассивация металла и как выбрать обработку детали</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что такое пассивация металла и зачем она нужна детали после изготовления">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>
