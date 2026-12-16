@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Что означает «расточек» и когда это слово пишут через «а»</title>
+      <link>https://ironex.tech/blog/rastochek.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/rastochek.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>«Расточек» — форма слова «расточка», а «росточек» связан с растением. Разбираем значения, написание и употребление в металлообработке.</description>
+    </item>
+    <item>
+      <title>Какие поверхности получают токарной обработкой и как выбирают операции</title>
+      <link>https://ironex.tech/blog/poverhnosti-tokarnoy-obrabotki.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/poverhnosti-tokarnoy-obrabotki.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Какие поверхности получают точением, растачиванием и подрезанием торца. Таблица операций, способы обработки конусов и связь требований чертежа с контролем.</description>
+    </item>
+    <item>
+      <title>Как декартовая система координат связывает чертёж детали и движения станка</title>
+      <link>https://ironex.tech/blog/dekartovaya-sistema-koordinat.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/dekartovaya-sistema-koordinat.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Оси, координаты точек и ноль детали на примере пластины. Как читать чертёж, различать абсолютные координаты и приращения, проверять знаки и глубину.</description>
+    </item>
     <item>
       <title>Плотность алюминия и его сплавов: как рассчитать массу по чертежу</title>
       <link>https://ironex.tech/blog/plotnost-alyuminiya-v-g-sm3.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Интерполяция простыми словами: расчёт промежуточных точек, движение осей ЧПУ, линейные и круговые траектории. Примеры и причины отклонений детали.</description>
-    </item>
-    <item>
-      <title>Что такое коррозия металлов и как защитить деталь по чертежу</title>
-      <link>https://ironex.tech/blog/chto-takoe-korroziya.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/chto-takoe-korroziya.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Как возникает коррозия и чем она отличается от ржавчины. Выбор защиты с учётом среды, материала, посадок и резьб; требования к чертежу и приёмке.</description>
-    </item>
-    <item>
-      <title>Как правильно: фрейзер или фрезер — и что этим инструментом делают</title>
-      <link>https://ironex.tech/blog/freyzer-ili-frezer.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/freyzer-ili-frezer.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Правильное название — фрезер. Объясняем отличие от фрезы и фрезерного станка, задачи инструмента и ограничения при обработке металла.</description>
-    </item>
-    <item>
-      <title>Что такое CO2 и зачем углекислый газ нужен при сварке</title>
-      <link>https://ironex.tech/blog/co2-eto.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/co2-eto.html</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>CO2 защищает сварочную ванну от воздуха, но влияет на металл шва. Разбираем свойства газа, выбор защитной среды, причины пор и требования безопасности.</description>
     </item>
   </channel>
 </rss>
