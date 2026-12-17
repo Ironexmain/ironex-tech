@@ -5,7 +5,23 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как выбрать размеры и оформить таблицу на чертеже детали</title>
+      <link>https://ironex.tech/blog/razmery-tablitsy-dlya-chercheniya.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/razmery-tablitsy-dlya-chercheniya.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Разбираем размеры основной надписи и таблиц на чертеже: выбор формы, графы, рамка, единицы измерения и проверка PDF перед передачей в производство.</description>
+    </item>
+    <item>
+      <title>Как сравнить аппараты аргонодуговой сварки TIG для стали и алюминия</title>
+      <link>https://ironex.tech/blog/apparaty-argonodugovoy-svarki-tig.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/apparaty-argonodugovoy-svarki-tig.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Сравнение TIG-аппаратов по материалу деталей, режимам AC/DC, питанию и нагрузке. Какие документы проверить и что включить в стоимость сварочного поста.</description>
+    </item>
     <item>
       <title>Что означает «расточек» и когда это слово пишут через «а»</title>
       <link>https://ironex.tech/blog/rastochek.html</link>
@@ -149,22 +165,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0300</pubDate>
       <category>Заказчику</category>
       <description>Сравниваем медь, латунь и бронзу для деталей: проводимость, прочность, обработка и сборка. Что указать в чертеже, чтобы заказать подходящий материал.</description>
-    </item>
-    <item>
-      <title>Магний и его сплавы: когда из них стоит изготавливать детали</title>
-      <link>https://ironex.tech/blog/magniy-eto-metall.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/magniy-eto-metall.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Магний — это металл. Для деталей выбирают сплав: как считать массу, что проверить при обработке и коррозии и какие данные внести в чертёж и заявку.</description>
-    </item>
-    <item>
-      <title>Что такое интерполяция и как она задаёт движение инструмента на станке с ЧПУ</title>
-      <link>https://ironex.tech/blog/interpolyaciya-eto.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/interpolyaciya-eto.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Интерполяция простыми словами: расчёт промежуточных точек, движение осей ЧПУ, линейные и круговые траектории. Примеры и причины отклонений детали.</description>
     </item>
   </channel>
 </rss>
