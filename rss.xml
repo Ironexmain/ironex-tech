@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Какой металл самый лёгкий и какие лёгкие сплавы подходят для деталей</title>
+      <link>https://ironex.tech/blog/samyy-legkiy-metall.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/samyy-legkiy-metall.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Самый лёгкий металл и сплав для детали — разные задачи. Как сравнить магний, алюминий и титан: масса, жёсткость, среда, формовка и данные чертежа.</description>
+    </item>
+    <item>
+      <title>Что такое ручная дуговая сварка и когда её выбирают для изготовления узлов</title>
+      <link>https://ironex.tech/blog/ruchnaya-dugovaya-svarka-eto.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/ruchnaya-dugovaya-svarka-eto.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Как работает ручная дуговая сварка, зачем нужна обмазка электрода и где применяют РДС. Выбор технологии, требования к чертежу и контроль соединений.</description>
+    </item>
+    <item>
+      <title>Как согласовать режим закалки стали: от марки до контроля детали</title>
+      <link>https://ironex.tech/blog/rezhimy-zakalki-stalej.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/rezhimy-zakalki-stalej.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Как связать температуру закалки, выдержку, охлаждение и отпуск с маркой стали, сечением детали и требованиями чертежа. Таблицы и контроль результата.</description>
+    </item>
     <item>
       <title>Как выбрать размеры и оформить таблицу на чертеже детали</title>
       <link>https://ironex.tech/blog/razmery-tablitsy-dlya-chercheniya.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
       <category>Материалы</category>
       <description>Свойства никеля, его сплавы и применение в деталях. Чем металл отличается от покрытия, как выбрать марку и что указать в заявке на изготовление.</description>
-    </item>
-    <item>
-      <title>Из чего состоит металлокомпозит и что учитывать при обработке детали</title>
-      <link>https://ironex.tech/blog/metallokompozit.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/metallokompozit.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Чем промышленные металлокомпозиты отличаются от сплавов, как матрица и армирование влияют на свойства и какие данные нужны для изготовления детали.</description>
-    </item>
-    <item>
-      <title>Как перейти от поиска «металл 23» к закупке заготовки или готовой детали</title>
-      <link>https://ironex.tech/blog/metall-23.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/metall-23.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Чем закупка металлопроката отличается от изготовления детали по чертежу. Как указать материал, согласовать замену марки и сравнить состав предложений.</description>
-    </item>
-    <item>
-      <title>Как выбрать медный материал под ток, нагрузку и обработку детали</title>
-      <link>https://ironex.tech/blog/mednyy-material-dlya-detalej.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/mednyy-material-dlya-detalej.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Сравниваем медь, латунь и бронзу для деталей: проводимость, прочность, обработка и сборка. Что указать в чертеже, чтобы заказать подходящий материал.</description>
     </item>
   </channel>
 </rss>
