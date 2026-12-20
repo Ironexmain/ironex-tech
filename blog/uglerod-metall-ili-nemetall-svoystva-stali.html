@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Углерод — металл или неметалл: что он меняет в стали</title>
+  <meta name="description" content="Углерод относится к неметаллам, но влияет на твёрдость и обработку стали. Разбираем роль состава, закалки и сварки при заказе деталей по чертежу." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/uglerod-metall-ili-nemetall-svoystva-stali.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/uglerod-metall-ili-nemetall-svoystva-stali.html#article",
+      "headline": "Почему углерод — неметалл и как от него зависят свойства стальной детали",
+      "description": "Углерод относится к неметаллам, но влияет на твёрдость и обработку стали. Разбираем роль состава, закалки и сварки при заказе деталей по чертежу.",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/uglerod-metall-ili-nemetall-svoystva-stali.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/uglerod-metall-ili-nemetall-svoystva-stali-cover.webp",
+      "articleSection": "Материалы",
+      "keywords": [
+        "углерод металл или неметалл",
+        "углерод в стали",
+        "влияние углерода на свойства стали",
+        "содержание углерода в стали",
+        "марка стали для детали"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Почему углерод — неметалл и как от него зависят свойства стальной детали"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Углерод — это металл или неметалл?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Углерод — неметалл. В стали он остаётся элементом состава, а металлические свойства даёт сплав на основе железа. Блеск и электропроводность графита класс углерода не меняют."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как содержание углерода меняет твёрдость и сварку стали?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "По обзору The Fabricator рост доли углерода повышает твёрдость, прочность и прокаливаемость. Хрупкость при этом растёт, а свариваемость падает из-за склонности к мартенситу."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие стали The Fabricator относит к низкоуглеродистым?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Мягкие низкоуглеродистые стали в этой классификации содержат менее 0,30 % углерода. Обзор называет их наиболее широко применяемыми. Границу переносят на российскую марку только после сверки с её стандартом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли заменить марку при близком содержании углерода?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Близкое содержание углерода замену само не разрешает. Легирование, сечение и термообработка меняют и резание, и сварку. Новую марку согласуют до покупки металла и записывают в заявку."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что указать в заявке кроме марки стали?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "К марке добавляют стандарт, состояние поставки и термообработку готовой детали. Отдельно описывают сварку и разные требования к поверхности и сердцевине. Нагрузки, геометрия и среда нужны ещё на шаге, когда марка не выбрана."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Углерод — неметалл. Почему тогда он делает сталь твёрже?" />
+  <meta property="og:description" content="Углерод относится к неметаллам, но влияет на твёрдость и обработку стали. Разбираем роль состава, закалки и сварки при заказе деталей по чертежу." />
+  <meta property="og:url" content="https://ironex.tech/blog/uglerod-metall-ili-nemetall-svoystva-stali.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/uglerod-metall-ili-nemetall-svoystva-stali-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-20" />
+  <meta property="article:modified_time" content="2026-12-20" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Углерод — неметалл. Почему тогда он делает сталь твёрже?" />
+  <meta name="twitter:description" content="Углерод относится к неметаллам, но влияет на твёрдость и обработку стали. Разбираем роль состава, закалки и сварки при заказе деталей по чертежу." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/uglerod-metall-ili-nemetall-svoystva-stali-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Почему углерод — неметалл и как от него зависят свойства стальной детали">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Почему углерод — неметалл и как от него зависят свойства стальной детали</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#uglerod-nemetall-dazhe-kogda-vhodit-v-sostav-stali">Углерод — неметалл, даже когда входит в состав стали</a></li>
+<li><a href="#pochemu-grafit-provodit-tok-a-almaz-otlichaetsya-ot-nego">Почему графит проводит ток, а алмаз отличается от него</a></li>
+<li><a href="#v-kakom-vide-uglerod-nahoditsya-v-stali">В каком виде углерод находится в стали</a></li>
+<li><a href="#chto-uglerod-menyaet-v-tverdosti-prochnosti-i-vyazkosti">Что углерод меняет в твёрдости, прочности и вязкости</a></li>
+<li><a href="#kak-sravnivat-stali-s-raznym-soderzhaniem-ugleroda">Как сравнивать стали с разным содержанием углерода</a></li>
+<li><a href="#pochemu-odinakovyy-protsent-ugleroda-daet-raznye-svoystva">Почему одинаковый процент углерода даёт разные свойства</a></li>
+<li><a href="#kak-sostav-i-tverdost-vliyayut-na-obrabotku-detali">Как состав и твёрдость влияют на обработку детали</a></li>
+<li><a href="#pochemu-uglerod-uslozhnyaet-svarku">Почему углерод усложняет сварку</a></li>
+<li><a href="#kak-proverit-sostav-stali-i-rezultat-termoobrabotki">Как проверить состав стали и результат термообработки</a></li>
+<li><a href="#chto-ukazat-v-chertezhe-i-zayavke-na-izgotovlenie">Что указать в чертеже и заявке на изготовление</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Почему углерод — неметалл и как от него зависят свойства стальной детали">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Почему углерод — неметалл и как от него зависят свойства стальной детали</h1>
+        <p class="lede">Углерод относится к неметаллам, но влияет на твёрдость и обработку стали. Разбираем роль состава, закалки и сварки при заказе деталей по чертежу.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Материалы</span>
+            <time datetime="2026-12-20">Опубликовано 20 декабря 2026</time>
+
+            <span>10 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/uglerod-metall-ili-nemetall-svoystva-stali-cover.webp" alt="Почему углерод — неметалл и как от него зависят свойства стальной детали" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+<p class="prose__lede">Углерод — неметалл. Блеск и электропроводность графита оставляют его в классе неметаллов, а в стали тот же элемент уже влияет на свойства сплава. Для детали по чертежу долю углерода смотрят вместе с легированием, термообработкой и условиями работы.</p>
+<h2 id="uglerod-nemetall-dazhe-kogda-vhodit-v-sostav-stali">Углерод — неметалл, даже когда входит в состав стали</h2>
+<p>Углерод относится к неметаллам, а сталь — к сплавам на основе железа. Здесь сравнивают химический элемент и готовый материал из нескольких элементов. Углерод входит в состав стали и остаётся неметаллом. Металлические свойства готового изделия задаёт строение сплава, а не класс одной добавки.</p>
+<p>Химический элемент — вид атомов. Простое вещество состоит из атомов одного элемента, но соединяются они по-разному. У графита и алмаза состав общий, а строение разное.</p>
+<p>В стали углерод уже часть сплава. Свойства графитового стержня и стальной заготовки расходятся.</p>
+<p>Строка «углерод» в сертификате сообщает состав партии. Структуру, твёрдость и пригодность под чертёж определяют отдельно от этой строки.</p>
+<blockquote><p>Углерод — неметалл, сталь — сплав. Классификация элемента и свойства готовой детали отвечают на разные вопросы.</p></blockquote>
+<p>Для выбора заготовки полезно понимать, <a href="/blog/zhelezo-metall-ili-nemetall.html">чем железо отличается от его сплавов</a>.</p>
+<p>Имя элемента ещё не задаёт свойства сплава.</p>
+<div class="cta ui" data-cta="inline" id="cta">
+<div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+<div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+<a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Почему углерод — неметалл и как от него зависят свойства стальной детали">Прислать чертёж на почту</a>
+</div>
+<h2 id="pochemu-grafit-provodit-tok-a-almaz-otlichaetsya-ot-nego">Почему графит проводит ток, а алмаз отличается от него</h2>
+<p><img alt="Необработанный алмаз — кристалл углерода с кубической структурой" decoding="async" height="1000" loading="lazy" src="/images/blog/uglerod-metall-ili-nemetall-svoystva-stali-1.webp" width="1000"/></p>
+<p><em>Алмаз — самый твёрдый из известных минералов, кристаллическая форма углерода. Фото: <a href="https://commons.wikimedia.org/wiki/File:Rough_diamond_-_hardest_known_mineral.jpg" rel="nofollow noopener" target="_blank">Unknown author Unknown author</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>Графит проводит электрический ток, алмаз при обычных условиях — нет. Оба состоят из углерода, но атомы в них расположены по-разному, поэтому не совпадают ни проводимость, ни твёрдость. Блеск образца сам по себе в металлы не записывает. Для классификации элемента этого различия достаточно: обе формы остаются углеродом и неметаллом.</p>
+<p>Графит легко оставляет след, и его применяют в части смазок. Алмаз гораздо твёрже, поэтому он работает в режущем и абразивном инструменте.</p>
+<p>Уголь, кокс и сажа с графитом не совпадают. Состав и строение этих материалов зависят от способа получения.</p>
+<p>Заказчику стальной детали полный каталог форм углерода обычно не нужен.</p>
+<h2 id="v-kakom-vide-uglerod-nahoditsya-v-stali">В каком виде углерод находится в стали</h2>
+<p>В стали углерод входит в сплав на основе железа, а не лежит отдельным порошком графита. Одна и та же массовая доля допускает разное состояние металла: его задают нагрев, выдержка и скорость охлаждения. Строка химсостава и описание структуры отвечают на разные вопросы. Сертификат показывает состав плавки, а историю термообработки детали собирают отдельно.</p>
+<p>Химический анализ пробы фиксирует содержание элементов. Поведение при ударе, закалке и сварке читают по структуре и по тому, как металл грели и охлаждали.</p>
+<p>Фраза «углерода достаточно, значит свойства готовы» без истории обработки преждевременна.</p>
+<h2 id="chto-uglerod-menyaet-v-tverdosti-prochnosti-i-vyazkosti">Что углерод меняет в твёрдости, прочности и вязкости</h2>
+<p><img alt="Пластинчатый перлит в эвтектоидной стали после отжига, снятый сканирующим электронным микроскопом" decoding="async" height="1040" loading="lazy" src="/images/blog/uglerod-metall-ili-nemetall-svoystva-stali-2.webp" width="1000"/></p>
+<p><em>Структура перлита в стали с содержанием углерода 0,8% после отжига и травления ниталем. Фото: <a href="https://commons.wikimedia.org/wiki/File:Pearlite1.jpg" rel="nofollow noopener" target="_blank">Edward Pleshakov</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>При росте содержания углерода сталь, по обзору The Fabricator, набирает твёрдость, прочность и прокаливаемость. Тот же текст связывает углерод с ростом хрупкости и с худшей свариваемостью: причина — склонность к мартенситу. Свойства готовой детали на этом не заканчиваются. Дальше работают структура после охлаждения и отпуска, геометрия и нагрузка.</p>
+<p>Прокаливаемость в этом обзоре растёт вместе с углеродом: речь о глубине закалки.</p>
+<p>Твёрдость — сопротивление местному вдавливанию, прочность — результат испытания под заданной нагрузкой. Пластичность измеряют деформацией до разрушения. Ударная вязкость показывает, сколько энергии образец забирает при ударе.</p>
+<p>Износ узла зависит от абразива, давления, смазки и ответной детали. Ресурс пары трения считают по условиям контакта.</p>
+<blockquote><p><strong>Факт.</strong> По обзору The Fabricator углерод повышает хрупкость и снижает свариваемость стали, потому что усиливает склонность к мартенситу.</p></blockquote>
+<p>Для детали под ударом одной твёрдости мало. Нужны характеристики под реальную работу: удар, концентраторы напряжений, температура узла.</p>
+<p>Протоколы сравнивают при одинаковом состоянии образцов и одном методе замера.</p>
+<h2 id="kak-sravnivat-stali-s-raznym-soderzhaniem-ugleroda">Как сравнивать стали с разным содержанием углерода</h2>
+<p>Сталь сравнивают по марке, стандарту, состоянию заготовки и свойствам, которые нужны детали. В классификации The Fabricator низкоуглеродистые стали содержат менее 0,30 % углерода: их называют мягкими и наиболее широко применяемыми. Там же стали с содержанием до 1,50 % углерода отнесены к режущему инструменту и рессорам. Обе цифры принадлежат этому обзору и не подменяют таблицу состава в стандарте на российскую марку.</p>
+<p>Граница из обзора The Fabricator — не предел вашей марки.</p>
+<p>Таблица задаёт вопросы технологу до запуска.</p>
+<table><thead><tr><th>Марка</th><th>Где взять долю углерода</th><th>Что согласовать</th><th>На что смотреть при изготовлении</th></tr></thead><tbody><tr><td>20</td><td>Применимая редакция ГОСТ 1050</td><td>Состояние поставки и расчёт нагрузок</td><td>Резание, поверхность, сварку — если она есть</td></tr><tr><td>45</td><td>Применимая редакция ГОСТ 1050</td><td>Состояние поставки и термообработку</td><td>Сварку, деформации, окончательные размеры</td></tr><tr><td>У8</td><td>Применимая редакция ГОСТ 1435</td><td>Подготовку к обработке и термообработку</td><td>Риск трещин и маршрут доводки</td></tr></tbody></table>
+<p>При близком углероде свариваемость и поведение толстого сечения всё равно могут разойтись. <a href="/blog/kak-soglasovat-material-analog-dlya-metallicheskoy-detali.html">Замену марки</a> согласуют до закупки металла.</p>
+<h2 id="pochemu-odinakovyy-protsent-ugleroda-daet-raznye-svoystva">Почему одинаковый процент углерода даёт разные свойства</h2>
+<p>Одинаковое содержание углерода ещё не означает одинаковые свойства детали. Структуру меняют легирование, нагрев, скорость охлаждения и отпуск. По формулировке The Fabricator любую сталь с 0,35–1,86 % углерода можно упрочнять циклом нагрев — закалка — отпуск. Температуру этого цикла выбирают по марке, сечению и задаче.</p>
+<p>Закалка поднимает твёрдость, отпуск заново собирает баланс твёрдости, пластичности и вязкости. Одна марка после отжига и после закалки с отпуском для цеха — два разных состояния. У массивной детали поверхность стынет быстрее сердцевины.</p>
+<p>Процент в сертификате — ещё не режим печи.</p>
+<p>Твёрдость на поверхности и прокаливаемость по глубине — разные характеристики. Твёрдый наружный слой не доказывает такое же строение сердцевины. Легирование и скорость охлаждения участвуют в результате наравне с размером сечения.</p>
+<p>Если к поверхности и к сердцевине требования разные, их записывают раздельно. Нужны глубина, допуск и место замера.</p>
+<blockquote><p>Марка задаёт рамку состава. Свойства детали привязывают к термообработке, сечению и месту контроля.</p></blockquote>
+<h2 id="kak-sostav-i-tverdost-vliyayut-na-obrabotku-detali">Как состав и твёрдость влияют на обработку детали</h2>
+<p>На обработку влияют марка, состояние поставки, геометрия, допуски и <a href="/blog/kak-opredelit-ekonomicheski-razumnyy-razmer-partii.html">размер партии</a>. The Fabricator связывает рост углерода с ростом твёрдости и предела прочности, с падением пластичности и с более трудным резанием. Доля углерода помогает понять заготовку. Срок заказа складывается из маршрута, а не из одной доли углерода.</p>
+<p>Состояние конкретной партии смотрят до выбора инструмента и режимов. Подпись «мало углерода» карту резания не заменяет.</p>
+<p>Если после черновой обработки назначена закалка, в маршрут закладывают возможную деформацию. Припуск под чистовой размер согласуют отдельно.</p>
+<p>Закалка меняет условия следующих операций.</p>
+<p>Посадочный размер вала после термообработки проверяют снова, даже если до нагрева он уже был в допуске. Объём этой проверки задаёт чертёж.</p>
+<p>При заказе <a href="/frezerovka.html">фрезерных работ по металлу</a> передайте термообработку до фрезеровки и после неё. Чистовой размер, назначенный раньше нагрева, легко уезжает.</p>
+<h2 id="pochemu-uglerod-uslozhnyaet-svarku">Почему углерод усложняет сварку</h2>
+<p>Углерод ухудшает свариваемость: The Fabricator связывает это со склонностью к мартенситу и с ростом хрупкости. Чтобы шов вышел годным, тот же обзор считает необходимыми предварительный подогрев, последующий подогрев для управления охлаждением и иногда нагрев во время сварки. Технологию под конкретную марку собирают отдельно. Состав, толщина и жёсткость заделки остаются в расчёте.</p>
+<p>У сварных низколегированных сталей в том же обзоре углерод обычно ниже 0,25 %, а часто ниже 0,15 %. Легирующие добавки могут повышать склонность к трещинам. Для таких сталей там рекомендуют низководородные способы сварки.</p>
+<p>В процедуре TWI термопары ставят на удалении от нагреваемой детали. Типичное расстояние — около 4 толщин детали. Электроды сушат по режиму производителя, чтобы водорода в металле шва было ниже 5 мл/100 г.</p>
+<p>По той же процедуре после сварки детали охлаждают до 180 °C и только затем отправляют на отпуск. На другие марки градусы этой процедуры сами не переходят. Электроды из этой процедуры могут не достичь предела прочности основного металла. Результат зависит от термообработки самой стали.</p>
+<p>В том же тексте TWI отдельно отмечены никелевые присадочные материалы. Их тепловое расширение ближе к ферритной стали, поэтому риск трещин ниже.</p>
+<blockquote><p><strong>Мнение.</strong> Если узел будут варить после термообработки, свойства шва и технологию лучше согласовать до закупки металла: переделка заденет весь маршрут.</p></blockquote>
+<h2 id="kak-proverit-sostav-stali-i-rezultat-termoobrabotki">Как проверить состав стали и результат термообработки</h2>
+<p>Проверку начинают с прослеживаемости: сертификат связывают с заготовкой через плавку, партию и маркировку. Химический анализ подтверждает состав исследованной пробы. Замер твёрдости относится к конкретной зоне и к выбранному методу. Механические испытания показывают поведение образца при том нагружении, которое задано методикой.</p>
+<p>Сертификат подтверждает ту плавку, которая в нём названа. Вашу заготовку он закрывает, когда маркировка с этой плавкой сходится.</p>
+<table><thead><tr><th>Способ проверки</th><th>Что подтверждает</th><th>Чего сам по себе не доказывает</th></tr></thead><tbody><tr><td>Сертификат на металл</td><td>Заявленные результаты для указанной партии или плавки</td><td>Свойства детали после последующего нагрева</td></tr><tr><td>Химический анализ</td><td>Состав исследованной пробы</td><td>Твёрдость, структуру и ударную вязкость</td></tr><tr><td>Измерение твёрдости</td><td>Твёрдость выбранной зоны установленным методом</td><td>Полный состав и все механические свойства</td></tr></tbody></table>
+<p>В заявке на анализ указывают элемент, метод и место отбора пробы. Годность метода именно для углерода проверяют по описанию методики.</p>
+<p>Цвет, магнит и искра от шлифования остаются грубым ориентиром. Точную марку подтверждают сертификат и анализ пробы.</p>
+<p>Результат контроля привязывают к номеру детали или партии.</p>
+<h2 id="chto-ukazat-v-chertezhe-i-zayavke-na-izgotovlenie">Что указать в чертеже и заявке на изготовление</h2>
+<p>В заявке укажите материал, состояние заготовки, нужные свойства и условия работы детали. Отдельной строкой идут сварка и различия между поверхностью и сердцевиной. Если марка ещё не выбрана, передайте нагрузки, геометрию и среду эксплуатации. Фразы вроде «сталь потвёрже» для выбора материала мало.</p>
+<ul><li>Марка и стандарт: материал и порядок согласования замены.</li><li>Состояние поставки: какая обработка заготовки уже известна.</li><li>Термообработка: какое состояние нужно у готовой детали.</li><li>Свойства и зоны контроля: твёрдость, механические характеристики, места измерений.</li><li>Поверхность и сердцевина: отдельные требования, если слои работают по-разному.</li><li>Условия работы и сварка: нагрузки, контакт, среда, соединения.</li><li>Документы приёмки: сертификат на металл и протоколы контроля.</li></ul>
+<p>Замену марки согласуют отдельно, даже при близком проценте углерода. Для сварного узла приложите требования к технологии, а не одну цифру из сертификата.</p>
+<p>Передайте чертёж и требования на <a href="/">изготовление деталей по чертежам</a>, чтобы обсудить материал, маршрут и контроль результата.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq">
+<details open="">
+<summary>Углерод — это металл или неметалл?</summary>
+<div class="faq__a"><p>Углерод — неметалл. В стали он остаётся элементом состава, а металлические свойства даёт сплав на основе железа. Блеск и электропроводность графита класс углерода не меняют.</p></div>
+</details>
+<details>
+<summary>Как содержание углерода меняет твёрдость и сварку стали?</summary>
+<div class="faq__a"><p>По обзору The Fabricator рост доли углерода повышает твёрдость, прочность и прокаливаемость. Хрупкость при этом растёт, а свариваемость падает из-за склонности к мартенситу.</p></div>
+</details>
+<details>
+<summary>Какие стали The Fabricator относит к низкоуглеродистым?</summary>
+<div class="faq__a"><p>Мягкие низкоуглеродистые стали в этой классификации содержат менее 0,30 % углерода. Обзор называет их наиболее широко применяемыми. Границу переносят на российскую марку только после сверки с её стандартом.</p></div>
+</details>
+<details>
+<summary>Можно ли заменить марку при близком содержании углерода?</summary>
+<div class="faq__a"><p>Близкое содержание углерода замену само не разрешает. Легирование, сечение и термообработка меняют и резание, и сварку. Новую марку согласуют до покупки металла и записывают в заявку.</p></div>
+</details>
+<details>
+<summary>Что указать в заявке кроме марки стали?</summary>
+<div class="faq__a"><p>К марке добавляют стандарт, состояние поставки и термообработку готовой детали. Отдельно описывают сварку и разные требования к поверхности и сердцевине. Нагрузки, геометрия и среда нужны ещё на шаге, когда марка не выбрана.</p></div>
+</details>
+</div>
+<h2 id="istochniki">Источники</h2>
+<ul class="sources">
+<li><a href="https://www.thefabricator.com/thewelder/article/metalsmaterials/carbon-metal-content-classification-of-steel-and-alloy-steels" rel="noopener" target="_blank">Carbon content, steel classifications, and alloy steels</a> — The Fabricator / The Welder.</li>
+<li><a href="https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-procedure-for-welding-en8-subsequently-known-as-080m40-and-11186-c40e-a-04-carbon-steel-under-high-restraint-" rel="noopener" target="_blank">What is the procedure for welding En8 (subsequently known as 080M40) and 1.1186 (C40E), a 0.4% carbon steel, under high restraint?</a> — TWI.</li>
+</ul>
+</article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/nikel-eto-svoystva-splavy-primenenie.html">
+            <img src="/images/blog/nikel-eto-svoystva-splavy-primenenie-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Что такое никель и как его свойства влияют на выбор материала для детали</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/analog-stali-40h.html">
+            <img src="/images/blog/analog-stali-40h-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Чем заменить сталь 40Х и какие свойства проверить до заказа детали</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/stal-sostav-svoystva-vidy.html">
+            <img src="/images/blog/stal-sostav-svoystva-vidy-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Что такое сталь и как её состав влияет на свойства детали</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Почему углерод — неметалл и как от него зависят свойства стальной детали">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>

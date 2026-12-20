@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Почему углерод — неметалл и как от него зависят свойства стальной детали</title>
+      <link>https://ironex.tech/blog/uglerod-metall-ili-nemetall-svoystva-stali.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/uglerod-metall-ili-nemetall-svoystva-stali.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Углерод относится к неметаллам, но влияет на твёрдость и обработку стали. Разбираем роль состава, закалки и сварки при заказе деталей по чертежу.</description>
+    </item>
+    <item>
+      <title>Как выбрать методы точения для поверхностей и элементов детали</title>
+      <link>https://ironex.tech/blog/tochenie-metody-tokarnoy-obrabotki.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/tochenie-metody-tokarnoy-obrabotki.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Основные методы точения: наружные поверхности, отверстия, торцы, канавки и резьба. Выбор операций по чертежу, ограничения зажима и контроль результата.</description>
+    </item>
+    <item>
+      <title>Что такое СОЖ и как её выбирают для обработки деталей</title>
+      <link>https://ironex.tech/blog/sozh-eto.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/sozh-eto.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Что входит в состав СОЖ, чем отличаются масляные жидкости и эмульсии. Как выбирают подачу, готовят раствор и проверяют его состояние при обработке деталей.</description>
+    </item>
     <item>
       <title>Как выбрать шероховатость после токарной обработки для разных поверхностей вала</title>
       <link>https://ironex.tech/blog/sherohovatost-tokarnoy-obrabotki.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Принцип работы TIG, виды аргонодуговой сварки и особенности швов. Как связаны материал, газовая защита и дефекты, что указать в заказе на сварной узел.</description>
-    </item>
-    <item>
-      <title>Как рассчитать норму времени на токарную обработку детали и партии</title>
-      <link>https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/normy-vremeni-na-tokarnuyu-obrabotku.html</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Экономика заказа</category>
-      <description>Порядок расчёта нормы времени: проходы, закрепление, измерения и наладка. Формулы, пример на деталь и партию, различия универсального станка и ЧПУ.</description>
-    </item>
-    <item>
-      <title>Что означает номинальная мощность оборудования и как оценить нагрузку</title>
-      <link>https://ironex.tech/blog/nominalnaya-moshchnost-oborudovaniya.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/nominalnaya-moshchnost-oborudovaniya.html</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Что означает номинальная мощность: различия кВт, кВА и кВт·ч, расчёт тока и момента, режимы двигателя и проверка характеристик станка перед заказом.</description>
-    </item>
-    <item>
-      <title>Как выбрать металлический лист для изготовления детали</title>
-      <link>https://ironex.tech/blog/metallicheskie-listy.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/metallicheskie-listy.html</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Сравнение металлических листов для изготовления деталей: материал, прокатка, покрытие, толщина, гибка и сварка. Расход заготовок и проверка перед заказом.</description>
     </item>
   </channel>
 </rss>

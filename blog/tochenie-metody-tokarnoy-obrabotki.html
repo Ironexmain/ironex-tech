@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Точение: методы токарной обработки и выбор по чертежу</title>
+  <meta name="description" content="Основные методы точения: наружные поверхности, отверстия, торцы, канавки и резьба. Выбор операций по чертежу, ограничения зажима и контроль результата." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/tochenie-metody-tokarnoy-obrabotki.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/tochenie-metody-tokarnoy-obrabotki.html#article",
+      "headline": "Как выбрать методы точения для поверхностей и элементов детали",
+      "description": "Основные методы точения: наружные поверхности, отверстия, торцы, канавки и резьба. Выбор операций по чертежу, ограничения зажима и контроль результата.",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/tochenie-metody-tokarnoy-obrabotki.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/tochenie-metody-tokarnoy-obrabotki-cover.webp",
+      "articleSection": "Технологии",
+      "keywords": [
+        "методы токарной обработки",
+        "наружное точение",
+        "растачивание отверстий",
+        "режимы точения",
+        "точение по чертежу"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Как выбрать методы точения для поверхностей и элементов детали"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как выбрать операцию точения по элементу чертежа?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Смотрите на элемент чертежа. Цилиндр получают продольным точением, торец — подрезанием, существующее отверстие — растачиванием. Резьбу нарезают резцом, рифление накатывают: в заявке это разные строки. После выбора операции проверяют доступ инструмента, базу и контроль."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Когда отверстие растачивают, а когда достаточно сверления?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сверление создаёт отверстие сверлом. Растачивание применяют, когда уже существующее отверстие обрабатывают резцом под размер, форму или положение оси. Зенкерование и развёртывание оставляют для подготовленного отверстия и своего припуска. Положение оси смотрят вместе с базированием и состоянием заготовки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем entering angle отличается от угла пластины при внутреннем точении?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для продольного внутреннего точения Sandvik Coromant держит entering angle около 90° и не ниже 75°. В той же рекомендации это lead angle 0° и 15°. Угол 55° у пластины D и угол 80° у пластины C описывают форму пластины. Для уступа тот же источник называет entering angle 91–95°, и это снова установка инструмента, а не форма пластины."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что передать исполнителю вместе с чертежом?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нужны ревизия чертежа, марка и состояние материала, размер партии, базы, допуски, шероховатость, резьбы, покрытие, термообработка и условия приёмки. Для схемы зажима нужны ещё требования к взаимному положению поверхностей. Этих сведений хватает, чтобы назначить операции, базы и контроль."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="От вала до втулки: какую обработку требует чертёж детали" />
+  <meta property="og:description" content="Основные методы точения: наружные поверхности, отверстия, торцы, канавки и резьба. Выбор операций по чертежу, ограничения зажима и контроль результата." />
+  <meta property="og:url" content="https://ironex.tech/blog/tochenie-metody-tokarnoy-obrabotki.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/tochenie-metody-tokarnoy-obrabotki-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-20" />
+  <meta property="article:modified_time" content="2026-12-20" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="От вала до втулки: какую обработку требует чертёж детали" />
+  <meta name="twitter:description" content="Основные методы точения: наружные поверхности, отверстия, торцы, канавки и резьба. Выбор операций по чертежу, ограничения зажима и контроль результата." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/tochenie-metody-tokarnoy-obrabotki-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать методы точения для поверхностей и элементов детали">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Как выбрать методы точения для поверхностей и элементов детали</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#kak-vybrat-metod-tocheniya-po-poverhnosti-detali">Как выбрать метод точения по поверхности детали</a></li>
+<li><a href="#prodolnoe-konicheskoe-i-fasonnoe-tochenie">Продольное, коническое и фасонное точение</a></li>
+<li><a href="#podrezanie-tortsov-kanavki-i-otrezka">Подрезание торцов, канавки и отрезка</a></li>
+<li><a href="#obrabotka-otverstiy-gde-nuzhno-rastachivanie">Обработка отверстий: где нужно растачивание</a></li>
+<li><a href="#narezanie-rezby-i-nakatka-raznye-protsessy">Нарезание резьбы и накатка: разные процессы</a></li>
+<li><a href="#chto-ogranichivaet-obrabotku-valov-i-tonkostennyh-vtulok">Что ограничивает обработку валов и тонкостенных втулок</a></li>
+<li><a href="#kak-geometriya-reztsa-vliyaet-na-sily-i-poverhnost">Как геометрия резца влияет на силы и поверхность</a></li>
+<li><a href="#skorost-podacha-i-glubina-kak-svyazany-rezhimy-tocheniya">Скорость, подача и глубина: как связаны режимы точения</a></li>
+<li><a href="#chto-proveryayut-posle-tocheniya-i-chto-daet-chpu">Что проверяют после точения и что даёт ЧПУ</a></li>
+<li><a href="#chto-peredat-ispolnitelyu-dlya-vybora-marshruta">Что передать исполнителю для выбора маршрута</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать методы точения для поверхностей и элементов детали">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Как выбрать методы точения для поверхностей и элементов детали</h1>
+        <p class="lede">Основные методы точения: наружные поверхности, отверстия, торцы, канавки и резьба. Выбор операций по чертежу, ограничения зажима и контроль результата.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Технологии</span>
+            <time datetime="2026-12-20">Опубликовано 20 декабря 2026</time>
+
+            <span>10 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/tochenie-metody-tokarnoy-obrabotki-cover.webp" alt="Как выбрать методы точения для поверхностей и элементов детали" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+<p class="prose__lede">При точении вращается заготовка, а резец снимает припуск и формирует наружную или внутреннюю поверхность. Методы токарной обработки выбирают по геометрии детали: цилиндры обтачивают, отверстия растачивают, торцы подрезают. Для заказа по чертежу операции связывают с материалом, допусками и закреплением. Итог зависит от маршрута.</p>
+<h2 id="kak-vybrat-metod-tocheniya-po-poverhnosti-detali">Как выбрать метод точения по поверхности детали</h2>
+<p>Наружный цилиндр получают продольным точением, торец — подрезанием, готовое отверстие — растачиванием, резьбу — нарезанием. При точении заготовка вращается, а токарный резец идёт с подачей и снимает припуск. Сначала сопоставьте каждый элемент чертежа с операцией. Затем проверьте доступ инструмента к поверхности и способ контроля размера.</p>
+<table><thead><tr><th>Элемент чертежа</th><th>Операция</th><th>Инструмент</th><th>Подача</th><th>Ограничение</th><th>Контроль</th></tr></thead><tbody><tr><td>Цилиндр</td><td>Продольное точение</td><td>Проходной резец</td><td>Вдоль оси</td><td>Прогиб заготовки</td><td>Диаметр</td></tr><tr><td>Конус</td><td>Коническое точение</td><td>Проходной резец</td><td>Под углом к оси</td><td>Доступ к переходам</td><td>Профиль</td></tr><tr><td>Профиль</td><td>Контурное точение</td><td>Контурный резец</td><td>По контуру</td><td>Радиус вершины</td><td>Контур</td></tr><tr><td>Торец</td><td>Подрезание</td><td>Подрезной резец</td><td>Поперёк оси</td><td>Опора детали</td><td>Торец и длина</td></tr><tr><td>Канавка</td><td>Протачивание</td><td>Канавочный резец</td><td>По расположению канавки</td><td>Доступ державки</td><td>Ширина и глубина</td></tr><tr><td>Отверстие</td><td>Растачивание</td><td>Расточной резец</td><td>Вдоль оси</td><td>Вылет оправки</td><td>Диаметр отверстия</td></tr><tr><td>Резьба</td><td>Нарезание</td><td>Резьбовой резец</td><td>Согласованно с вращением</td><td>Выход инструмента</td><td>Профиль резьбы</td></tr></tbody></table>
+<p>Сверление создаёт отверстие сверлом. Зенкерование и развёртывание обрабатывают уже подготовленное отверстие. Накатка формирует рифление пластической деформацией. В маршруте пишут название операции отдельно от станка, на котором её выполнят.</p>
+<div class="cta ui" data-cta="inline" id="cta">
+<div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+<div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+<a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать методы точения для поверхностей и элементов детали">Прислать чертёж на почту</a>
+</div>
+<h2 id="prodolnoe-konicheskoe-i-fasonnoe-tochenie">Продольное, коническое и фасонное точение</h2>
+<p><img alt="Правый черновой резец для токарного станка с ножным приводом" decoding="async" height="667" loading="lazy" src="/images/blog/tochenie-metody-tokarnoy-obrabotki-1.webp" width="1000"/></p>
+<p><em>Черновой резец, которым пользовался Уильям Битти для работы на токарном станке с ножным приводом. Фото: <a href="https://commons.wikimedia.org/wiki/File:Right_Hand_Roughing_Tool_for_Foot_Lathe_Used_by_William_Beattie_of_Beattie_Manufacturing_Company,_St._Louis_-_DPLA_-_bd804eee00632949fab30c119cd587d6_%28page_2%29.jpg" rel="nofollow noopener" target="_blank">This file was contributed to Wikimedia Commons by Missouri Historical Society a…</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>Продольное наружное точение формирует цилиндр: резец движется параллельно оси вращения заготовки. На ступенчатом валу технолог делит проходы по участкам разных диаметров и оставляет доступ к уступам. Конус получают траекторией под углом к оси, криволинейный профиль — сменой направления по контуру. Каждый переход сверяют с геометрией на чертеже.</p>
+<p>Фаска соединяет соседние поверхности прямым наклонным участком. Галтель задаёт скругление, например у основания ступени вала. На чертеже у них разные размеры и разное назначение, поэтому в маршруте их сохраняют раздельно.</p>
+<p>Фасонное точение делают двумя путями. Профильный инструмент переносит форму кромки на заготовку при врезании. Контурная обработка строит профиль движением резца по траектории. Выбор зависит от длины участка, доступного инструмента, материала и повторяемости заказа.</p>
+<p>Уступ ограничивает ход державки.</p>
+<p>Внутренний переход смотрят вместе с радиусом вершины. Инструмент должен дойти до поверхности и сохранить зазор. Тесное скругление требует соразмерного радиуса вершины. Другой резец или изменение геометрии согласуют с заказчиком до запуска.</p>
+<p>При разборе ступенчатого вала отдельно отмечают цилиндры, конусы, фаски и галтели. Так каждое требование чертежа связывается с проходом и последующим измерением.</p>
+<h2 id="podrezanie-tortsov-kanavki-i-otrezka">Подрезание торцов, канавки и отрезка</h2>
+<p>Подрезание формирует торцевую поверхность, протачивание канавки создаёт углубление, отрезка отделяет деталь от заготовки. Поперечная подача здесь общая, а условия работы инструмента разные. У торца смотрят длину и положение поверхности. У канавки смотрят ширину, глубину и профиль, у отрезки — ещё и завершение реза.</p>
+<p>Уступ связывает торец с цилиндром. Если чертёж задаёт взаимное положение, маршрут сохраняет одну базу и для обработки, и для контроля.</p>
+<p>Наружная канавка открыта со стороны наружного диаметра. К внутренней резец проходит через отверстие, к торцевой — со стороны торца. Державка должна войти в зону реза, а стружка — выйти из неё. Канавки одной ширины часто требуют разных инструментов.</p>
+<p>При отрезке заранее продумывают поддержку отделяемой части, чтобы кромка уцелела в момент отделения. Схему закрепления при отрезке выбирают отдельно от вида на чертеже.</p>
+<h2 id="obrabotka-otverstiy-gde-nuzhno-rastachivanie">Обработка отверстий: где нужно растачивание</h2>
+<p><img alt="Отрезной или отделочный инструмент для токарного станка с ножным приводом" decoding="async" height="667" loading="lazy" src="/images/blog/tochenie-metody-tokarnoy-obrabotki-2.webp" width="1000"/></p>
+<p><em>Инструмент для токарного станка с ножным приводом, которым пользовался Уильям Битти из Beattie Manufacturing Company в Сент-Луисе. Фото: <a href="https://commons.wikimedia.org/wiki/File:Parting_or_Finishing_Tool_for_Foot_Lathe_Used_by_William_Beattie_of_Beattie_Manufacturing_Company,_St._Louis_-_DPLA_-_e95217d01a7acf1c69416cee9cfa7755_%28page_1%29.jpg" rel="nofollow noopener" target="_blank">This file was contributed to Wikimedia Commons by Missouri Historical Society a…</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>Растачивание — это внутреннее точение уже существующего отверстия резцом. Сверление создаёт исходное отверстие с помощью сверла. Зенкерование обрабатывает подготовленное отверстие многолезвийным инструментом, а развёртывание доводит размер при подходящем припуске. Способ выбирают по исходной геометрии, нужному размеру, положению оси и схеме закрепления заготовки.</p>
+<p>Диаметр и глубина отверстия ограничивают расточную оправку. Для продольного внутреннего точения Sandvik Coromant рекомендует самый короткий вылет и максимально крупный инструмент, который ещё проходит в отверстие. Рекомендация задаёт принцип и численный предел вылета не называет.</p>
+<p>При внутреннем точении положительная базовая форма пластины даёт меньшие силы резания, чем отрицательная. Малый угол при вершине и малый радиус тоже снижают эти силы. Окончательный выбор пластины задают профиль отверстия и условия обработки.</p>
+<blockquote><p><strong>Факт.</strong> Для продольного внутреннего точения Sandvik Coromant рекомендует entering angle около 90° и не ниже 75°. В паре с ними стоят lead angle 0° и 15°.</p></blockquote>
+<p>Entering angle и lead angle здесь стоят попарно: около 90° с 0°, 75° с 15°. Угол формы пластины — отдельный параметр, его в эту пару не подставляют.</p>
+<p>Для контурного внутреннего точения Sandvik Coromant требует свободный угол между заготовкой и пластиной не меньше 2°. Для поверхности и стойкости тот же источник рекомендует не меньше 7°.</p>
+<h2 id="narezanie-rezby-i-nakatka-raznye-protsessy">Нарезание резьбы и накатка: разные процессы</h2>
+<p>Наружную и внутреннюю резьбу можно нарезать резцом, если осевая подача согласована с вращением заготовки. Чертёж задаёт тип резьбы, размер, шаг, направление, длину участка и способ контроля. Отдельно проверяют выход резца и доступ к внутренней резьбе. По обозначению должно быть понятно, каким инструментом получать профиль и как проверять соединение.</p>
+<p>Накатка рифления оставляет на поверхности рисунок для захвата. Накатывание резьбы формирует винтовой профиль пластической деформацией. Возможность каждой операции исполнитель подтверждает отдельно.</p>
+<p>В заявке рифление и резьбу указывают отдельными пунктами.</p>
+<h2 id="chto-ogranichivaet-obrabotku-valov-i-tonkostennyh-vtulok">Что ограничивает обработку валов и тонкостенных втулок</h2>
+<p>Закрепление ограничивает сдвиг заготовки под силами резания и задаёт доступ к поверхностям. Патрон держит деталь за выбранный участок, центры поддерживают её по оси, люнет даёт опору на длинном пролёте. Комбинированная схема сочетает зажим и поддержку. Технолог собирает её по чертежу, припускам и порядку операций.</p>
+<p>Длинный вал прогибается под резцом. На отклонение диаметра и на вибрацию влияют вылет, опоры и силы резания. Отношение длины к диаметру оценивают на конкретной заготовке.</p>
+<p>Тонкостенная втулка чувствительна к усилию зажима. Кулачки способны на время изменить форму отверстия или наружной поверхности. Размер в патроне и размер после освобождения детали могут разойтись.</p>
+<blockquote><p><strong>Мнение.</strong> Если втулка чувствительна к зажиму, контроль формы после раскрепления стоит заранее включить в маршрут и в условия приёмки.</p></blockquote>
+<p>Базы связывают операции между собой. Когда отверстие и наружный цилиндр должны быть соосны, технолог проверяет, хватит ли одного установа. При переносе базы положение сверяют заново.</p>
+<p>Повторный зажим требует проверки положения.</p>
+<p>Для схемы закрепления нужны требования к взаимному положению поверхностей. Наружных размеров для такого выбора мало: без баз схема остаётся догадкой.</p>
+<h2 id="kak-geometriya-reztsa-vliyaet-na-sily-i-poverhnost">Как геометрия резца влияет на силы и поверхность</h2>
+<p>Форма пластины задаёт доступ к контуру и прочность режущей кромки. Радиус вершины влияет на след подачи, силы резания и устойчивость процесса. Эти параметры выбирают вместе с державкой, вылетом и режимами, чтобы пластина дошла до поверхности и не задела соседние участки. Положение вершины проверяют на настройке конкретной операции.</p>
+<p>Modern Machine Shop описывает компромисс по радиусу вершины. До некоторого предела больший радиус улучшает качество поверхности. Слишком большой радиус способен вызвать вибрации. Если деталь требует меньшего радиуса, подачу для нужной поверхности иногда снижают.</p>
+<p>Одного ожидаемого параметра <a href="/blog/dopuski-i-sherohovatost-bez-lishnego-udorozhaniya.html">шероховатости</a> для выбора радиуса мало.</p>
+<p>Для уступа при продольном внутреннем точении Sandvik Coromant рекомендует entering angle 91–95°. Кромку берут треугольную или D с углом 55°. Более прочную кромку тот же источник предлагает получить пластиной C с углом 80°.</p>
+<p>Диапазон 91–95° относится к установке инструмента. Углы 55° и 80° описывают форму пластины. Подмена одного параметра другим ломает и доступ к уступу, и прочность кромки.</p>
+<p>Если резец не доходит до перехода, доступ дают другая державка, другая пластина или согласованное изменение детали. Вылет для продольного внутреннего точения оставляют самым коротким, как советует Sandvik Coromant.</p>
+<h2 id="skorost-podacha-i-glubina-kak-svyazany-rezhimy-tocheniya">Скорость, подача и глубина: как связаны режимы точения</h2>
+<p>Скорость резания, подача и глубина по-разному меняют съём металла, нагрузку и стойкость. В описании Modern Machine Shop глубину повышать проще других параметров, но лишь при достаточном припуске и мощности. Удвоение глубины удваивает производительность и требуемую мощность. Стойкость сохраняется, если инструмент выдерживает тангенциальную силу.</p>
+<p>При таком удвоении глубины не растут температура резания и удельная сила резания на снятый объём. Оба замечания взяты из описания Modern Machine Shop и держатся вместе с запасом припуска и мощности.</p>
+<p>Удвоение подачи, по описанию Modern Machine Shop, удваивает толщину стружки. Тангенциальная сила, температура и требуемая мощность возрастают, но не удваиваются. Стойкость снижается, но не вдвое.</p>
+<p>Удвоение скорости резания в том же описании требует дополнительной мощности и снижает стойкость больше чем наполовину. Это описание не задаёт удвоением общий порядок выбора режимов. Смену режимов сверяют и с производительностью, и с поверхностью детали.</p>
+<h2 id="chto-proveryayut-posle-tocheniya-i-chto-daet-chpu">Что проверяют после точения и что даёт ЧПУ</h2>
+<p>Токарный станок с ЧПУ повторяет запрограммированную траекторию и порядок операций. Универсальный станок требует другого управления движениями. Наличие ЧПУ само по себе соответствие чертежу не подтверждает, потому что результат зависит от закрепления, инструмента и контроля. Размер, форма и шероховатость описывают разные свойства детали и требуют отдельной проверки.</p>
+<p>Карту приёмки собирают по требованиям чертежа.</p>
+<ul><li>Диаметры и длины сверяют с размерными допусками.</li><li>Форму и взаимное положение проверяют от баз, указанных на чертеже.</li><li>Шероховатость контролируют способом, согласованным с требованием чертежа.</li><li>Резьбу проверяют по её обозначению.</li></ul>
+<p>Средство измерения подбирают под допуск.</p>
+<p>Чертёж задаёт требования к шероховатости. Годность поверхности подтверждают измерением обработанной детали.</p>
+<p>Нужно ли шлифование, решают требования детали и возможности маршрута. Приводной инструмент, противошпиндель и встроенный контроль зависят от комплектации конкретного станка. Эти опции при оценке заказа подтверждают у исполнителя.</p>
+<h2 id="chto-peredat-ispolnitelyu-dlya-vybora-marshruta">Что передать исполнителю для выбора маршрута</h2>
+<p>Чтобы выбрать методы токарной обработки, исполнителю передают чертёж с ревизией, материал и его состояние, <a href="/blog/kak-opredelit-ekonomicheski-razumnyy-razmer-partii.html">размер партии</a> и условия приёмки. По этим данным проверяют доступ инструмента, назначают базы и решают, нужны ли дополнительные операции. Покрытие и термообработка меняют порядок изготовления. Итоговый контроль относится к детали в состоянии поставки.</p>
+<p>Для расчёта маршрута в пакете четыре группы данных.</p>
+<ol><li>Чертёж с обозначением детали и актуальной ревизией.</li><li>Марка и состояние материала, число деталей, наличие заготовок.</li><li>Базы, допуски размеров и формы, шероховатость, резьбы.</li><li>Требования к покрытиям, термообработке и документам приёмки.</li></ol>
+<p>Условная втулка собирает эти правила в одну картину: зажим должен оставлять доступ к отверстию, а связанные поверхности требуют согласованных баз. Форму, которая чувствительна к кулачкам, проверяют после раскрепления. Перезажим или шлифование добавляют, если этого требует деталь. Любое изменение чертежа согласуют с заказчиком.</p>
+<p>Выбор операций для такого заказа описан в услуге <a href="/tokarnaya.html">токарные работы по чертежу</a>. Подробнее последовательность раскрывает <a href="/blog/tekhnologicheskiy-protsess-tokarnoy-obrabotki.html">технологический процесс токарной обработки</a>. Если на детали есть пазы или плоскости, полезно заранее понять, <a href="/blog/tokarnaya-ili-frezernaya-obrabotka-kak-vybrat-marshrut.html">когда сочетать токарную и фрезерную обработку</a>.</p>
+<p>Пришлите чертёж и исходные данные, чтобы обсудить маршрут и расчёт заказа.</p>
+<h2 id="faq">Частые вопросы</h2>
+<div class="faq">
+<details open="">
+<summary>Как выбрать операцию точения по элементу чертежа?</summary>
+<div class="faq__a"><p>Смотрите на элемент чертежа. Цилиндр получают продольным точением, торец — подрезанием, существующее отверстие — растачиванием. Резьбу нарезают резцом, рифление накатывают: в заявке это разные строки. После выбора операции проверяют доступ инструмента, базу и контроль.</p></div>
+</details>
+<details>
+<summary>Когда отверстие растачивают, а когда достаточно сверления?</summary>
+<div class="faq__a"><p>Сверление создаёт отверстие сверлом. Растачивание применяют, когда уже существующее отверстие обрабатывают резцом под размер, форму или положение оси. Зенкерование и развёртывание оставляют для подготовленного отверстия и своего припуска. Положение оси смотрят вместе с базированием и состоянием заготовки.</p></div>
+</details>
+<details>
+<summary>Чем entering angle отличается от угла пластины при внутреннем точении?</summary>
+<div class="faq__a"><p>Для продольного внутреннего точения Sandvik Coromant держит entering angle около 90° и не ниже 75°. В той же рекомендации это lead angle 0° и 15°. Угол 55° у пластины D и угол 80° у пластины C описывают форму пластины. Для уступа тот же источник называет entering angle 91–95°, и это снова установка инструмента, а не форма пластины.</p></div>
+</details>
+<details>
+<summary>Что передать исполнителю вместе с чертежом?</summary>
+<div class="faq__a"><p>Нужны ревизия чертежа, марка и состояние материала, размер партии, базы, допуски, шероховатость, резьбы, покрытие, термообработка и условия приёмки. Для схемы зажима нужны ещё требования к взаимному положению поверхностей. Этих сведений хватает, чтобы назначить операции, базы и контроль.</p></div>
+</details>
+</div>
+<h2 id="istochniki">Источники</h2>
+<ul class="sources">
+<li><a href="https://www.sandvik.coromant.com/en-us/knowledge/general-turning/internal-turning" rel="noopener" target="_blank">Internal turning</a> — Sandvik Coromant. Вылет инструмента, силы резания пластин, entering angle, пластины для уступа и свободный угол при внутреннем точении.</li>
+<li><a href="https://www.mmsonline.com/articles/machining-101-what-is-turning" rel="noopener" target="_blank">Machining 101: What is Turning?</a> — Modern Machine Shop. Радиус вершины и влияние удвоения глубины, подачи и скорости на съём, мощность и стойкость.</li>
+</ul>
+</article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/frezernaya-obrabotka-zagotovok.html">
+            <img src="/images/blog/frezernaya-obrabotka-zagotovok-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Как обрабатывают заготовки фрезерованием: от чертежа до готовой детали</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/obrabotka-na-tokarnom-stanke.html">
+            <img src="/images/blog/obrabotka-na-tokarnom-stanke-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Как обрабатывают детали на токарном станке: от заготовки до контроля</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/tokarnaya-ili-frezernaya-obrabotka-kak-vybrat-marshrut.html">
+            <img src="/images/blog/tokarnaya-ili-frezernaya-obrabotka-kak-vybrat-marshrut-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Токарная или фрезерная обработка: как выбрать маршрут детали</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать методы точения для поверхностей и элементов детали">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>
