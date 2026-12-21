@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как выполнить задания по черчению: от плоской детали до разреза</title>
+      <link>https://ironex.tech/blog/zadaniya-po-chercheniyu.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/zadaniya-po-chercheniyu.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Упражнения по черчению с условиями, порядком построения и самопроверкой: плоская деталь, недостающий вид, разрез и нанесение размеров.</description>
+    </item>
+    <item>
+      <title>Зачем нужна выточка в детали и как её выполняют на станке</title>
+      <link>https://ironex.tech/blog/vytochka-v-metallicheskoy-detali.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/vytochka-v-metallicheskoy-detali.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Для чего делают выточки в металлических деталях, как выбирают инструмент и контролируют результат. Геометрия, требования чертежа и ошибки обработки.</description>
+    </item>
+    <item>
+      <title>Какие бывают резцы по металлу и как выбрать их под деталь</title>
+      <link>https://ironex.tech/blog/vidy-rezcov.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/vidy-rezcov.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Виды резцов по назначению, конструкции и материалу. Таблицы выбора под поверхность детали, ограничения расточки и отрезки, совместимость державок и пластин.</description>
+    </item>
     <item>
       <title>Почему углерод — неметалл и как от него зависят свойства стальной детали</title>
       <link>https://ironex.tech/blog/uglerod-metall-ili-nemetall-svoystva-stali.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0300</pubDate>
       <category>Заказчику</category>
       <description>Как пассивация защищает нержавеющую сталь после сварки и механической обработки. Срок пассивного слоя, очистка шва, электрополирование и приёмка партии.</description>
-    </item>
-    <item>
-      <title>Как выбрать режим отпуска стали после закалки и проверить результат</title>
-      <link>https://ironex.tech/blog/otpusk-stali-posle-zakalki.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/otpusk-stali-posle-zakalki.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Для чего нужен отпуск стали после закалки, как выбирают температуру, выдержку и охлаждение. Что сверить у сталей 45, 40Х и Р6М5 и как принимают детали.</description>
-    </item>
-    <item>
-      <title>Что такое олово и когда для детали нужен металл, сплав или покрытие</title>
-      <link>https://ironex.tech/blog/olovo-eto-svoystva-i-primenenie.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/olovo-eto-svoystva-i-primenenie.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Свойства и применение олова: чем чистый металл отличается от припоя и бронзы, зачем нужно лужение и что проверить при выборе материала для детали.</description>
-    </item>
-    <item>
-      <title>Как работает аргонодуговая сварка и что определяет качество шва</title>
-      <link>https://ironex.tech/blog/obzor-argonodugovoy-svarki.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/obzor-argonodugovoy-svarki.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Принцип работы TIG, виды аргонодуговой сварки и особенности швов. Как связаны материал, газовая защита и дефекты, что указать в заказе на сварной узел.</description>
     </item>
   </channel>
 </rss>
