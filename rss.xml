@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Что означает «закалённый металл» и что это меняет для детали</title>
+      <link>https://ironex.tech/blog/zakalennyy-metall.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/zakalennyy-metall.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Что означает закалённое состояние металла, зачем после закалки нужен отпуск и как задать твёрдость, глубину слоя и контроль детали в чертеже.</description>
+    </item>
+    <item>
+      <title>Как выбрать способ зачистки металла и сохранить геометрию детали</title>
+      <link>https://ironex.tech/blog/zachistka-metalla.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/zachistka-metalla.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Как выбрать зачистку для кромок, сварных швов и поверхности металла. Что согласовать по чертежу и проверить перед сборкой или нанесением покрытия.</description>
+    </item>
+    <item>
+      <title>Что такое нержавейка и как состав стали определяет свойства детали</title>
+      <link>https://ironex.tech/blog/nerzhaveyka-eto-kakoy-metall.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/nerzhaveyka-eto-kakoy-metall.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Нержавейка — сталь на основе железа с хромом от 10,5 %. Чем отличаются группы марок и что указать, чтобы изготовить деталь по чертежу.</description>
+    </item>
     <item>
       <title>Как выполнить задания по черчению: от плоской детали до разреза</title>
       <link>https://ironex.tech/blog/zadaniya-po-chercheniyu.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Оси, координаты точек и ноль детали на примере пластины. Как читать чертёж, различать абсолютные координаты и приращения, проверять знаки и глубину.</description>
-    </item>
-    <item>
-      <title>Плотность алюминия и его сплавов: как рассчитать массу по чертежу</title>
-      <link>https://ironex.tech/blog/plotnost-alyuminiya-v-g-sm3.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/plotnost-alyuminiya-v-g-sm3.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Как перевести плотность алюминия в нужные единицы и рассчитать массу плиты, прутка или трубы. Формулы для размеров в миллиметрах, припуски и погрешность.</description>
-    </item>
-    <item>
-      <title>Что такое пассивация металла и зачем она нужна детали после изготовления</title>
-      <link>https://ironex.tech/blog/passivatsiya-metalla-eto.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/passivatsiya-metalla-eto.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Как пассивация защищает металл, чем отличается от травления и какие требования к обработке и приёмке детали стоит записать в заказе.</description>
-    </item>
-    <item>
-      <title>Что такое пассивация металла и как выбрать обработку детали</title>
-      <link>https://ironex.tech/blog/passivaciya-metalla.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/passivaciya-metalla.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Как пассивация защищает нержавеющую сталь после сварки и механической обработки. Срок пассивного слоя, очистка шва, электрополирование и приёмка партии.</description>
     </item>
   </channel>
 </rss>

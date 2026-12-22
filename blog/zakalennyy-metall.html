@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Закалённый металл: свойства и требования к детали</title>
+  <meta name="description" content="Что означает закалённое состояние металла, зачем после закалки нужен отпуск и как задать твёрдость, глубину слоя и контроль детали в чертеже." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/zakalennyy-metall.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/zakalennyy-metall.html#article",
+      "headline": "Что означает «закалённый металл» и что это меняет для детали",
+      "description": "Что означает закалённое состояние металла, зачем после закалки нужен отпуск и как задать твёрдость, глубину слоя и контроль детали в чертеже.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/zakalennyy-metall.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "image": "https://ironex.tech/images/blog/zakalennyy-metall-cover.webp",
+      "articleSection": "Заказчику",
+      "keywords": [
+        "закалённый металл",
+        "закалённая сталь",
+        "закалка и отпуск",
+        "поверхностная закалка",
+        "контроль твёрдости",
+        "закалённая деталь по чертежу"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Что означает «закалённый металл» и что это меняет для детали"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что означает запись «закалённый металл» в заказе детали?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Запись говорит, что металл прошёл закалку. Марку, шкалу твёрдости, зону упрочнения и порядок приёмки она не назначает. Эти пункты добавляют в чертёж или в текст заявки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Зачем после закалки стали назначают отпуск?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сразу после закалки сталь 4140 наиболее хрупкая при наибольшей твёрдости и прочности. Для неё Xometry указывает отпуск с повторным нагревом от 200 до 650 °C. Если охлаждение смягчают и полной закалочной твёрдости нет, Total Materia пишет, что отпуск не нужен. Решение принимают по марке."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли по одной твёрдости понять, выдержит ли деталь удар?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Твёрдость показывает сопротивление вдавливанию. У стали 4140 пик твёрдости после закалки совпадает с пиком хрупкости. Удар, трение и изгиб для узла записывают отдельными требованиями."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как в заявке разделить поверхность и сердцевину закалённой детали?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Рабочие зоны, границы упрочнения и глубину слоя указывают явно. Состояние сердцевины согласуют отдельно. У среднеуглеродистых сталей прокаливаемость зависит от состава и размера зерна. Одна марка тогда не задаёт одинаковый результат по всему сечению."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Почему закалённая деталь может быть твёрдой, но хрупкой" />
+  <meta property="og:description" content="Что означает закалённое состояние металла, зачем после закалки нужен отпуск и как задать твёрдость, глубину слоя и контроль детали в чертеже." />
+  <meta property="og:url" content="https://ironex.tech/blog/zakalennyy-metall.html" />
+  <meta property="og:image" content="https://ironex.tech/images/blog/zakalennyy-metall-cover.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-22" />
+  <meta property="article:modified_time" content="2026-12-22" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Почему закалённая деталь может быть твёрдой, но хрупкой" />
+  <meta name="twitter:description" content="Что означает закалённое состояние металла, зачем после закалки нужен отпуск и как задать твёрдость, глубину слоя и контроль детали в чертеже." />
+  <meta name="twitter:image" content="https://ironex.tech/images/blog/zakalennyy-metall-cover.webp" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что означает «закалённый металл» и что это меняет для детали">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Что означает «закалённый металл» и что это меняет для детали</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#chto-oznachaet-zakalennyy-primenitelno-k-metallu">Что означает «закалённый» применительно к металлу</a></li>
+<li><a href="#kak-nagrev-i-ohlazhdenie-menyayut-strukturu-stali">Как нагрев и охлаждение меняют структуру стали</a></li>
+<li><a href="#pochemu-tverdost-ne-oznachaet-stoykost-k-lyubym-nagruzkam">Почему твёрдость не означает стойкость к любым нагрузкам</a></li>
+<li><a href="#zachem-posle-zakalki-nuzhen-otpusk">Зачем после закалки нужен отпуск</a></li>
+<li><a href="#chem-zakalennaya-stal-otlichaetsya-ot-otozhzhennoy-i-normali">Чем закалённая сталь отличается от отожжённой и нормализованной</a></li>
+<li><a href="#zakalena-poverhnost-ili-vse-sechenie-detali">Закалена поверхность или всё сечение детали</a></li>
+<li><a href="#kak-zakalka-vliyaet-na-obrabotku-svarku-i-geometriyu">Как закалка влияет на обработку, сварку и геометрию</a></li>
+<li><a href="#kak-podtverdit-zakalennoe-sostoyanie-detali">Как подтвердить закалённое состояние детали</a></li>
+<li><a href="#chto-ukazat-v-chertezhe-i-zayavke-na-zakalennuyu-detal">Что указать в чертеже и заявке на закалённую деталь</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что означает «закалённый металл» и что это меняет для детали">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Что означает «закалённый металл» и что это меняет для детали</h1>
+        <p class="lede">Что означает закалённое состояние металла, зачем после закалки нужен отпуск и как задать твёрдость, глубину слоя и контроль детали в чертеже.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Заказчику</span>
+            <time datetime="2026-12-22">Опубликовано 22 декабря 2026</time>
+
+            <span>8 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="/images/blog/zakalennyy-metall-cover.webp" alt="Что означает «закалённый металл» и что это меняет для детали" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+          <p class="prose__lede">Закалённый металл в заказе детали — металл после закалки: нагрева, выдержки и охлаждения по режиму сплава. У стали 4140 сразу после закалки совпадают пик твёрдости, пик прочности и пик хрупкости. Рядом со словом «закалённая» указывают марку, нужные свойства и правила приёмки.</p>
+
+          <h2 id="chto-oznachaet-zakalennyy-primenitelno-k-metallu">Что означает «закалённый» применительно к металлу</h2>
+<p>Закалённый металл прошёл закалку: нагрев, выдержку и охлаждение по режиму, выбранному для сплава. На стали 4140 Xometry показывает предел этого состояния: сразу после закалки она самая твёрдая, самая прочная и самая хрупкая. Слово «закалённая» в заказе фиксирует факт обработки. Марку, шкалу твёрдости, зону упрочнения и способ приёмки записывают отдельно.</p>
+<p>Запись «сталь закалить» оставляет открытыми зону, конечное состояние и доводку размеров. От этого зависит, что снять резцом до печи и что оставить под шлифование.</p>
+<p>На приёмке смотрят состояние готовой детали.</p>
+<p>Примеры ниже взяты из разборов закаливаемых углеродистых сталей и стали 4140. Для другого сплава тот же термин описывает свой механизм, и режим берут из технологии этого сплава.</p>
+<blockquote><p>Слово «закалённый» фиксирует обработку. Свойства готовой детали задают отдельно.</p></blockquote>
+<div class="cta ui" id="cta" data-cta="inline">
+            <div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+            <div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+            <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что означает «закалённый металл» и что это меняет для детали">Прислать чертёж на почту</a>
+          </div>
+<h2 id="kak-nagrev-i-ohlazhdenie-menyayut-strukturu-stali">Как нагрев и охлаждение меняют структуру стали</h2>
+<p>При нагреве под закалку выдержке отводят время на растворение карбидов. Если его не хватает, углерода в аустените меньше, чем в химическом составе стали. Слишком быстрый нагрев, в том числе в жидких ваннах, не даёт углероду и другим элементам продиффундировать. Твёрдость получается неравномерной или низкой.</p>
+<p>Одной достигнутой температуры мало.</p>
+<p>Для стали 4140 Xometry указывает нагрев под закалку 855–870 °C. Выдержку там оценивают примерно в 30 минут на 25,4 мм толщины детали. Сразу после закалки ожидают твёрдость около 54–59 HRC. В этом состоянии совпадают пики твёрдости, прочности и хрупкости.</p>
+<p>Среда охлаждения входит в режим наравне с температурой. Смягчённая скорость, по данным Total Materia, не даёт полной закалочной твёрдости. Под конкретную марку и сечение среду подбирают отдельно.</p>
+<h2 id="pochemu-tverdost-ne-oznachaet-stoykost-k-lyubym-nagruzkam">Почему твёрдость не означает стойкость к любым нагрузкам</h2>
+<p>Твёрдость показывает, как материал сопротивляется местному вдавливанию. Прочность, износ и ударная вязкость относятся к другим нагрузкам: разрыву, истиранию и удару. У стали 4140 сразу после закалки максимум твёрдости и прочности совпадает с максимумом хрупкости. Поэтому одно число твёрдости ещё не описывает работу детали в узле.</p>
+<p>Втулка, которая постоянно контактирует с валом, и упор, который принимает редкие удары, могут показать близкую твёрдость и при этом жить в узле по-разному. Пара трения и энергия удара остаются разными задачами.</p>
+<p>Надрез и острый переход сечения остаются требованием к геометрии детали.</p>
+<blockquote><p>Твёрдость отвечает за вдавливание. Удар, изгиб и трение описывают отдельно.</p></blockquote>
+<p>В заявке назовите нагрузку: постоянная, переменная или ударная. Если есть трение, укажите ответную деталь.</p>
+<h2 id="zachem-posle-zakalki-nuzhen-otpusk">Зачем после закалки нужен отпуск</h2>
+<p>Сразу после закалки сталь 4140 достигает наибольшей твёрдости, прочности и хрупкости. Для отпуска этой марки Xometry указывает повторный нагрев от 200 до 650 °C. Total Materia описывает и другой ход: при смягчённой скорости охлаждения полная закалочная твёрдость не возникает, и отпуск не нужен. Выбор маршрута зависит от марки и от свойств готовой детали.</p>
+<p>Отжиг предварительно упрочнённой 4140 перед сваркой — другая операция.</p>
+<p>Xometry советует по возможности провести отжиг до сварки. В чертеже подписи «отпуск» и «отжиг» оставляют каждая на своей операции.</p>
+<p>Допустимую хрупкость записывают отдельной характеристикой, рядом с верхней границей твёрдости. Для нагруженной детали заранее перечисляют, что подтверждать вместе с твёрдостью.</p>
+<h2 id="chem-zakalennaya-stal-otlichaetsya-ot-otozhzhennoy-i-normali">Чем закалённая сталь отличается от отожжённой и нормализованной</h2>
+<p>Сразу после закалки сталь 4140 самая твёрдая, самая прочная и самая хрупкая. После закалки и отпуска её обычно поставляют с пределом прочности 850–1000 МПа. Малоуглеродистой стали закалка с отпуском без дополнительной обработки обычно экономически не оправдана. Отжиг, нормализацию и закалку в заявке называют по чертежу и рядом ставят свойства на приёмке.</p>
+<table><thead><tr><th>Состояние или пример</th><th>Что указано в источнике</th><th>Что зафиксировать в заявке</th></tr></thead><tbody><tr><td>Сталь 4140 сразу после закалки</td><td>Наибольшие твёрдость и прочность при наибольшей хрупкости</td><td>Свойства после отпуска, если отпуск нужен по задаче</td></tr><tr><td>Сталь 4140 после закалки и отпуска</td><td>Обычная поставка с пределом прочности 850–1000 МПа</td><td>Требуемую прочность вместе с маркой</td></tr><tr><td>Отпуск стали 4140</td><td>Повторный нагрев от 200 до 650 °C</td><td>Что диапазон относится к марке 4140</td></tr><tr><td>Коленчатые валы, муфты, тяги</td><td>Твёрдость 229–447 HB</td><td>Свой диапазон и шкалу для детали</td></tr><tr><td>Малоуглеродистая сталь, прямая закалка и отпуск</td><td>Улучшение без дополнительной обработки обычно экономически не оправдано</td><td>Марку и смысл упрочнения до запуска</td></tr><tr><td>Предварительно упрочнённая 4140 перед сваркой</td><td>По возможности сначала отжиг</td><td>Место сварки в маршруте</td></tr></tbody></table>
+<p>Если чертёж требует нормализации, в заявку переносят это слово и свойства детали после обработки.</p>
+<h2 id="zakalena-poverhnost-ili-vse-sechenie-detali">Закалена поверхность или всё сечение детали</h2>
+<p>Поверхностная и объёмная закалка по-разному распределяют свойства по сечению, и твёрдость снаружи ещё не описывает сердцевину. У среднеуглеродистых сталей прокаливаемость сильно зависит от марганца, кремния, остаточных элементов и размера зерна. Эту чувствительность к составу и зерну фиксирует Total Materia. Глубину слоя и требования к сердцевине записывают в чертеже отдельными пунктами.</p>
+<p>Толщина стенки и глубина упрочнённого слоя — разные величины в чертеже.</p>
+<p>Границу зоны ставят у посадок, отверстий и переходов сечения. Её чертят явно.</p>
+<p>Прямая закалка с отпуском малоуглеродистой стали без дополнительной обработки обычно экономически не оправдана. Смысл упрочнения и марку согласуют до того, как в маршрут попадёт печь.</p>
+<h2 id="kak-zakalka-vliyaet-na-obrabotku-svarku-i-geometriyu">Как закалка влияет на обработку, сварку и геометрию</h2>
+<p>Состояние стали задаёт инструмент, режимы резания и место операции в маршруте. Отожжённая и закалённая заготовки одной марки требуют разных решений на станке. До запуска договариваются, какие поверхности снять заранее, где оставить припуск и когда проверить размер. Для <a href="/frezerovka.html">фрезерных работ по металлу</a> исполнителю передают и марку, и состояние заготовки.</p>
+<p>Для малоуглеродистой стали Total Materia указывает закалку в масле с 815–870 °C как режим с оптимальным результатом. Мартенсит при этом не образуется ни у одной из этих марок, кроме 1024 и 1025.</p>
+<p>После холодной деформации снятие напряжений около 540 °C сохраняет большую часть прочности наклёпа и даёт достаточную вязкость.</p>
+<p>Предварительно упрочнённую 4140 перед сваркой по возможности отжигают. Подогрев этой стали Xometry советует держать примерно на 15 °C ниже температуры предыдущего отпуска.</p>
+<p>Припуск на доводку считают по геометрии конкретной детали. Как срывается размер и свойство на станке, разобрано в тексте про <a href="/blog/brak-pri-obrabotke-metalla-prichiny-oshibki.html">причины брака при обработке металла</a>. Перечислите исполнителю и последующие операции, включая ремонтную сварку.</p>
+<blockquote><p>Сварку, точные посадки и закалённые поверхности связывают одним маршрутом до запуска заготовки.</p></blockquote>
+<h2 id="kak-podtverdit-zakalennoe-sostoyanie-detali">Как подтвердить закалённое состояние детали</h2>
+<p>Результат закалки подтверждают измерением твёрдости: заранее согласуют шкалу, метод, подготовку поверхности и точки на детали. После закалки 4140 источник указывает около 54–59 HRC. Для коленчатых валов, муфт и тяг приведён диапазон 229–447 HB. Каждую шкалу оставляют в том виде, в каком её согласовали для детали.</p>
+<p>Один отпечаток твёрдости дополняют проверкой глубины слоя, если слой задан чертежом.</p>
+<p>На малой, тонкой или криволинейной поверхности метод проверяют отдельно. Отпечаток должен быть достоверным для этой геометрии.</p>
+<p>Глубину слоя иногда смотрят на срезе, и тогда контроль разрушающий. До старта партии решают, какую деталь можно разрезать и что на срезе измеряют.</p>
+<p>Сертификат на материал, запись термообработки и протокол твёрдости закрывают разные вопросы. В приёмке их связывают с обозначением детали, партией и версией чертежа.</p>
+<h2 id="chto-ukazat-v-chertezhe-i-zayavke-na-zakalennuyu-detal">Что указать в чертеже и заявке на закалённую деталь</h2>
+<p>Для расчёта закалённой детали нужны материал, назначение, конечные свойства, геометрия и условия приёмки. Из чертежа должно быть ясно, какие поверхности упрочнять и какой результат считать годным. Если заказчик не назначает обязательный процесс, маршрут подбирают под свойства, размеры и работу детали. Запрет менять технологию передают до расчёта заказа.</p>
+<p>Соберите для заявки такие сведения:</p>
+<ul><li><strong>Материал и состояние поставки.</strong> Укажите марку стали и известную предшествующую обработку заготовки.</li><li><strong>Назначение детали.</strong> Опишите нагрузку, трение, контактную пару и условия работы узла.</li><li><strong>Конечные свойства.</strong> Задайте диапазон твёрдости со шкалой и другие характеристики, если они нужны по расчёту.</li><li><strong>Зоны обработки и глубину слоя.</strong> Обозначьте рабочие поверхности, границы упрочнения и требования к сердцевине.</li><li><strong>Окончательную геометрию.</strong> Приведите размеры, допуски, требования к поверхности и допустимые отклонения формы.</li><li><strong>Контроль и документы.</strong> Согласуйте точки измерений, проверку глубины слоя, образцы и состав приёмочных документов.</li></ul>
+<p>Обязательный процесс и требуемый результат пишите разными строками. Если технологию менять нельзя, сообщите об этом до расчёта заказа.</p>
+<p>Режимы из стальных примеров относятся к сталям. Для алюминиевых сплавов полезно отдельно посмотреть <a href="/blog/alyuminiy-eto-metall-i-ego-svoystva.html">свойства алюминия и выбор материала для детали</a>.</p>
+<p>Передайте чертёж и требования на <a href="/">изготовление деталей по чертежам</a>, чтобы согласовать маршрут, контроль и состав расчёта. Параметры, которые ещё не выбраны, отметьте вопросами для технологического согласования.</p>
+
+          <h2 id="faq">Частые вопросы</h2>
+          <div class="faq">
+            <details open>
+              <summary>Что означает запись «закалённый металл» в заказе детали?</summary>
+              <div class="faq__a"><p>Запись говорит, что металл прошёл закалку. Марку, шкалу твёрдости, зону упрочнения и порядок приёмки она не назначает. Эти пункты добавляют в чертёж или в текст заявки.</p></div>
+            </details>
+<details>
+              <summary>Зачем после закалки стали назначают отпуск?</summary>
+              <div class="faq__a"><p>Сразу после закалки сталь 4140 наиболее хрупкая при наибольшей твёрдости и прочности. Для неё Xometry указывает отпуск с повторным нагревом от 200 до 650 °C. Если охлаждение смягчают и полной закалочной твёрдости нет, Total Materia пишет, что отпуск не нужен. Решение принимают по марке.</p></div>
+            </details>
+<details>
+              <summary>Можно ли по одной твёрдости понять, выдержит ли деталь удар?</summary>
+              <div class="faq__a"><p>Твёрдость показывает сопротивление вдавливанию. У стали 4140 пик твёрдости после закалки совпадает с пиком хрупкости. Удар, трение и изгиб для узла записывают отдельными требованиями.</p></div>
+            </details>
+<details>
+              <summary>Как в заявке разделить поверхность и сердцевину закалённой детали?</summary>
+              <div class="faq__a"><p>Рабочие зоны, границы упрочнения и глубину слоя указывают явно. Состояние сердцевины согласуют отдельно. У среднеуглеродистых сталей прокаливаемость зависит от состава и размера зерна. Одна марка тогда не задаёт одинаковый результат по всему сечению.</p></div>
+            </details>
+          </div>
+
+          <h2 id="istochniki">Источники</h2>
+          <ul class="sources">
+            <li><a href="https://www.totalmateria.com/en-us/articles/hardenable-carbon-steels/" rel="noopener" target="_blank">Hardenable Carbon Steels</a> — Total Materia.</li>
+<li><a href="https://www.xometry.com/resources/materials/4140-pre-hardened-steel/" rel="noopener" target="_blank">4140 Pre-Hardened Steel</a> — Xometry.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/uglerod-metall-ili-nemetall-svoystva-stali.html">
+            <img src="/images/blog/uglerod-metall-ili-nemetall-svoystva-stali-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Почему углерод — неметалл и как от него зависят свойства стальной детали</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/otpusk-stali-posle-zakalki.html">
+            <img src="/images/blog/otpusk-stali-posle-zakalki-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Как выбрать режим отпуска стали после закалки и проверить результат</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/rezhim-zakalki-stali-40h.html">
+            <img src="/images/blog/rezhim-zakalki-stali-40h-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Материалы</span>
+              <span class="mat-card__title">Как выбрать режим закалки и отпуска стали 40Х по требованиям к детали</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Что означает «закалённый металл» и что это меняет для детали">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>
