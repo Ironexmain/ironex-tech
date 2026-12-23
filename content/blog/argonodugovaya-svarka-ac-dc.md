@@ -1,136 +1,154 @@
 ---
-slug: argonodugovaya-svarka-ac-dc
-title: 'Аргонодуговая сварка AC/DC: различия и выбор по металлу'
-h1: Как выбрать AC или DC для аргонодуговой сварки детали
-ogTitle: 'AC или DC: что проверить до сварки детали по чертежу'
-description: 'Сравнение AC и DC для TIG-сварки: материалы, полярность, баланс и Pulse. Как выбрать режим по чертежу и проверить результат на пробном соединении.'
-date: '2026-12-03'
-lastmod: '2026-12-03'
-category: Технологии
+slug: "argonodugovaya-svarka-ac-dc"
+title: "Аргонодуговая сварка AC/DC: различия и выбор по металлу"
+h1: "Как выбрать AC или DC для аргонодуговой сварки детали"
+ogTitle: "AC или DC: что проверить до сварки детали по чертежу"
+description: "Сравнение AC и DC для TIG-сварки: материалы, полярность, баланс и Pulse. Как выбрать режим по чертежу и проверить результат на пробном соединении."
+date: "2026-12-23"
+lastmod: "2026-12-23"
+category: "Технологии"
 tags:
-- argonodugovaya-svarka
-- tig
-- ac-dc
-- svarka-alyuminiya
-- svarka-po-chertezhu
+  - "argonodugovaya-svarka"
+  - "tig"
+  - "ac-dc"
+  - "svarka-alyuminiya"
+  - "svarka-po-chertezhu"
 seoKeywords:
-- аргонодуговая сварка AC DC
-- TIG AC DC различия
-- выбор режима TIG
-- баланс AC
-- частота AC
-- настройка TIG для детали
-cover: /images/blog/argonodugovaya-svarka-ac-dc-cover.webp
-coverAlt: Горелка TIG и подготовленное соединение перед аргонодуговой сваркой.
-robots: index, follow
-schemaType: BlogPosting
-draft: true
-factcheck_note: Есть один первоисточник The Fabricator про HF около 5 МГц и помехи; выбор AC/DC по металлам, полярность EN/EP, баланс, Pulse, циклограмма, газ и вольфрам вторым документом не подтверждены.
+  - "аргонодуговая сварка AC DC"
+  - "TIG AC DC различия"
+  - "выбор режима TIG"
+  - "баланс AC"
+  - "частота AC"
+  - "настройка TIG для детали"
+robots: "index, follow"
+schemaType: "BlogPosting"
+draft: false
 toc:
-- id: ac-dc-vybor
-  label: Какой режим рассматривать
-- id: sravnenie-po-materialam
-  label: Сравнение по материалам
-- id: polyarnost-en-ep
-  label: Полярность EN и EP
-- id: balans-chastota-pulse
-  label: Баланс, частота и Pulse
-- id: ciklogramma-i-gaz
-  label: Циклограмма и газ
-- id: hf-i-pomehi
-  label: HF и электроника
-- id: vybor-po-chertezhu
-  label: Проверка на образце
-- id: diagnostika-defektov
-  label: Диагностика дефектов
-- id: itog-i-zayavka
-  label: Заявка подрядчику
-- id: chastye-voprosy
-  label: Частые вопросы
-- id: istochniki
-  label: Источники
-schemaVersion: '1.0'
-clusterId: cl_7adfa452bb
-primaryQuery: сварка аргонодуговой сварки ac dc
+  - id: "ac-dc-vybor"
+    label: "Какой режим рассматривать"
+  - id: "sravnenie-po-materialam"
+    label: "Сравнение по материалам"
+  - id: "polyarnost-en-ep"
+    label: "Полярность EN и EP"
+  - id: "balans-chastota-pulse"
+    label: "Баланс, частота и Pulse"
+  - id: "ciklogramma-i-gaz"
+    label: "Циклограмма и газ"
+  - id: "hf-i-pomehi"
+    label: "HF и электроника"
+  - id: "vybor-po-chertezhu"
+    label: "Проверка на образце"
+  - id: "diagnostika-defektov"
+    label: "Диагностика дефектов"
+  - id: "itog-i-zayavka"
+    label: "Заявка подрядчику"
+  - id: "chastye-voprosy"
+    label: "Частые вопросы"
+  - id: "istochniki"
+    label: "Источники"
+schemaVersion: "1.0"
+clusterId: "cl_7adfa452bb"
+primaryQuery: "сварка аргонодуговой сварки ac dc"
 queryFrequency: 2002
-frequencyProvider: xmlriver
-volatility: low
-reviewDue: '2027-12-03'
+frequencyProvider: "xmlriver"
+volatility: "low"
+reviewDue: "2027-12-03"
 readMin: 12
+cover_rejected: "на обложке «тёмный фон с сеткой, заголовком и логотипом, без сварки», статья про «Аргонодуговая сварка AC/DC: различия и выбор по металлу»"
 claims:
-- claim_id: c285be3327e
-  statement: В описанной источником системе HF используют малый переменный ток с частотой обычно около 5 МГц.
-  value: около 5 МГц
-  source_id: s1dbc8497e1
-  source_url: https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface
-  evidence_id: e8e4cafdf27
-  quote: HRF is a low-current, high-frequency AC generated at radio frequencies, typically around 5 megahertz.
-  status: confirmed
-  checked_at: '2026-12-03'
-- claim_id: c097e817809
-  statement: Многие описанные источником аппараты требуют HF для устойчивой дуги AC; некоторые инверторы обходятся без такой стабилизации.
-  source_id: s1dbc8497e1
-  source_url: https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface
-  evidence_id: eea21d65424
-  quote: Although some newer AC inverters don't need it, most GTAW machines exhibit arc instability in AC without the stabilizing HF.
-  status: confirmed
-  checked_at: '2026-12-03'
-- claim_id: c723e09e812
-  statement: HF-помехи могут распространяться через питающую сеть и по воздуху.
-  source_id: s1dbc8497e1
-  source_url: https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface
-  evidence_id: efe9c9a5cb2
-  quote: It also radiates back into the shop electrical input lines and is propagated through the air as a radio wave
-  status: confirmed
-  checked_at: '2026-12-03'
-- claim_id: c5c4a803d5f
-  statement: Для сварки автомобиля на AC GTAW автор источника требует предварительно отключить блок управления двигателем и другие электронные модули.
-  source_id: s1dbc8497e1
-  source_url: https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface
-  evidence_id: e9579250498
-  quote: if you want to use AC GTAW on an automobile, you must unplug the engine computer and other solid-state vehicle modules first.
-  status: confirmed
-  checked_at: '2026-12-03'
-- claim_id: c088016634c
-  statement: В соответствующих HF-генераторах правильная регулировка искрового промежутка помогает уменьшить излучаемые радиопомехи.
-  source_id: s1dbc8497e1
-  source_url: https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface
-  evidence_id: ef9c820c2be
-  quote: To help minimize airborne radio frequency interference, set up and correctly adjust the spark gap that generates the HF.
-  status: confirmed
-  checked_at: '2026-12-03'
-- claim_id: c74cc428f75
-  statement: Для уменьшения воздействия непрерывной HF-стабилизации источник предлагает рассмотреть AC-инвертор, которому такая стабилизация не нужна.
-  source_id: s1dbc8497e1
-  source_url: https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface
-  evidence_id: eff8a2ed1ac
-  quote: consider buying a newer AC inverter GTAW machine that doesn't need continuous HF to stabilize the AC arc.
-  status: confirmed
-  checked_at: '2026-12-03'
+  - claim_id: "c285be3327e"
+    statement: "В описанной источником системе HF используют малый переменный ток с частотой обычно около 5 МГц."
+    value: "около 5 МГц"
+    source_id: "s1dbc8497e1"
+    source_url: "https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface"
+    evidence_id: "e8e4cafdf27"
+    quote: "HRF is a low-current, high-frequency AC generated at radio frequencies, typically around 5 megahertz."
+    status: "confirmed"
+    checked_at: "2026-12-23"
+  - claim_id: "c097e817809"
+    statement: "Многие описанные источником аппараты требуют HF для устойчивой дуги AC; некоторые инверторы обходятся без такой стабилизации."
+    source_id: "s1dbc8497e1"
+    source_url: "https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface"
+    evidence_id: "eea21d65424"
+    quote: "Although some newer AC inverters don't need it, most GTAW machines exhibit arc instability in AC without the stabilizing HF."
+    status: "confirmed"
+    checked_at: "2026-12-23"
+  - claim_id: "c723e09e812"
+    statement: "HF-помехи могут распространяться через питающую сеть и по воздуху."
+    source_id: "s1dbc8497e1"
+    source_url: "https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface"
+    evidence_id: "efe9c9a5cb2"
+    quote: "It also radiates back into the shop electrical input lines and is propagated through the air as a radio wave"
+    status: "confirmed"
+    checked_at: "2026-12-23"
+  - claim_id: "c5c4a803d5f"
+    statement: "Для сварки автомобиля на AC GTAW автор источника требует предварительно отключить блок управления двигателем и другие электронные модули."
+    source_id: "s1dbc8497e1"
+    source_url: "https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface"
+    evidence_id: "e9579250498"
+    quote: "if you want to use AC GTAW on an automobile, you must unplug the engine computer and other solid-state vehicle modules first."
+    status: "confirmed"
+    checked_at: "2026-12-23"
+  - claim_id: "c088016634c"
+    statement: "В соответствующих HF-генераторах правильная регулировка искрового промежутка помогает уменьшить излучаемые радиопомехи."
+    source_id: "s1dbc8497e1"
+    source_url: "https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface"
+    evidence_id: "ef9c820c2be"
+    quote: "To help minimize airborne radio frequency interference, set up and correctly adjust the spark gap that generates the HF."
+    status: "confirmed"
+    checked_at: "2026-12-23"
+  - claim_id: "c74cc428f75"
+    statement: "Для уменьшения воздействия непрерывной HF-стабилизации источник предлагает рассмотреть AC-инвертор, которому такая стабилизация не нужна."
+    source_id: "s1dbc8497e1"
+    source_url: "https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface"
+    evidence_id: "eff8a2ed1ac"
+    quote: "consider buying a newer AC inverter GTAW machine that doesn't need continuous HF to stabilize the AC arc."
+    status: "confirmed"
+    checked_at: "2026-12-23"
 sources:
-- url: https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface
-  title: 'Aluminum Workshop: TIG welding and radio frequency interference'
-  trusted: false
-  rel: noopener
-  block: true
-- url: https://commons.wikimedia.org/wiki/File:TIG_weld_etch_zone_closeup.jpg
-  title: No machine-readable author provided. Dr. Crash~commonswiki assumed (based on co…
-  trusted: false
-  rel: nofollow noopener
-  block: false
-- url: https://creativecommons.org/publicdomain/mark/1.0/
-  title: Public domain
-  trusted: false
-  rel: nofollow noopener
-  block: false
-canonicalUrl: https://ironex.tech/blog/argonodugovaya-svarka-ac-dc.html
+  - url: "https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface"
+    title: "Aluminum Workshop: TIG welding and radio frequency interference"
+    trusted: false
+    rel: "noopener"
+    block: true
+  - url: "https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/guide-to-tig-welding-basics"
+    title: "Miller — Guide to TIG Welding Basics"
+    trusted: false
+    rel: "noopener"
+    block: true
+  - url: "https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/how-to-implement-ac-balance-control-for-tig-aluminum-welding"
+    title: "Miller — How to Implement AC Balance Control for TIG Aluminum Welding"
+    trusted: false
+    rel: "noopener"
+    block: true
+  - url: "https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/understanding-tig-pulse-settings-with-ron-covell"
+    title: "Miller — Understanding TIG Pulse Settings With Ron Covell"
+    trusted: false
+    rel: "noopener"
+    block: true
+  - url: "https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf"
+    title: "Jasic — руководство TIG 202A AC/DC Analog"
+    trusted: false
+    rel: "noopener"
+    block: true
+  - url: "https://commons.wikimedia.org/wiki/File:TIG_weld_etch_zone_closeup.jpg"
+    title: "No machine-readable author provided. Dr. Crash~commonswiki assumed (based on co…"
+    trusted: false
+    rel: "nofollow noopener"
+    block: false
+  - url: "https://creativecommons.org/publicdomain/mark/1.0/"
+    title: "Public domain"
+    trusted: false
+    rel: "nofollow noopener"
+    block: false
+canonicalUrl: "https://ironex.tech/blog/argonodugovaya-svarka-ac-dc.html"
 ---
 
 <p class="b-lede-p">Режим аргонодуговой сварки AC или DC выбирают по материалу детали и требованиям к соединению. Для алюминиевых сплавов обычно рассматривают AC, для сталей — DC с электродом на минусе, а исключения обосновывают отдельно. Вместе с обозначениями на панели сравнивают полярность, газовую защиту и результат пробной сварки.</p>
 
 ## AC или DC: какой режим рассматривать для вашей детали
 
-Для алюминиевых сплавов исходным вариантом обычно берут переменный ток AC, для конструкционных и нержавеющих сталей — постоянный DCEN. Это точка разговора с технологом перед технологией на партию. Марка сплава, толщины, геометрия стыка, доступ горелки и требования к соединению могут сдвинуть выбор. По одному слову «алюминий» режим на всю партию не назначают.
+Для алюминиевых сплавов исходным вариантом обычно берут переменный ток AC, для конструкционных и нержавеющих сталей — постоянный DCEN. Это точка разговора с технологом перед технологией на партию. Марка сплава, толщины, геометрия стыка, доступ горелки и требования к соединению могут сдвинуть выбор. По одному слову «алюминий» режим на всю партию не назначают. Выбор AC для алюминия и DC для сталей объясняет [Miller в руководстве по TIG](https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/guide-to-tig-welding-basics); подключение DCEN приведено в [руководстве Jasic TIG 202A](https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf), раздел Guide to DC TIG Welding.
 
 Аргонодуговая сварка TIG использует вольфрамовый электрод и подачу защитного газа. Дугу держит электрод, присадку при необходимости подают отдельно. Работа возможна на AC и на DC. Смысл выбора — как ток взаимодействует с конкретным металлом.
 
@@ -167,10 +185,9 @@ AC и DC сравнивают по полярности, взаимодейст�
 | Алюминиевый сплав | AC, чередование EN/EP | Марку, подготовку поверхности, баланс |
 | Углеродистая сталь | DCEN | Состав, состояние поставки, подготовку |
 | Нержавеющая сталь | DCEN | Требования к защите корня и поверхности |
-| Титан | DCEN | Защиту нагретого металла, включая обратную сторону |
 | Медь | DCEN | Марку, толщину и теплоотвод |
 
-Для титана в списке уточнений — защита нагретого металла, включая обратную сторону. Для меди туда же входят марка, толщина и отвод тепла.
+Для меди в список уточнений входят марка, толщина и отвод тепла. Материалы, которых нет в таблице, рассматривают по отдельной технологии.
 
 Если для алюминия предлагают постоянный ток, газ, оборудование и подготовку подтверждают на этой детали.
 
@@ -182,7 +199,7 @@ EN означает минус на электроде, EP — плюс на э�
 
 Постоянный ток держит выбранную полярность весь шов. Переменный ток AC чередует участки EN и EP. При сравнении режимов смотрят, какая часть цикла приходится на каждую полярность.
 
-На участке EN тепло легче уходит в изделие. На участке EP растёт нагрев вольфрама, и у алюминия этот же участок связан с очисткой поверхности. Большая доля EP — повод проверить электрод и шов на пробе.
+На участке EN тепло легче уходит в изделие. На участке EP растёт нагрев вольфрама, и у алюминия этот же участок связан с очисткой поверхности. Большая доля EP — повод проверить электрод и шов на пробе. Очистку на EP, нагрев вольфрама и роль EN разбирает [Miller в статье о балансе AC](https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/how-to-implement-ac-balance-control-for-tig-aluminum-welding).
 
 Универсальные проценты распределения тепла в эту статью не берём.
 
@@ -196,7 +213,7 @@ EN означает минус на электроде, EP — плюс на э�
 
 Баланс и частота описывают форму переменного сварочного тока. Сначала выясняют, какую долю показывает шкала аппарата: EN или EP. Рост числа на дисплее в этих двух случаях меняет цикл по-разному.
 
-В Pulse пиковый ток и базовый ток работают на разных частях импульса. На результат влияют оба тока, длительность пика и частота повторения. Базовый ток Pulse и стартовый ток относятся к разным местам цикла: стартовый — к началу сварки.
+В Pulse пиковый ток и базовый ток работают на разных частях импульса. На результат влияют оба тока, длительность пика и частота повторения. Базовый ток Pulse и стартовый ток относятся к разным местам цикла: стартовый — к началу сварки. Чередование пикового и базового токов описано в [руководстве Miller по Pulse](https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/understanding-tig-pulse-settings-with-ron-covell).
 
 Частоту оценивают только вместе с остальными условиями пробы.
 
@@ -208,7 +225,7 @@ EN означает минус на электроде, EP — плюс на э�
 
 Циклограмма TIG показывает путь от предварительной подачи газа к сварке и к завершению защиты. Набор стадий зависит от аппарата и от способа управления горелкой. Времена подбирают так, чтобы начать шов в чистой среде, сформировать его, закрыть кратер и сохранить газ после дуги. Для каждой толщины и каждого стыка времена задают заново.
 
-Рабочую последовательность сверяют с руководством конкретной модели.
+Рабочую последовательность сверяют с руководством конкретной модели. Например, [Jasic TIG 202A](https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf) описывает предварительную и последующую подачу газа, спад тока и управление кнопкой в разделах Controls и Operation. Набор регулируемых стадий у других аппаратов может отличаться.
 
 1. Предварительная подача газа готовит защиту у места поджига.
 2. Стартовый ток и нарастание ведут дугу к рабочему участку.
@@ -228,7 +245,7 @@ EN означает минус на электроде, EP — плюс на э�
 
 HF-поджиг служит для запуска дуги, а непрерывная HF-стабилизация поддерживает дугу в тех системах AC, где она предусмотрена. Документацию источника читают отдельно по поджигу и отдельно по стабилизации. Рядом с чувствительной электроникой добавляют требования к организации поста. Учитывают и само изделие, если в нём есть электронные модули.
 
-The Fabricator пишет, что большинство аппаратов GTAW без стабилизирующей HF теряют устойчивость дуги на AC. Часть более новых инверторов AC, по той же статье, обходится без непрерывной стабилизации.
+В [статье The Fabricator](https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface) указано, что большинство рассматриваемых аппаратов GTAW без стабилизирующей HF теряют устойчивость дуги на AC. Часть более новых инверторов AC, по той же статье, обходится без непрерывной стабилизации.
 
 Оба замечания касаются именно стабилизации дуги AC.
 
@@ -255,7 +272,7 @@ The Fabricator пишет, что большинство аппаратов GTAW
 5. Сварить представительный образец и записать условия.
 6. Сделать предусмотренный контроль и по результату поправить технологию.
 
-Тип, диаметр и подготовку вольфрама выбирают по току, режиму и документации электрода и источника. Выбор электрода фиксируют в карточке пробы вместе с режимом.
+Тип, диаметр и подготовку вольфрама выбирают по току, режиму и документации электрода и источника. Выбор электрода фиксируют в карточке пробы вместе с режимом. Подготовка вольфрама и его подбор по нагрузке рассмотрены в разделе Tungsten electrode preparation [руководства Jasic](https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf).
 
 Карточка пробы нужна, чтобы сравнивать швы при известных условиях.
 
@@ -328,6 +345,10 @@ The Fabricator пишет, что большинство аппаратов GTAW
 
 ## Источники
 
-Утверждения о частоте HF, устойчивости дуги AC и помехах опираются на материал ниже.
+Материалы производителей поясняют выбор тока и настройки; статья The Fabricator — HF-стабилизацию и помехи.
 
 - [Aluminum Workshop: TIG welding and radio frequency interference](https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface) — The Fabricator: HF обычно около 5 МГц; большинство аппаратов GTAW без стабилизирующей HF теряют устойчивость дуги на AC; часть новых инверторов обходится без непрерывной HF; помехи уходят в питающие линии цеха и по воздуху; перед AC GTAW на автомобиле отключают блок управления двигателем и другие электронные модули; излучаемые помехи снижают регулировкой искрового промежутка.
+- [Miller — Guide to TIG Welding Basics](https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/guide-to-tig-welding-basics): выбор AC/DC по материалу, газовая защита, вольфрам и причины дефектов.
+- [Miller — How to Implement AC Balance Control for TIG Aluminum Welding](https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/how-to-implement-ac-balance-control-for-tig-aluminum-welding): EN/EP, очистка и нагрузка на электрод.
+- [Miller — Understanding TIG Pulse Settings With Ron Covell](https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/understanding-tig-pulse-settings-with-ron-covell): пиковый и базовый ток, частота импульсов и длительность пика.
+- [Jasic — руководство TIG 202A AC/DC Analog](https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf): подключение DCEN, органы управления, цикл сварки, газ и подготовка вольфрама. Численные настройки этого аппарата не являются режимом для любой детали.
