@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Аргонодуговая сварка AC/DC: различия и выбор по металлу</title>
+  <meta name="description" content="Сравнение AC и DC для TIG-сварки: материалы, полярность, баланс и Pulse. Как выбрать режим по чертежу и проверить результат на пробном соединении." />
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script src="//cdn.callibri.ru/callibri.js" type="text/javascript" charset="utf-8" defer></script>
+
+  <link rel="canonical" href="https://ironex.tech/blog/argonodugovaya-svarka-ac-dc.html" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ironex.tech/blog/argonodugovaya-svarka-ac-dc.html#article",
+      "headline": "Как выбрать AC или DC для аргонодуговой сварки детали",
+      "description": "Сравнение AC и DC для TIG-сварки: материалы, полярность, баланс и Pulse. Как выбрать режим по чертежу и проверить результат на пробном соединении.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "inLanguage": "ru-RU",
+      "mainEntityOfPage": {
+        "@id": "https://ironex.tech/blog/argonodugovaya-svarka-ac-dc.html"
+      },
+      "isPartOf": {
+        "@id": "https://ironex.tech#website"
+      },
+      "author": {
+        "@id": "https://ironex.tech#person-anton-ryabchikov"
+      },
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      },
+      "articleSection": "Технологии",
+      "keywords": [
+        "аргонодуговая сварка AC DC",
+        "TIG AC DC различия",
+        "выбор режима TIG",
+        "баланс AC",
+        "частота AC",
+        "настройка TIG для детали"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ironex.tech#website",
+      "url": "https://ironex.tech",
+      "name": "IRONEX",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ironex.tech#organization",
+      "name": "IRONEX",
+      "url": "https://ironex.tech"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ironex.tech#person-anton-ryabchikov",
+      "name": "Антон Рябчиков",
+      "jobTitle": "Инженер",
+      "description": "Инженер, выпускник МИЭТ по специальности «микроэлектроника». Разбирает, что должно быть в чертеже и технических требованиях, чтобы расчёт получился точным, а маршрут изготовления — предсказуемым.",
+      "image": "https://ironex.tech/images/avtor/anton-ryabchikov.webp",
+      "url": "https://ironex.tech/avtor/anton-ryabchikov.html",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "МИЭТ, факультет микроэлектроники"
+        }
+      ],
+      "knowsAbout": [
+        "подготовка чертежей и технических требований",
+        "допуски, посадки и шероховатость",
+        "механическая обработка на станках с ЧПУ",
+        "контроль качества деталей и измерения на КИМ"
+      ],
+      "worksFor": {
+        "@id": "https://ironex.tech#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://ironex.tech"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Блог",
+          "item": "https://ironex.tech/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Как выбрать AC или DC для аргонодуговой сварки детали"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как понять, какой ток нужен детали: AC или DC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Сначала смотрят материал и требования к соединению. Для алюминиевых сплавов исходной гипотезой обычно служит AC, для сталей — DCEN. Дальше технолог проверяет марку, толщины, доступ и результат пробы. После надписи AC/DC на аппарате выбор подтверждают пробой."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем баланс переменного тока отличается от Pulse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Баланс AC делит время между участками EN и EP. Частота AC задаёт, как часто участки сменяются. Pulse чередует пиковый и базовый сварочный ток и к балансу AC не сводится. Число баланса копируют только после расшифровки: шкала может считать долю EN или долю EP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Почему перед сваркой автомобиля на AC отключают электронные модули?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Автор статьи The Fabricator ставит отключение условием AC-сварки автомобиля. Сначала отключают блок управления двигателем и другие электронные модули. Рядом описан HF с частотой обычно около 5 МГц: помехи идут в питающую сеть и по воздуху. Порядок отключения берут из ремонтной документации этого автомобиля."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что приложить к заявке, чтобы подрядчик выбрал режим?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нужны чертёж актуальной версии, марки материалов и требования к шву, геометрии и контролю. Ток, Pulse, поджиг и стабилизацию просите обосновать у исполнителя. Для переменного тока уточните баланс и необходимость непрерывной HF-стабилизации. Образец и критерии приёмки согласуйте до запуска партии."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+   ym(105009501,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
+  </script>
+  <link rel="stylesheet" href="/ironex.css" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AC или DC: что проверить до сварки детали по чертежу" />
+  <meta property="og:description" content="Сравнение AC и DC для TIG-сварки: материалы, полярность, баланс и Pulse. Как выбрать режим по чертежу и проверить результат на пробном соединении." />
+  <meta property="og:url" content="https://ironex.tech/blog/argonodugovaya-svarka-ac-dc.html" />
+  <meta property="og:image" content="" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:site_name" content="IRONEX" />
+  <meta property="article:published_time" content="2026-12-23" />
+  <meta property="article:modified_time" content="2026-12-23" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AC или DC: что проверить до сварки детали по чертежу" />
+  <meta name="twitter:description" content="Сравнение AC и DC для TIG-сварки: материалы, полярность, баланс и Pulse. Как выбрать режим по чертежу и проверить результат на пробном соединении." />
+  <meta name="twitter:image" content="" />
+  <link rel="alternate" type="application/rss+xml" title="Блог IRONEX" href="https://ironex.tech/rss.xml" />
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<noscript><div><img src="https://mc.yandex.ru/watch/105009501" width="1" height="1" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/">IRON<span>EX</span></a>
+    <ul class="nav" data-phone="+7 993 490-40-24">
+      <li><a href="/uslugi.html">Услуги</a></li>
+      <li><a href="/oborudovanie.html">Оборудование</a></li>
+      <li><a href="/ceny.html">Цены</a></li>
+      <li><a href="/blog.html" aria-current="page">Блог</a></li>
+      <li><a href="/kontakty.html">Контакты</a></li>
+    </ul>
+    <div class="clockbar" data-clockbar>
+      <span data-clock-time>Москва</span>
+      <span data-clock-state>приёмка чертежей</span>
+    </div>
+    <div class="site-header__actions">
+      <a class="site-header__email" href="mailto:info@ironex.tech">info@ironex.tech</a>
+      <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать AC или DC для аргонодуговой сварки детали">Прислать чертёж на почту</a>
+    </div>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <div class="container">
+      <a href="/">Главная</a><span aria-hidden="true">/</span><a href="/blog.html">Блог</a><span aria-hidden="true">/</span><span>Как выбрать AC или DC для аргонодуговой сварки детали</span>
+    </div>
+  </nav>
+
+  <div class="container section">
+
+    <div class="reading">
+      <aside class="rail">
+        <span class="label">В статье</span>
+        <ol class="toc">
+          <li><a href="#ac-ili-dc-kakoy-rezhim-rassmatrivat-dlya-vashey-detali">AC или DC: какой режим рассматривать для вашей детали</a></li>
+<li><a href="#sravnenie-ac-i-dc-po-materialam-i-usloviyam-svarki">Сравнение AC и DC по материалам и условиям сварки</a></li>
+<li><a href="#kak-polyarnost-vliyaet-na-elektrod-ochistku-i-proplavlenie">Как полярность влияет на электрод, очистку и проплавление</a></li>
+<li><a href="#balans-ac-chastota-ac-i-pulse-raznye-nastroyki">Баланс AC, частота AC и Pulse: разные настройки</a></li>
+<li><a href="#chto-nastroit-v-tsiklogramme-i-gazovoy-zaschite">Что настроить в циклограмме и газовой защите</a></li>
+<li><a href="#hf-podzhig-i-stabilizatsiya-ac-chto-uchityvat-ryadom-s-elekt">HF-поджиг и стабилизация AC: что учитывать рядом с электроникой</a></li>
+<li><a href="#kak-vybrat-rezhim-po-chertezhu-i-proverit-ego-na-obraztse">Как выбрать режим по чертежу и проверить его на образце</a></li>
+<li><a href="#chto-proveryat-pri-peregreve-elektroda-porah-i-prozhogah">Что проверять при перегреве электрода, порах и прожогах</a></li>
+<li><a href="#chto-peredat-podryadchiku-i-kak-otsenit-predlozhennyy-rezhim">Что передать подрядчику и как оценить предложенный режим</a></li>
+        </ol>
+        <div class="rail__card">
+          <strong>Нужен расчёт по вашему чертежу?</strong>
+          <p>Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</p>
+          <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать AC или DC для аргонодуговой сварки детали">Прислать чертёж на почту</a>
+        </div>
+      </aside>
+
+      <div class="reading__main">
+        <header class="article-hero">
+        <h1>Как выбрать AC или DC для аргонодуговой сварки детали</h1>
+        <p class="lede">Сравнение AC и DC для TIG-сварки: материалы, полярность, баланс и Pulse. Как выбрать режим по чертежу и проверить результат на пробном соединении.</p>
+
+        <div class="byline">
+          <span class="byline__who">
+            <span class="avatar"><img src="/images/avtor/anton-ryabchikov.webp" alt="" width="44" height="44" loading="lazy" decoding="async"></span>
+            <span>
+              <span class="byline__name"><a href="/avtor/anton-ryabchikov.html" rel="author">Антон Рябчиков</a></span>
+              <span class="byline__role">Инженер</span>
+            </span>
+          </span>
+          <span class="byline__meta">
+            <span>Технологии</span>
+            <time datetime="2026-12-23">Опубликовано 23 декабря 2026</time>
+
+            <span>12 мин чтения</span>
+          </span>
+        </div>
+
+        <figure class="article-cover">
+          <img src="" alt="Как выбрать AC или DC для аргонодуговой сварки детали" width="1200" height="675" fetchpriority="high" decoding="async" />
+        </figure>
+        </header>
+
+        <article class="prose">
+          <p class="prose__lede">Режим аргонодуговой сварки AC или DC выбирают по материалу детали и требованиям к соединению. Для алюминиевых сплавов обычно рассматривают AC, для сталей — DC с электродом на минусе, а исключения обосновывают отдельно. Вместе с обозначениями на панели сравнивают полярность, газовую защиту и результат пробной сварки.</p>
+
+          <h2 id="ac-ili-dc-kakoy-rezhim-rassmatrivat-dlya-vashey-detali">AC или DC: какой режим рассматривать для вашей детали</h2>
+<p>Для алюминиевых сплавов исходным вариантом обычно берут переменный ток AC, для конструкционных и нержавеющих сталей — постоянный DCEN. Это точка разговора с технологом перед технологией на партию. Марка сплава, толщины, геометрия стыка, доступ горелки и требования к соединению могут сдвинуть выбор. По одному слову «алюминий» режим на всю партию не назначают. Выбор AC для алюминия и DC для сталей объясняет <a href="https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/guide-to-tig-welding-basics" rel="noopener" target="_blank">Miller в руководстве по TIG</a>; подключение DCEN приведено в <a href="https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf" rel="noopener" target="_blank">руководстве Jasic TIG 202A</a>, раздел Guide to DC TIG Welding.</p>
+<p>Аргонодуговая сварка TIG использует вольфрамовый электрод и подачу защитного газа. Дугу держит электрод, присадку при необходимости подают отдельно. Работа возможна на AC и на DC. Смысл выбора — как ток взаимодействует с конкретным металлом.</p>
+<p>Надпись AC/DC на панели оставляет открытым вопрос, получится ли изготовить конкретный узел.</p>
+<p>Конструктору нужны требования к узлу: геометрия, шов, деформации, контроль. Технолог из этих требований собирает способ сварки и проверяет его на образце. Закупщик смотрит, есть ли это в предложении подрядчика.</p>
+<p>До выбора режима оценивают доступ к обратной стороне шва, оснастку и обработку после сварки. Пока процесс не выбран, полезен разбор, <a href="/blog/argonodugovaya-svarka-tig-i-poluavtomat.html">чем TIG отличается от полуавтомата</a>.</p>
+<blockquote><p>Режим выбирают по материалу и соединению. Пригодность технологии подтверждают пробной сваркой и предусмотренным контролем.</p></blockquote>
+<div class="cta ui" id="cta" data-cta="inline">
+            <div class="cta__title">Нужен расчёт по вашему чертежу?</div>
+            <div class="cta__sub">Приложите чертёж или 3D-модель, количество, материал и желаемый срок — технолог проверит задачу и вернётся с ценой.</div>
+            <a class="btn btn--primary" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать AC или DC для аргонодуговой сварки детали">Прислать чертёж на почту</a>
+          </div>
+<h2 id="sravnenie-ac-i-dc-po-materialam-i-usloviyam-svarki">Сравнение AC и DC по материалам и условиям сварки</h2>
+<p><img src="/images/blog/argonodugovaya-svarka-ac-dc-1.webp" alt="Зона травления TIG-шва на алюминии 6061 крупным планом" width="1000" height="750" loading="lazy" decoding="async"></p>
+<p><em>TIG-шов на алюминии 6061 выполнен на переменном токе с импульсным режимом в среде чистого аргона. Фото: <a href="https://commons.wikimedia.org/wiki/File:TIG_weld_etch_zone_closeup.jpg" rel="nofollow noopener" target="_blank">No machine-readable author provided. Dr. Crash~commonswiki assumed (based on co…</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="nofollow noopener" target="_blank">Public domain</a></em></p>
+<p>AC и DC сравнивают по полярности, взаимодействию с поверхностью, нагрузке на вольфрам и возможностям источника. Таблица ниже задаёт направление проверки. Инструкцию на марку и соединение читают отдельно от таблицы. Для каждой детали остаются присадка, подготовка кромок, газовая защита и допустимое состояние шва.</p>
+<table><thead><tr><th>Критерий</th><th>AC</th><th>DC</th></tr></thead><tbody><tr><td>Полярность</td><td>Чередуются EN и EP</td><td>Сохраняется выбранная полярность</td></tr><tr><td>Оксидная плёнка</td><td>Участок EP даёт очищающее действие</td><td>При DCEN такого чередования очистки нет</td></tr><tr><td>Нагрузка на вольфрам</td><td>Зависит в том числе от доли EP</td><td>При DCEP нагрев электрода проверяют отдельно</td></tr><tr><td>Источник</td><td>Нужен режим TIG AC</td><td>Нужны TIG DC и требуемые настройки</td></tr></tbody></table>
+<p>Маршрут всё равно собирают под конкретный стык.</p>
+<table><thead><tr><th>Материал</th><th>Типичный исходный вариант</th><th>Что уточнить</th></tr></thead><tbody><tr><td>Алюминиевый сплав</td><td>AC, чередование EN/EP</td><td>Марку, подготовку поверхности, баланс</td></tr><tr><td>Углеродистая сталь</td><td>DCEN</td><td>Состав, состояние поставки, подготовку</td></tr><tr><td>Нержавеющая сталь</td><td>DCEN</td><td>Требования к защите корня и поверхности</td></tr><tr><td>Медь</td><td>DCEN</td><td>Марку, толщину и теплоотвод</td></tr></tbody></table>
+<p>Для меди в список уточнений входят марка, толщина и отвод тепла. Материалы, которых нет в таблице, рассматривают по отдельной технологии.</p>
+<p>Если для алюминия предлагают постоянный ток, газ, оборудование и подготовку подтверждают на этой детали.</p>
+<p>Источник с режимом AC рассматривают, когда в программе работ есть переменный ток. Возможности аппарата только на DC оценивают по материалам и по технологии, которую уже подтвердили.</p>
+<h2 id="kak-polyarnost-vliyaet-na-elektrod-ochistku-i-proplavlenie">Как полярность влияет на электрод, очистку и проплавление</h2>
+<p>EN означает минус на электроде, EP — плюс на электроде. При DCEN вольфрам на минусе и изделие на плюсе, при DCEP знаки обратные. В заводской практике DCEN называют прямой полярностью, DCEP — обратной. Подпись знака на вольфраме помогает читать паспорт аппарата и говорить с подрядчиком на одном языке.</p>
+<p>Постоянный ток держит выбранную полярность весь шов. Переменный ток AC чередует участки EN и EP. При сравнении режимов смотрят, какая часть цикла приходится на каждую полярность.</p>
+<p>На участке EN тепло легче уходит в изделие. На участке EP растёт нагрев вольфрама, и у алюминия этот же участок связан с очисткой поверхности. Большая доля EP — повод проверить электрод и шов на пробе. Очистку на EP, нагрев вольфрама и роль EN разбирает <a href="https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/how-to-implement-ac-balance-control-for-tig-aluminum-welding" rel="noopener" target="_blank">Miller в статье о балансе AC</a>.</p>
+<p>Универсальные проценты распределения тепла в эту статью не берём.</p>
+<p>На схеме подписи относят к вольфраму и изделию. Для DCEN пишут «электрод − / изделие +», для DCEP — «электрод + / изделие −». Для AC показывают чередование этих двух состояний.</p>
+<p>Очистка дугой AC оставляет масло, влагу и грязь задачей подготовки кромок. Подготовку поверхности закладывают в технологию до настройки баланса. Подключения сверяют с руководством при отключённом источнике: соединения под нагрузкой не переключают.</p>
+<h2 id="balans-ac-chastota-ac-i-pulse-raznye-nastroyki">Баланс AC, частота AC и Pulse: разные настройки</h2>
+<p>Баланс AC задаёт долю времени участков EN и EP, частота AC — как часто эти участки сменяют друг друга. Pulse чередует пиковый и базовый сварочный ток отдельно от формы переменного тока. Частота импульсов и частота AC — два разных параметра. Pulse и переменный ток включают по отдельности.</p>
+<p>Баланс и частота описывают форму переменного сварочного тока. Сначала выясняют, какую долю показывает шкала аппарата: EN или EP. Рост числа на дисплее в этих двух случаях меняет цикл по-разному.</p>
+<p>В Pulse пиковый ток и базовый ток работают на разных частях импульса. На результат влияют оба тока, длительность пика и частота повторения. Базовый ток Pulse и стартовый ток относятся к разным местам цикла: стартовый — к началу сварки. Чередование пикового и базового токов описано в <a href="https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/understanding-tig-pulse-settings-with-ron-covell" rel="noopener" target="_blank">руководстве Miller по Pulse</a>.</p>
+<p>Частоту оценивают только вместе с остальными условиями пробы.</p>
+<p>Проплавление и нагрев сравнивают по полной пробе. В протокол входят ток, скорость, длина дуги, сборка и теплоотвод. На условных схемах баланс EN/EP, циклы AC и переходы Pulse показывают раздельно.</p>
+<blockquote><p>Одинаковое число баланса на двух аппаратах может означать разный режим. Сначала проверяют, какую полярность считает шкала.</p></blockquote>
+<h2 id="chto-nastroit-v-tsiklogramme-i-gazovoy-zaschite">Что настроить в циклограмме и газовой защите</h2>
+<p>Циклограмма TIG показывает путь от предварительной подачи газа к сварке и к завершению защиты. Набор стадий зависит от аппарата и от способа управления горелкой. Времена подбирают так, чтобы начать шов в чистой среде, сформировать его, закрыть кратер и сохранить газ после дуги. Для каждой толщины и каждого стыка времена задают заново.</p>
+<p>Рабочую последовательность сверяют с руководством конкретной модели. Например, <a href="https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf" rel="noopener" target="_blank">Jasic TIG 202A</a> описывает предварительную и последующую подачу газа, спад тока и управление кнопкой в разделах Controls и Operation. Набор регулируемых стадий у других аппаратов может отличаться.</p>
+<ol><li>Предварительная подача газа готовит защиту у места поджига.</li><li>Стартовый ток и нарастание ведут дугу к рабочему участку.</li><li>Рабочий участок держит выбранный ток или настроенный Pulse.</li><li>Спад тока и заварка кратера завершают шов.</li><li>Последующая подача газа прикрывает остывающий металл и вольфрам.</li></ol>
+<p>Базовый ток Pulse относится к импульсному рабочему участку. Имя «базовый ток» стоит отдельной стадией лишь в части циклограмм.</p>
+<p>Режимы 2T и 4T различаются тем, как нажимают и отпускают кнопку горелки. Доступные переходы, повторный пуск и конец цикла берут из инструкции аппарата.</p>
+<p>Расход газа и давление на манометре — разные величины.</p>
+<p>Манометр и расходомер читают по своим шкалам. Разобрать арматуру поможет материал о том, <a href="/blog/reduktor-argonovyy.html">как устроен аргоновый редуктор</a>. Баллон подключают и герметичность проверяют по инструкциям оборудования. Расход и длительность защиты связывают с соплом, горелкой, электродом, стыком и движением воздуха на посту.</p>
+<h2 id="hf-podzhig-i-stabilizatsiya-ac-chto-uchityvat-ryadom-s-elekt">HF-поджиг и стабилизация AC: что учитывать рядом с электроникой</h2>
+<p>HF-поджиг служит для запуска дуги, а непрерывная HF-стабилизация поддерживает дугу в тех системах AC, где она предусмотрена. Документацию источника читают отдельно по поджигу и отдельно по стабилизации. Рядом с чувствительной электроникой добавляют требования к организации поста. Учитывают и само изделие, если в нём есть электронные модули.</p>
+<p>В <a href="https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface" rel="noopener" target="_blank">статье The Fabricator</a> указано, что большинство рассматриваемых аппаратов GTAW без стабилизирующей HF теряют устойчивость дуги на AC. Часть более новых инверторов AC, по той же статье, обходится без непрерывной стабилизации.</p>
+<p>Оба замечания касаются именно стабилизации дуги AC.</p>
+<blockquote><p><strong>Факт.</strong> В описанной там системе HF — это малый переменный ток с частотой обычно около 5 МГц. Это отдельный сигнал рядом с частотой сварочного AC и с Pulse.</p></blockquote>
+<p>Помехи, описанные в статье, уходят в питающие линии цеха и идут по воздуху как радиоволна. При организации поста учитывают оба этих пути.</p>
+<p>Уменьшить излучаемые помехи помогает верная регулировка искрового промежутка генератора HF. Такую настройку делают по инструкции производителя, силами подготовленного специалиста.</p>
+<p>Для сварки автомобиля на AC автор требует заранее отключить блок управления двигателем и другие электронные модули. Порядок отключения берут из ремонтной документации этого автомобиля.</p>
+<blockquote><p>Автор той же статьи предлагает рассмотреть инвертор AC, которому непрерывная HF-стабилизация дуги не нужна.</p></blockquote>
+<h2 id="kak-vybrat-rezhim-po-chertezhu-i-proverit-ego-na-obraztse">Как выбрать режим по чертежу и проверить его на образце</h2>
+<p>Чертёж сварного узла фиксирует геометрию, место шва, ограничения по деформациям и предусмотренный контроль. Технолог переводит эти условия в маршрут, который можно проверить на образце. Образец повторяет толщины, подготовку кромок, доступ горелки, присадку, закрепление и защиту обратной стороны, когда она нужна. Условия пробы записывают до сравнения швов между собой.</p>
+<p>Подготовку к пробе можно разложить на шаги.</p>
+<ol><li>Зафиксировать марку материала и состояние поставки заготовок.</li><li>Прочитать геометрию стыка, толщины, зазор и доступ к шву.</li><li>Выделить требования к геометрии, деформациям, поверхности и контролю.</li><li>Проверить источник, горелку, газ и доступные настройки.</li><li>Сварить представительный образец и записать условия.</li><li>Сделать предусмотренный контроль и по результату поправить технологию.</li></ol>
+<p>Тип, диаметр и подготовку вольфрама выбирают по току, режиму и документации электрода и источника. Выбор электрода фиксируют в карточке пробы вместе с режимом. Подготовка вольфрама и его подбор по нагрузке рассмотрены в разделе Tungsten electrode preparation <a href="https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf" rel="noopener" target="_blank">руководства Jasic</a>.</p>
+<p>Карточка пробы нужна, чтобы сравнивать швы при известных условиях.</p>
+<p>В карточке указывают материал и толщины, тип соединения, присадку и электрод. Дальше идут полярность, ток, баланс и частота AC, параметры Pulse, газ и результат контроля. Неприменимое поле помечают поясняющим словом.</p>
+<p>Такие сведения входят в запрос на <a href="/">изготовление деталей по чертежам</a>. Нужность образца согласуют с исполнителем до партии. Соответствие требованиям узла подтверждают согласованным контролем.</p>
+<h2 id="chto-proveryat-pri-peregreve-elektroda-porah-i-prozhogah">Что проверять при перегреве электрода, порах и прожогах</h2>
+<p>Перегрев вольфрама, поры и прожоги разбирают по нескольким причинам сразу. Один внешний вид шва оставляет несколько возможных причин: настройки, грязь, сборка и сбой защиты. Сначала записывают наблюдение и условия пробы. Затем проверяют одну гипотезу и подтверждают её повторной сваркой с контролем, который задан заказом.</p>
+<table><thead><tr><th>Наблюдение</th><th>Возможные причины</th><th>Что проверить сначала</th><th>Чем подтвердить</th></tr></thead><tbody><tr><td>Перегрев вольфрама</td><td>Нагрузка, полярность, доля EP</td><td>Электрод, подключение, баланс</td><td>Состояние электрода и повторная проба</td></tr><tr><td>Поры</td><td>Загрязнение, сбой защиты</td><td>Металл, присадку, газовый тракт</td><td>Контроль по требованиям заказа</td></tr><tr><td>Загрязнение ванны</td><td>Касание вольфрамом, грязная присадка</td><td>Электрод и подготовку</td><td>Повторная проба после устранения причины</td></tr><tr><td>Недостаточное проплавление</td><td>Сборка, ток, скорость, теплоотвод</td><td>Зазор, доступ, параметры</td><td>Контроль соединения по заказу</td></tr><tr><td>Прожоги</td><td>Зазор, ток, задержка горелки</td><td>Сборку, скорость, закрепление</td><td>Шов и геометрия по требованиям заказа</td></tr></tbody></table>
+<p>При перегреве электрода одного значения баланса мало. Сопоставляют марку вольфрама, нагрузку и выбранную полярность. При порах проверяют чистоту металла и присадки, электрод, герметичность газового тракта и сквозняки у поста.</p>
+<p>Рост тока без разбора причины способен сделать дефект сильнее.</p>
+<p>Если проплавления не хватает, смотрят доступ горелки, зазор сборки и отвод тепла. При прожоге к ним добавляют скорость движения и местную задержку дуги. Повторную пробу начинают после устранения предполагаемой причины.</p>
+<p>Если дефект возвращается, вольфрам разрушается или геометрия выходит за согласованные пределы, изготовление останавливают. В карте проверки пишут, какой параметр изменили и что показал контроль. Критерии приёмки берут из требований заказа и документов, которые к этому заказу приложили.</p>
+<h2 id="chto-peredat-podryadchiku-i-kak-otsenit-predlozhennyy-rezhim">Что передать подрядчику и как оценить предложенный режим</h2>
+<p>В заявке указывают материал, чертёж актуальной версии и требования к готовому узлу. Выбор тока, необходимость Pulse, способ поджига и стабилизации обосновывает исполнитель. Он же описывает, каким контролем подтвердит соединение. О предложении говорит привязка аппарата к марке, толщине, доступу горелки и требованиям контроля.</p>
+<p>Перед запросом соберите исходные данные.</p>
+<ul><li>Чертёж актуальной версии: размеры, допуски, обозначения швов.</li><li>Марки материалов и состояние поставки заготовок.</li><li>Число узлов и ожидаемую повторяемость заказов.</li><li>Требования к швам, геометрии, поверхности и деформациям.</li><li>Методы и объём контроля, состав передаваемых документов.</li><li>Ограничения сборки: доступ, соседние детали, электроника, обработка после сварки.</li></ul>
+<p>Попросите исполнителя назвать, что он подтвердит на образце и как запишет результат. Для AC отдельно спросите про баланс и про необходимость непрерывной HF-стабилизации. Pulse обсуждайте как отдельную настройку, рядом с переменным током, а не вместо него.</p>
+<p>Режим сварки меняет маршрут и трудоёмкость.</p>
+<p>В расчёт входят подготовка, оснастка, доступ к шву, контроль и обработка после сварки. Одинаковые предложения сопоставляют при одинаковом составе работ. Связь состава работ с ценой показана в материале <a href="/ceny.html">от чего зависят цены на металлообработку</a>.</p>
+<blockquote><p>В заявке задают материал и требования к узлу. Режим сварки и порядок контроля обосновывает исполнитель.</p></blockquote>
+<p>Пришлите чертёж и требования к соединению, чтобы обсудить маршрут изготовления и необходимые проверки.</p>
+
+          <h2 id="faq">Частые вопросы</h2>
+          <div class="faq">
+            <details open>
+              <summary>Как понять, какой ток нужен детали: AC или DC?</summary>
+              <div class="faq__a"><p>Сначала смотрят материал и требования к соединению. Для алюминиевых сплавов исходной гипотезой обычно служит AC, для сталей — DCEN. Дальше технолог проверяет марку, толщины, доступ и результат пробы. После надписи AC/DC на аппарате выбор подтверждают пробой.</p></div>
+            </details>
+<details>
+              <summary>Чем баланс переменного тока отличается от Pulse?</summary>
+              <div class="faq__a"><p>Баланс AC делит время между участками EN и EP. Частота AC задаёт, как часто участки сменяются. Pulse чередует пиковый и базовый сварочный ток и к балансу AC не сводится. Число баланса копируют только после расшифровки: шкала может считать долю EN или долю EP.</p></div>
+            </details>
+<details>
+              <summary>Почему перед сваркой автомобиля на AC отключают электронные модули?</summary>
+              <div class="faq__a"><p>Автор статьи The Fabricator ставит отключение условием AC-сварки автомобиля. Сначала отключают блок управления двигателем и другие электронные модули. Рядом описан HF с частотой обычно около 5 МГц: помехи идут в питающую сеть и по воздуху. Порядок отключения берут из ремонтной документации этого автомобиля.</p></div>
+            </details>
+<details>
+              <summary>Что приложить к заявке, чтобы подрядчик выбрал режим?</summary>
+              <div class="faq__a"><p>Нужны чертёж актуальной версии, марки материалов и требования к шву, геометрии и контролю. Ток, Pulse, поджиг и стабилизацию просите обосновать у исполнителя. Для переменного тока уточните баланс и необходимость непрерывной HF-стабилизации. Образец и критерии приёмки согласуйте до запуска партии.</p></div>
+            </details>
+          </div>
+
+          <h2 id="istochniki">Источники</h2>
+          <ul class="sources">
+            <li><a href="https://www.thefabricator.com/thewelder/article/aluminumwelding/aluminum-workshop-tig-welding-and-radio-frequency-interface" rel="noopener" target="_blank">Aluminum Workshop: TIG welding and radio frequency interference</a> — The Fabricator: HF обычно около 5 МГц; большинство аппаратов GTAW без стабилизирующей HF теряют устойчивость дуги на AC; часть новых инверторов обходится без непрерывной HF; помехи уходят в питающие линии цеха и по воздуху; перед AC GTAW на автомобиле отключают блок управления двигателем и другие электронные модули; излучаемые помехи снижают регулировкой искрового промежутка.</li>
+<li><a href="https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/guide-to-tig-welding-basics" rel="noopener" target="_blank">Miller — Guide to TIG Welding Basics</a> — : выбор AC/DC по материалу, газовая защита, вольфрам и причины дефектов.</li>
+<li><a href="https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding/how-to/how-to-implement-ac-balance-control-for-tig-aluminum-welding" rel="noopener" target="_blank">Miller — How to Implement AC Balance Control for TIG Aluminum Welding</a> — : EN/EP, очистка и нагрузка на электрод.</li>
+<li><a href="https://www.millerwelds.com/en-US/resources/knowledge-hub/tig-welding/how-to/understanding-tig-pulse-settings-with-ron-covell" rel="noopener" target="_blank">Miller — Understanding TIG Pulse Settings With Ron Covell</a> — : пиковый и базовый ток, частота импульсов и длительность пика.</li>
+<li><a href="https://www.jasic.co.uk/_files/ugd/bac076_33b38977400845e49c5f4d5bb954f01a.pdf" rel="noopener" target="_blank">Jasic — руководство TIG 202A AC/DC Analog</a> — : подключение DCEN, органы управления, цикл сварки, газ и подготовка вольфрама. Численные настройки этого аппарата не являются режимом для любой детали.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint">
+    <div class="container">
+      <h2 id="smezhnye">Читайте также</h2>
+      <div class="related mat-grid mat-grid--3" style="margin-top:28px">
+        <article class="card mat-card">
+          <a href="/blog/obzor-argonodugovoy-svarki.html">
+            <img src="/images/blog/obzor-argonodugovoy-svarki-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Как работает аргонодуговая сварка и что определяет качество шва</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/kupit-apparat-argonodugovoy-svarki.html">
+            <img src="/images/blog/kupit-apparat-argonodugovoy-svarki-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Как выбрать аппарат аргонодуговой сварки под материалы и задачи мастерской</span>
+            </span>
+          </a>
+        </article>
+<article class="card mat-card">
+          <a href="/blog/tokarnaya-ili-frezernaya-obrabotka-kak-vybrat-marshrut.html">
+            <img src="/images/blog/tokarnaya-ili-frezernaya-obrabotka-kak-vybrat-marshrut-cover.webp" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            <span class="mat-card__body">
+              <span class="mat-card__meta">Технологии</span>
+              <span class="mat-card__title">Токарная или фрезерная обработка: как выбрать маршрут детали</span>
+            </span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement statement--grid section">
+    <div class="container">
+      <h2>Нужен расчёт деталей по вашим чертежам?</h2>
+      <p style="max-width:56ch">Приложите к письму чертёж или 3D-модель, количество, материал и желаемый срок. Технолог проверит задачу и вернётся с ценой и сроком.</p>
+      <p style="margin:26px 0 0">
+        <a class="btn btn--on-dark" href="mailto:info@ironex.tech?subject=Расчёт по чертежу — Как выбрать AC или DC для аргонодуговой сварки детали">Прислать чертёж на почту</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div>
+        <a class="logo" href="/" style="color:#fff">IRON<span style="color:#fff">EX</span></a>
+        <p style="margin-top:14px;max-width:34ch">Изготовление металлических деталей и узлов по чертежам заказчика: механообработка, резка, гибка, сварка и контроль на КИМ.</p>
+      </div>
+      <div>
+        <h3>Услуги</h3>
+        <ul>
+          <li><a href="/uslugi.html">Все услуги</a></li>
+          <li><a href="/tokarnaya.html">Токарная обработка</a></li>
+          <li><a href="/frezerovka.html">Фрезерная обработка</a></li>
+          <li><a href="/serijnoe-proizvodstvo-detalej.html">Серийное производство</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Компания</h3>
+        <ul>
+          <li><a href="/oborudovanie.html">Оборудование</a></li>
+          <li><a href="/ceny.html">Цены</a></li>
+          <li><a href="/blog.html">Блог</a></li>
+          <li><a href="/avtor/anton-ryabchikov.html">Автор</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <ul>
+          <li><a href="mailto:info@ironex.tech">info@ironex.tech</a></li>
+          <li><a href="tel:+79934904024">+7 993 490-40-24</a></li>
+          <li><a href="/kontakty.html">Все контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 IRONEX · Контрактное производство деталей</span>
+      <span>ООО «Айронекс» · ИНН 7804719856</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/analytics-events.js"></script>
+<script src="/email-copy.js"></script>
+<script src="/redesign.js"></script>
+</body>
+</html>

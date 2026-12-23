@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Какие бывают цветные металлы и как выбрать сплав для детали</title>
+      <link>https://ironex.tech/blog/tsvetnye-metally.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/tsvetnye-metally.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Сравниваем цветные металлы и сплавы для деталей: свойства, обработку резанием, сварку и пайку. Разбираем, что указать в чертеже и заявке.</description>
+    </item>
+    <item>
+      <title>Что относится к технологическому оборудованию и как его выбирают для производства</title>
+      <link>https://ironex.tech/blog/tehnologicheskoe-oborudovanie-eto.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/tehnologicheskoe-oborudovanie-eto.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Контроль качества</category>
+      <description>Что называют технологическим оборудованием, чем оно отличается от оснастки и инструмента. Виды, примеры из металлообработки и выбор под чертёж детали.</description>
+    </item>
+    <item>
+      <title>Как выбрать AC или DC для аргонодуговой сварки детали</title>
+      <link>https://ironex.tech/blog/argonodugovaya-svarka-ac-dc.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/argonodugovaya-svarka-ac-dc.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Сравнение AC и DC для TIG-сварки: материалы, полярность, баланс и Pulse. Как выбрать режим по чертежу и проверить результат на пробном соединении.</description>
+    </item>
     <item>
       <title>Что означает «закалённый металл» и что это меняет для детали</title>
       <link>https://ironex.tech/blog/zakalennyy-metall.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Сравнение TIG-аппаратов по материалу деталей, режимам AC/DC, питанию и нагрузке. Какие документы проверить и что включить в стоимость сварочного поста.</description>
-    </item>
-    <item>
-      <title>Что означает «расточек» и когда это слово пишут через «а»</title>
-      <link>https://ironex.tech/blog/rastochek.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/rastochek.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>«Расточек» — форма слова «расточка», а «росточек» связан с растением. Разбираем значения, написание и употребление в металлообработке.</description>
-    </item>
-    <item>
-      <title>Какие поверхности получают токарной обработкой и как выбирают операции</title>
-      <link>https://ironex.tech/blog/poverhnosti-tokarnoy-obrabotki.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/poverhnosti-tokarnoy-obrabotki.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Какие поверхности получают точением, растачиванием и подрезанием торца. Таблица операций, способы обработки конусов и связь требований чертежа с контролем.</description>
-    </item>
-    <item>
-      <title>Как декартовая система координат связывает чертёж детали и движения станка</title>
-      <link>https://ironex.tech/blog/dekartovaya-sistema-koordinat.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/dekartovaya-sistema-koordinat.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Оси, координаты точек и ноль детали на примере пластины. Как читать чертёж, различать абсолютные координаты и приращения, проверять знаки и глубину.</description>
     </item>
   </channel>
 </rss>
