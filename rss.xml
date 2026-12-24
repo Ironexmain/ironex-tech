@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Какие фрезы используют для обработки металла и как выбирают инструмент под деталь</title>
+      <link>https://ironex.tech/blog/vidy-frez-po-metallu-i-primenenie.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/vidy-frez-po-metallu-i-primenenie.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Виды фрез для плоскостей, карманов, пазов и фасок. Как чертёж сужает выбор инструмента, где смотреть зазор для врезания и что прислать на расчёт заказа.</description>
+    </item>
+    <item>
+      <title>Что означает testing control в задании на контроль деталей</title>
+      <link>https://ironex.tech/blog/testing-control.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/testing-control.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Что делать с запросом testing control в задании на детали. Какие данные чертежа готовить, чтобы обсудить измерение, дефекты и испытания узла.</description>
+    </item>
+    <item>
+      <title>Станки.ру: что проверить при выборе станка под детали по чертежам</title>
+      <link>https://ironex.tech/blog/stanki-ru-obzor-oborudovaniya.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/stanki-ru-obzor-oborudovaniya.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Как оценить предложение Станки.ру: характеристики станка, комплектацию, приёмку и сервис. Что запросить у поставщика перед покупкой оборудования.</description>
+    </item>
     <item>
       <title>Какие бывают цветные металлы и как выбрать сплав для детали</title>
       <link>https://ironex.tech/blog/tsvetnye-metally.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Как работает ручная дуговая сварка, зачем нужна обмазка электрода и где применяют РДС. Выбор технологии, требования к чертежу и контроль соединений.</description>
-    </item>
-    <item>
-      <title>Как согласовать режим закалки стали: от марки до контроля детали</title>
-      <link>https://ironex.tech/blog/rezhimy-zakalki-stalej.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/rezhimy-zakalki-stalej.html</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Как связать температуру закалки, выдержку, охлаждение и отпуск с маркой стали, сечением детали и требованиями чертежа. Таблицы и контроль результата.</description>
-    </item>
-    <item>
-      <title>Как выбрать размеры и оформить таблицу на чертеже детали</title>
-      <link>https://ironex.tech/blog/razmery-tablitsy-dlya-chercheniya.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/razmery-tablitsy-dlya-chercheniya.html</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Разбираем размеры основной надписи и таблиц на чертеже: выбор формы, графы, рамка, единицы измерения и проверка PDF перед передачей в производство.</description>
-    </item>
-    <item>
-      <title>Как сравнить аппараты аргонодуговой сварки TIG для стали и алюминия</title>
-      <link>https://ironex.tech/blog/apparaty-argonodugovoy-svarki-tig.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/apparaty-argonodugovoy-svarki-tig.html</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Сравнение TIG-аппаратов по материалу деталей, режимам AC/DC, питанию и нагрузке. Какие документы проверить и что включить в стоимость сварочного поста.</description>
     </item>
   </channel>
 </rss>
