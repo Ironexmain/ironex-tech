@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как читать виды и разрезы на чертеже детали</title>
+      <link>https://ironex.tech/blog/vidy-v-cherchenii-razrezy-i-oboznacheniya.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/vidy-v-cherchenii-razrezy-i-oboznacheniya.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Чертежи и допуски</category>
+      <description>Как расположить виды, обозначить разрез и показать внутреннюю геометрию детали. Местный разрез, сечения и ошибки оформления на примере корпуса.</description>
+    </item>
+    <item>
+      <title>Как рассчитать массу стали 45 и проверить марку материала</title>
+      <link>https://ironex.tech/blog/ves-stali-45.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/ves-stali-45.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Как рассчитать массу стали 45 через объём, учесть отверстия и припуски. Чем марка отличается от класса и почему цвет поверхности не подтверждает состав.</description>
+    </item>
+    <item>
+      <title>Какая нержавейка магнитится и что проверить перед приёмкой детали</title>
+      <link>https://ironex.tech/blog/magnitsya-li-nerzhaveyka-kak-otlichit-marki.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/magnitsya-li-nerzhaveyka-kak-otlichit-marki.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Какая нержавейка магнитится, почему меняется после гибки и сварки и как проверить готовую деталь. Таблица марок, ограничения магнита и порядок приёмки.</description>
+    </item>
     <item>
       <title>Какие фрезы используют для обработки металла и как выбирают инструмент под деталь</title>
       <link>https://ironex.tech/blog/vidy-frez-po-metallu-i-primenenie.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0300</pubDate>
       <category>Чертежи и допуски</category>
       <description>Как микронеровности, смазка и материал меняют силу трения. Какие параметры поверхности учитывать при заказе вала, втулки и направляющей по чертежу.</description>
-    </item>
-    <item>
-      <title>Что такое сборочный чертёж и какие сведения нужны для сборки узла</title>
-      <link>https://ironex.tech/blog/sborochnyj-chertezh-eto.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/sborochnyj-chertezh-eto.html</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Чертежи и допуски</category>
-      <description>Какие сведения содержит сборочный чертёж: изображения, размеры, позиции и требования. Как читать его вместе со спецификацией и передавать заказ подрядчику.</description>
-    </item>
-    <item>
-      <title>Какой металл самый лёгкий и какие лёгкие сплавы подходят для деталей</title>
-      <link>https://ironex.tech/blog/samyy-legkiy-metall.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/samyy-legkiy-metall.html</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Самый лёгкий металл и сплав для детали — разные задачи. Как сравнить магний, алюминий и титан: масса, жёсткость, среда, формовка и данные чертежа.</description>
-    </item>
-    <item>
-      <title>Что такое ручная дуговая сварка и когда её выбирают для изготовления узлов</title>
-      <link>https://ironex.tech/blog/ruchnaya-dugovaya-svarka-eto.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/ruchnaya-dugovaya-svarka-eto.html</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Как работает ручная дуговая сварка, зачем нужна обмазка электрода и где применяют РДС. Выбор технологии, требования к чертежу и контроль соединений.</description>
     </item>
   </channel>
 </rss>
