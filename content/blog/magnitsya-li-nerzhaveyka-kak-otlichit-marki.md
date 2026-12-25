@@ -1,459 +1,326 @@
 ---
-slug: magnitsya-li-nerzhaveyka-kak-otlichit-marki
-title: 'Магнитится ли нержавейка: 304, 430 и как проверить магнитом'
-h1: 'Магнитится ли нержавейка: как отличить марки стали и что на самом деле показывает магнит'
-ogTitle: 'Магнит прилип к нержавейке: подделка или норма? Разбор по маркам'
-description: 'Магнитится не всякая нержавейка: 430 и 410 да, 304 почти нет, но после гибки и сварки может. Таблица марок и проверка магнитом.'
-date: '2026-10-24'
-lastmod: '2026-10-24'
-category: Материалы
+slug: "magnitsya-li-nerzhaveyka-kak-otlichit-marki"
+title: "Нержавейка магнитится: какие марки и как проверить деталь"
+h1: "Какая нержавейка магнитится и что проверить перед приёмкой детали"
+ogTitle: "Деталь из нержавейки притягивает магнит: когда это повод для проверки"
+description: "Какая нержавейка магнитится, почему меняется после гибки и сварки и как проверить готовую деталь. Таблица марок, ограничения магнита и порядок приёмки."
+date: "2026-12-25"
+lastmod: "2026-12-25"
+category: "Материалы"
 tags:
-- nerzhaveyushchaya-stal
-- magnitnost
-- aisi-304
-- aisi-430
-- marki-stali
+  - "nerzhaveyushchaya-stal"
+  - "magnitnye-svoystva"
+  - "marki-stali"
+  - "priemka-detaley"
 seoKeywords:
-- магнитится ли нержавейка
-- магнитится ли нержавейка к магниту
-- магнитная нержавейка
-- немагнитная сталь
-- AISI 430
-- как отличить марки стали
-cover: /images/blog/magnitsya-li-nerzhaveyka-kak-otlichit-marki-cover.webp
-coverAlt: Магнит проверяет нержавеющую сталь на изгибе детали
-robots: index, follow
-schemaType: BlogPosting
+  - "какая нержавейка магнитится"
+  - "магнитные свойства нержавеющей стали"
+  - "нержавейка магнитится после гибки"
+  - "проверка нержавейки магнитом"
+  - "как проверить марку нержавейки"
+  - "как размагнитить нержавейку"
+cover: "/images/blog/magnitsya-li-nerzhaveyka-kak-otlichit-marki-cover.webp"
+coverAlt: "Предварительная проверка магнитного отклика детали из нержавеющей стали"
+robots: "index, follow"
+schemaType: "BlogPosting"
 draft: false
-factcheck_note: 'Соответствие AISI и марок ГОСТ 5632-2014 (304, 316L, 321, 430, 410, 420, 201, дуплекс) и классы конкретных марок не подтверждены источниками из блока «Источников»: нужна таблица соответствия из самого стандарта или документации производителя.'
+factcheck_note: "Подтверждён только один первоисточник — технический обзор ASSDA Magnetic Effects of Stainless Steels; второго документа с точным адресом и фрагментом в материалах нет."
 toc:
-- id: kratkiy-otvet
-  label: Короткий ответ
-- id: klassy-nerzhaveyki
-  label: Почему класс решает
-- id: tablica-marok
-  label: Таблица марок
-- id: naklep-i-svarka
-  label: Наклёп и сварка
-- id: proverka-magnitom
-  label: Проверка магнитом
-- id: podtverdit-marku
-  label: Чем подтвердить марку
-- id: magnitnost-v-obrabotke
-  label: Магнитность в обработке
-- id: nemagnitnaya-detal
-  label: Немагнитная деталь в заказе
-- id: mify
-  label: Мифы о магните
-- id: itog
-  label: Как не ошибиться
-- id: chastye-voprosy
-  label: Частые вопросы
-- id: istochniki
-  label: Источники
-schemaVersion: '1.0'
-clusterId: cl_cdfa4c3af8
-primaryQuery: магнитится ли нержавейка
-queryFrequency: 1312
-frequencyProvider: xmlriver_wordstat_broad
-volatility: low
-reviewDue: '2027-10-05'
-readMin: 9
+  - id: "kakaya-nerzhaveyka-magnititsya"
+    label: "Что означает реакция магнита"
+  - id: "tablica-marok"
+    label: "Таблица марок"
+  - id: "posle-gibki-i-vytyazhki"
+    label: "Магнитность после обработки"
+  - id: "svarka-i-lite"
+    label: "Сварной шов и литьё"
+  - id: "proverka-magnitom"
+    label: "Проверка магнитом"
+  - id: "diagnostika-otkloneniya"
+    label: "Диагностика изменений"
+  - id: "chto-izmeryat"
+    label: "Выбор показателя"
+  - id: "podtverzhdenie-marki"
+    label: "Подтверждение марки"
+  - id: "razmagnichivanie-i-otzhig"
+    label: "Размагничивание и отжиг"
+  - id: "trebovaniya-i-priemka"
+    label: "Требования к заказу"
+  - id: "chastye-voprosy"
+    label: "Частые вопросы"
+  - id: "istochniki"
+    label: "Источники"
+schemaVersion: "1.0"
+clusterId: "cl_ec874f0caa"
+primaryQuery: "нержавейка магнитится"
+queryFrequency: 4391
+frequencyProvider: "xmlriver"
+volatility: "low"
+reviewDue: "2027-12-10"
+readMin: 10
 claims:
-- claim_id: c0c1fa51a3e
-  statement: Сталь относят к нержавеющим при массовой доле хрома не меньше 10,5% и углерода не выше 1,2%.
-  value: 10,5%
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: e7256b95231
-  quote: Стали с минимальной массовой долей хрома 10,5% и максимальной массовой долей углерода 1,2%.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c692eceda61
-  statement: К нержавеющим относят сплавы с хромом не меньше 10,5%.
-  value: 10,5%
-  source_id: s6db39eea9f
-  source_url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  evidence_id: e8f6177c48b
-  quote: Steel alloys composed with a minimum of 10.5% chromium fall into the stainless category.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: cd797895ee8
-  statement: Хром даёт нержавеющей стали стойкость к коррозии, в том числе после царапины.
-  source_id: s6db39eea9f
-  source_url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  evidence_id: e92a54a492d
-  quote: It also allows steel to repair itself after being scratched or damaged
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: cb96765ef2c
-  statement: Немагнитность аустенитной стали даёт добавка никеля.
-  source_id: s6db39eea9f
-  source_url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  evidence_id: edf8a836023
-  quote: In terms of magnetism, it is the addition of nickel that renders the steel non-magnetic.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: ce4ea83a9f3
-  statement: Ножи из нержавейки обычно делают мартенситными.
-  source_id: s6db39eea9f
-  source_url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  evidence_id: ef543c7f4f7
-  quote: Stainless steel knives are typically martensitic.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: cbdaf77b192
-  statement: Холодная деформация увеличивает долю мартенсита, сварка увеличивает долю феррита.
-  source_id: s6db39eea9f
-  source_url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  evidence_id: e4f27c4c741
-  quote: cold work and welding are liable to increase the amount of martensite and ferrite respectively in the steel.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: ca3552f1fd0
-  statement: У мойки из нержавейки плоский слив почти не магнитится, а штампованная чаша магнитится сильнее, особенно в углах, из-за мартенсита.
-  source_id: s6db39eea9f
-  source_url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  evidence_id: ec047c986ce
-  quote: the flat drainer has little magnetic response whereas the pressed bowl has a higher response due to the formation of martensite particularly in the corners.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c60ea21c649
-  statement: Сталь 304 после формообразования немагнитна, а после холодной деформации обычно становится магнитной.
-  value: '304'
-  source_id: s6db39eea9f
-  source_url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  evidence_id: e29589703dc
-  quote: while non-magnetic when freshly formed, typically becomes magnetic after cold working
-  status: mismatch
-  checked_at: '2026-10-24'
-- claim_id: c971c4d23b4
-  statement: Для немагнитной детали предельную магнитную проницаемость согласуют в заказе, порог может доходить до 1,004.
-  value: 1,004
-  source_id: s6db39eea9f
-  source_url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  evidence_id: ec12c68ce31
-  quote: In these cases it is often necessary to agree to maximum magnetic permeability between customer and supplier. It can be as low as 1.004.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: cc265c674c4
-  statement: У хорошо отожжённых аустенитных сталей магнитная проницаемость 1,003–1,005 при намагничивающей силе 200 эрстед.
-  value: 1,003–1,005
-  source_id: s5ae2bbda44
-  source_url: https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels
-  evidence_id: ec4941920e9
-  quote: The DC magnetic permeabilities range from 1.003 to 1.005 when measured at magnetizing forces of 200 oersteds (16k A/m).
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c973d9be957
-  statement: Холодная деформация поднимает магнитную проницаемость аустенитной стали из-за деформационного мартенсита.
-  source_id: s5ae2bbda44
-  source_url: https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels
-  evidence_id: e4c82331b61
-  quote: The permeability increases with cold work due to deformation-induced martensite, a ferromagnetic phase.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: cedbd4dbe88
-  statement: У сталей типа 302 и 304 проницаемость после сильного наклёпа вырастает заметно, вплоть до слабого ферромагнетизма.
-  value: '304'
-  source_id: s5ae2bbda44
-  source_url: https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels
-  evidence_id: efd60dbee98
-  quote: For certain grades such as Types 302 and 304, the increase in magnetic permeability can be appreciable, resulting in these grades being weakly ferromagnetic in the heavily cold-worked condition.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: cc7c9a0c989
-  statement: Никель повышает устойчивость аустенита и замедляет рост магнитной проницаемости при наклёпе.
-  source_id: s5ae2bbda44
-  source_url: https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels
-  evidence_id: e7cb8d38ab6
-  quote: nickel increases austenite stability, thereby decreasing the work-hardening rate and the rate of increase of magnetic permeability.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c7b96bfd02c
-  statement: Ферритные нержавеющие стали ферромагнитны.
-  source_id: s5ae2bbda44
-  source_url: https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels
-  evidence_id: ecb135f3bcb
-  quote: Ferritic stainless steels are ferromagnetic and have been used as soft magnetic components such as solenoid cores and pole pieces.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: cbe231b3642
-  statement: Мартенситные нержавеющие стали ферромагнитны.
-  source_id: s5ae2bbda44
-  source_url: https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels
-  evidence_id: efc10fe18f4
-  quote: All martensitic and most precipitation hardenable stainless steels are ferromagnetic.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c33a54147ca
-  statement: Если проницаемость аустенитной стали критична, её меряют по ASTM A342.
-  value: ASTM A342
-  source_id: s5ae2bbda44
-  source_url: https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels
-  evidence_id: e17ffbd676a
-  quote: If the magnetic permeability of an austenitic stainless steel is of particular concern, it can be measured by relatively simple means as described in ASTM Standard Method A342.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c6dbb08edfd
-  statement: Аустенитный класс по ГОСТ 5632-2014 — стали со структурой устойчивого аустенита.
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: e0711d28107
-  quote: '- аустенитный - стали, имеющие структуру устойчивого аустенита.'
-  status: mismatch
-  checked_at: '2026-10-24'
-- claim_id: cb05aa7983f
-  statement: В аустенито-ферритном классе феррита больше 10%.
-  value: 10%
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: e353b29ec35
-  quote: '- аустенито-ферритный - стали, имеющие структуру аустенита и феррита (феррит более 10%);'
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c9bca103c3d
-  statement: Мартенситный класс — стали с основной структурой мартенсита.
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: e07025d0e16
-  quote: '- мартенситный - стали с основной структурой мартенсита;'
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: cbc8042c894
-  statement: Мартенсито-ферритный класс содержит, кроме мартенсита, не меньше 10% феррита.
-  value: 10%
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: e2f229bdc3c
-  quote: '- мартенсито-ферритный - стали, содержащие в структуре кроме мартенсита не менее 10% феррита;'
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c158a38cf60
-  statement: Цифры после букв в марке — средняя массовая доля легирующего элемента в целых процентах, кроме элементов в малых количествах.
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: ea096167d2c
-  quote: Цифры, стоящие после букв, указывают среднюю массовую долю легирующего элемента в целых единицах процента, кроме элементов, присутствующих в стали в малых количествах.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: caebca3f0bd
-  statement: Цифры перед буквами в марке — средняя или максимальная доля углерода в сотых долях процента.
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: e05afef2b00
-  quote: Цифры перед буквенным обозначением указывают среднюю или максимальную (при отсутствии нижнего предела) массовую долю углерода в стали в сотых долях процента.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c0766f4e0de
-  statement: В марке буква Х означает хром, Н — никель, Г — марганец, М — молибден, Т — титан, А в середине марки — азот.
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: e406e492a08
-  quote: А (в середине марки) - азот, Б - ниобий, В - вольфрам, Г - марганец, Д - медь, Е - селен, К - кобальт, М - молибден, Н - никель, П - фосфор, Р - бор, С - кремний, Т - титан, Ф - ванадий, Х - хром
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c1fab94cc29
-  statement: Класс стали в ГОСТ 5632-2014 смотрят после охлаждения образца на воздухе с температуры выше 900 °C.
-  value: 900 °C
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: ee80ebc55aa
-  quote: Подразделение стали на классы по структурным признакам является условным, так как предполагает только одну термическую обработку, а именно - охлаждение на воздухе после высокотемпературного нагрева (свыше 900 °C) образцов небольших размеров.
-  status: confirmed
-  checked_at: '2026-10-24'
-- claim_id: c4ce2fd53d4
-  statement: Химический состав по маркировочному анализу должен совпадать с таблицей 1 ГОСТ 5632-2014.
-  source_id: s56c793e8be
-  source_url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  evidence_id: ee4ae063fff
-  quote: Марки и химический состав нержавеющих сталей и сплавов по маркировочному анализу должны соответствовать указанным в
-  status: mismatch
-  checked_at: '2026-10-24'
+  - claim_id: "cec6779a63a"
+    statement: "Холодная деформация аустенитной нержавеющей стали может превращать аустенит в мартенсит и вызывать притяжение к магниту."
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "ebd2051ee07"
+    quote: "if they are cold worked they will be attracted to a permanent magnet. The change occurs because the cold work deformation induces a transformation of the microstructure from austenite to martensite."
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "c892c3cb41c"
+    statement: "Никель, азот и углерод стабилизируют аустенит; увеличение содержания этих элементов ослабляет магнитный эффект холодной деформации."
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "eab224e9006"
+    quote: "The effect is less marked in alloys with high concentrations of austenite stabilisers such as nickel, nitrogen and carbon."
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "c738bbfd63a"
+    statement: "Ферритные стали 409 и 3Cr12/5Cr12 и мартенситная сталь 420 сильно притягиваются к магниту даже после отжига."
+    value: "409; 3Cr12/5Cr12; 420"
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "e751b9c5848"
+    quote: "ferritic stainless steels such as 409 or 3Cr12/5Cr12 and martensitic stainless steels such as 420, are strongly attracted to a magnet even in the annealed state."
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "c9f43eb9907"
+    statement: "Дуплексные и супердуплексные стали сильно притягиваются к магниту, потому что в структуре около 50 % феррита."
+    value: "около 50 %"
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "e04d01f9469"
+    quote: "The duplex and super duplex stainless steels will also be strongly attracted because they contain about 50% ferrite in their microstructure."
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "c5106fdcecc"
+    statement: "Магнитный отклик часто заметен у сильно деформированной проволоки и вытянутых днищ сосудов."
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "e4f5c93f5ef"
+    quote: "Magnetic attraction effects are most often noticed in heavily cold worked fabrications such as wire or the dished end of a pressure vessel."
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "c4a04ff5ccd"
+    statement: "Ферритная составляющая в металле аустенитного сварного шва помогает предотвращать горячие трещины."
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "e0ab64f68cf"
+    quote: "This low ferrite concentration is required to give hot strength, i.e. to stop hot cracking during welding."
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "ce6808dc5dd"
+    statement: "Аустенитное литьё может содержать феррит и слабо притягиваться к магниту."
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "ed4e08b8dcc"
+    quote: "The austenitic alloys typically have a few percent ferrite and are weakly attracted to a magnet, ie they are ferromagnetic."
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "cd7fb2797e6"
+    statement: "Деформационный мартенсит аустенитной стали и мартенсит стали 420 способны сохранять намагниченное состояние и сопротивляться размагничиванию."
+    value: "420"
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "e3c3b5a4381"
+    quote: "the strain-induced martensite in an austenitic stainless steel and the normal martensitic structure of (say) a 420, are reasonably magnetically hard"
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "cedd02b2815"
+    statement: "Растворяющий отжиг с охлаждением в воде может устранить магнитный эффект наклёпа, но снизить прочностные свойства и вызвать коробление."
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "e4428283fa0"
+    quote: "It is possible to remove the magnetic effects by solution annealing and water quenching but this will also reduce the tensile properties and may give rise to distortion."
+    status: "unreadable"
+    checked_at: "2026-12-25"
+  - claim_id: "c9a03fd8eff"
+    statement: "У сильнолегированных аустенитных сталей, включая азотистые, холодная деформация не даёт низкоуглеродистый мартенсит, и относительная проницаемость обычно остаётся ниже 1,02."
+    value: "1.02"
+    source_id: "s5f8506d106"
+    source_url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    evidence_id: "e4ea37c0342"
+    quote: "Highly alloyed austenitics including the high nitrogen grades do not develop low carbon martensite on cold work and so their relative permeability typically remains below 1.02."
+    status: "unreadable"
+    checked_at: "2026-12-25"
 sources:
-- url: https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic
-  title: Why is Stainless Steel Not Magnetic?
-  trusted: false
-  rel: noopener
-  block: true
-- url: https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html
-  title: ГОСТ 5632-2014. Нержавеющие стали и сплавы коррозионно-стойкие, жаростойкие и жаропрочные. Марки
-  trusted: false
-  rel: noopener
-  block: true
-- url: https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels
-  title: Magnetic Properties of Stainless Steels
-  trusted: false
-  rel: noopener
-  block: true
-- url: https://commons.wikimedia.org/wiki/File:Utensils_%2874932155%29.jpeg
-  title: Ravi Kumar
-  trusted: false
-  rel: nofollow noopener
-  block: false
-- url: https://creativecommons.org/licenses/by/3.0
-  title: CC BY 3.0
-  trusted: false
-  rel: nofollow noopener
-  block: false
-- url: https://commons.wikimedia.org/wiki/File:Chequerplate_cut_slots_in_stainless_steel.jpg
-  title: Leon Brooks
-  trusted: false
-  rel: nofollow noopener
-  block: false
-- url: https://creativecommons.org/publicdomain/mark/1.0/
-  title: Public domain
-  trusted: false
-  rel: nofollow noopener
-  block: false
-canonicalUrl: https://ironex.tech/blog/magnitsya-li-nerzhaveyka-kak-otlichit-marki.html
+  - url: "https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels"
+    title: "Magnetic Effects of Stainless Steels"
+    trusted: false
+    rel: "noopener"
+    block: true
+canonicalUrl: "https://ironex.tech/blog/magnitsya-li-nerzhaveyka-kak-otlichit-marki.html"
 ---
 
-<p class="b-lede-p">Зависит от класса стали, а не от «качества». Ферритные и мартенситные нержавейки (AISI 430, 410) магнитятся, аустенитные (304, 316) почти нет. Но гибка, штамповка и сварка могут сделать магнитной и 304: магнит показывает структуру, а не марку. Ниже таблица марок и порядок проверки, который не обманет.</p>
+<p class="b-lede-p">Какая нержавейка магнитится, решает структура стали и обработка детали. Ферритные и мартенситные марки притягиваются к магниту, дуплексные тоже. Аустенитные 304 и 316 после отжига почти не магнитятся, но холодная деформация и шов способны дать отклик. Магнит показывает отклик участка, марку подтверждают документы.</p>
 
-## Магнитится ли нержавейка: короткий ответ
+## Какая нержавейка магнитится и что означает реакция магнита
 
-Одни нержавеющие стали магнит держит, другие почти не берёт. Оба ответа нормальны. Нержавеющей сталь делает хром: по ГОСТ 5632-2014 его не меньше 10,5% при углероде не выше 1,2%. Слово «нержавеющая» про магнит молчит. Под него попадают разные структурные классы.
+Ферритная, мартенситная и дуплексная нержавеющая сталь притягивается к магниту. Аустенитные марки 304 и 316 в отожжённом состоянии практически не притягиваются. Холодная деформация переводит часть их аустенита в мартенсит, и сталь начинает магнититься. На приёмке такое притяжение — повод сверить марку и маршрут обработки.
 
-Ферритные и мартенситные марки магнит держит уже в поставке: AISI 430, ферритная 12Х17, мартенситные 20Х13 и 40Х13. Аустенитные 304 и 316L в поставке почти не магнитятся. В заявках рядом обычно пишут 08Х18Н10 и 03Х17Н14М3. Гибка, штамповка и сварка могут дать притяжение и у 304. Слабый отклик на сгибе сам по себе марку не отменяет.
+Различие задаёт фазовая структура сплава. Феррит и мартенсит дают притяжение к магниту, отожжённый аустенит 304 и 316 — почти нет. Гибка, вытяжка и сварка способны добавить магнитную фазу уже в готовой детали.
 
-> Магнит показывает кристаллическую структуру стали. Марку и пригодность к среде он не называет.
+Дуплексные и супердуплексные стали содержат феррит вместе с аустенитом, поэтому магнит тянет их сильно.
 
-Для заказа нужны три вещи: класс марки, проверка магнитом в нескольких зонах и строка в чертеже, если немагнитность требуется для работы детали.
+Стойкость в рабочей среде, состав плавки и выполнение чертежа проверяют своими способами. Магнитная проба показывает отклик участка, который попал под магнит.
+
+> Магнит показывает отклик участка под ним. Марку и соответствие чертежу подтверждают документы и отдельные проверки.
 
 <!-- inline-cta -->
 
-## Классы нержавейки: почему одни магнитятся, а другие нет
+## Марки нержавейки: как отличаются магнитные свойства
 
-![Кухонная утварь из нержавейки разных видов](/images/blog/magnitsya-li-nerzhaveyka-kak-otlichit-marki-1.webp)
+Магнитные свойства сравнивают по классу стали и состоянию поставки. Для проката 304 и 316 точка отсчёта — состояние после отжига: в этом состоянии магнит практически не притягивает металл. Холодная обработка способна изменить отклик. Ферритные стали 409 и 3Cr12/5Cr12 и мартенситная сталь 420 сильно притягиваются уже после отжига.
 
-*Различные изделия из нержавейки могут принадлежать к разным классам материала, что влияет на их магнитные свойства и коррозионную стойкость. Фото: [Ravi Kumar](https://commons.wikimedia.org/wiki/File:Utensils_%2874932155%29.jpeg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)*
+| Марка или группа | Класс | После отжига | После холодной обработки | Что сверить |
+|---|---|---|---|---|
+| AISI 304 | Аустенитный | Практически не притягивается | Появляется мартенсит, сталь притягивается | Состояние листа и зоны гибки |
+| AISI 316 | Аустенитный | Практически не притягивается | Притягивается; при большем никеле эффект слабее | Никель плавки и степень деформации |
+| 409, 3Cr12/5Cr12 | Ферритный | Сильно притягивается | Сильное притяжение сохраняется | Задана ли ферритная марка |
+| AISI 420 | Мартенситный | Сильно притягивается | Структура довольно магнитотвёрдая | Документы на марку и термообработку |
+| Дуплекс и супердуплекс | Дуплексный | Сильно притягивается | Притяжение даёт феррит, около 50 % в структуре | Норма феррита из требования на материал |
+| Сильнолегированные аустенитные, в том числе азотистые | Аустенитный | Практически не притягивается | Мартенсит обычно не образуется; относительная проницаемость обычно ниже 1,02 | Описание конкретной марки, не допуск 304 |
 
+Таблица задаёт направление проверки и не подменяет допуск в чертеже. Одинаковое притяжение двух образцов ещё не означает одну марку. Для марки вне таблицы отклик смотрят в техническом листе на состояние поставки.
 
-Магнитность нержавеющей стали задаёт микроструктура. Мартенситные и ферритные марки магнит держит. Аустенитные стали с никелем, серия 300, в отожжённом виде почти не магнитятся. Хром от 10,5% нужен для стойкости к коррозии: царапина на такой стали затягивается заново. На класс хром не указывает.
+Для немагнитной детали ферритный и мартенситный класс не берут.
 
-Никель удерживает аустенит и поэтому делает аустенитную сталь почти немагнитной.
+У дуплексных и супердуплексных сталей феррита в структуре около 50 %, поэтому к магниту они притягиваются сильно. Ориентир ASSDA описывает этот класс сплавов. Долю феррита в конкретной детали задаёт требование на материал.
 
-> **Факт.** У хорошо отожжённого аустенита магнитная проницаемость 1,003–1,005 при намагничивающей силе 200 эрстед. Ферритные и мартенситные стали ферромагнитны: ручной магнит на них держится.
+У сильнолегированных аустенитных сталей, включая азотистые, холодная деформация обычно не образует мартенсит, и относительная проницаемость остаётся ниже 1,02. Для чертежа это не допуск, а описание из обзора ASSDA.
 
-По ГОСТ 5632-2014 аустенитный класс — устойчивый аустенит: 08Х18Н10 и 12Х18Н10Т. AISI 304 — аустенитная сталь серии 300, как и 316L. Мартенситный класс — основная структура мартенсита: 20Х13 и 40Х13. Ножи из нержавейки обычно делают мартенситными. 12Х13 — мартенсито-ферритный класс, феррита в ней не меньше 10%, магнит держится. Дуплекс, аустенито-ферритный класс, содержит феррита больше 10%: марка 03Х22Н5АМ3, магнит её берёт.
+## Почему лист или труба начинают магнититься после обработки
 
-Класс по ГОСТ смотрят после охлаждения образца на воздухе с температуры выше 900 °C. Гибка этот класс не отменяет.
+Холодная деформация переводит часть аустенита в деформационный мартенсит с магнитным откликом. Ровный лист и сгиб одной детали от этого могут по-разному отвечать на один магнит. То же возможно на вытяжке. Сила притяжения зависит от состава и от того, насколько сильно деформирован участок.
 
-## Таблица марок: AISI, аналог по ГОСТ, магнитность
+Никель, азот и углерод стабилизируют аустенит. Чем их больше, тем слабее магнитный эффект наклёпа. Две аустенитные марки при сходной гибке дают разный отклик, если состав стабилизаторов различается.
 
-Марку сверяют с магнитом по таблице. Цифры после букв — средняя доля элемента в целых процентах: Х хром, Н никель, Г марганец, М молибден, Т титан, А в середине марки азот. Цифры спереди — углерод в сотых долях процента. Пределы плавки берут из таблицы 1 ГОСТ 5632-2014 и из сертификата.
+Чаще всего притяжение замечают на сильно наклёпанных изделиях: на проволоке и на вытянутых днищах сосудов давления. Обзор ASSDA приводит их как связь маршрута и структуры. Порог деформации для любой детали из них не вывести.
 
-| Марка по ГОСТ 5632-2014 | Класс | Ориентир AISI | В поставке | После гибки и сварки |
-| --- | --- | --- | --- | --- |
-| 08Х18Н10 | аустенитный | 304 | почти нет | обычно да |
-| 03Х17Н14М3 | аустенитный | 316L | почти нет | реже: никель около 14% |
-| 12Х18Н10Т | аустенитный | 321 | почти нет | шов может |
-| 12Х17 | ферритный | 430 | сильно | сильно |
-| 12Х13 | мартенсито-ферритный | 410 | сильно | сильно |
-| 20Х13 и 40Х13 | мартенситный | 420 | сильно | сильно |
-| 12Х17Г9АН4 | аустенитный | 201 | почти нет | зависит от обработки |
-| 03Х22Н5АМ3 | аустенито-ферритный | дуплекс | берёт | берёт |
+Сравните ровную стенку и сгиб: разница отклика показывает, где сказалась холодная обработка.
 
-AISI 430 — ферритная сталь, в таблице это 12Х17. 12Х17Г9АН4 — аустенит с марганцем: около 9% марганца и около 4% никеля. 03Х22Н5АМ3 — дуплекс, магнит берёт её из-за феррита. Феррит и мартенсит магнитятся в поставке.
+В технологической карте оставьте исходное состояние листа, гибку, вытяжку и промежуточный нагрев. По записи проще понять, на какой операции мог появиться магнитный участок. Если от мартенсита зависит приёмка, его подтверждают отдельным исследованием.
 
-## Почему немагнитная 304 вдруг магнитится: наклёп и сварка
+## Почему магнитятся сварной шов и литая деталь
 
-![Узорная нержавеющая сталь с прорезями](/images/blog/magnitsya-li-nerzhaveyka-kak-otlichit-marki-2.webp)
+В металле аустенитного шва обычно есть феррит, и шов из-за него притягивает магнит. Низкое содержание феррита в шве нужно для горячей прочности: оно сдерживает горячие трещины при сварке. Аустенитное литьё обычно содержит несколько процентов феррита и слабо притягивается к магниту. Поведение отожжённого листа на шов и на отливку прямо не переносят.
 
-*Поверхность узорной нержавеющей стали с прорезями, пример обработанного материала. Фото: [Leon Brooks](https://commons.wikimedia.org/wiki/File:Chequerplate_cut_slots_in_stainless_steel.jpg) · [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)*
+Притяжение шва не отделяет заложенный феррит от мартенсита вокруг карбидов. Выделение карбидов снижает коррозионную стойкость. Мартенсит склонен появляться рядом с карбидами. Причину для конкретного шва устанавливают по материалу, присадке и заданному контролю.
 
+> **Факт.** Низкое содержание феррита в металле аустенитного шва нужно, чтобы сдерживать горячие трещины при сварке.
 
-Сталь 304 сразу после формообразования немагнитна. После холодной деформации та же 304 обычно становится магнитной. Холодная деформация увеличивает долю мартенсита. Сварка увеличивает долю феррита. Оба сдвига дают притяжение у марки, которую в поставке магнит не брал. Зоны одной детали отвечают по-разному.
+Долю феррита назначают под конкретное соединение и технологию сварки.
 
-> Слабое притяжение на сгибе или у шва 304 совместимо с маркой: структуру сдвинула обработка.
+До заказа сварного узла полезно разобраться, [как выбрать способ сварки, присадку и защитный газ](/blog/chem-varit-nerzhaveyku). Если на узел есть ограничение по магниту, контроль шва обсуждают вместе со способом сварки. Свойства соединения проверяют уже на готовом шве.
 
-### Холодная деформация: гибка, штамповка, резка
+## Как проверить заготовку и готовую деталь магнитом
 
-У мойки плоская столешница почти не отзывается на магнит. Штампованная чаша отзывается сильнее, особенно в углах: там деформация максимальна и мартенсита больше. Марка одна, ответ по зонам разный. Магнит прикладывают к плоскости, к сгибу и к кромке реза.
+Для предварительного сравнения возьмите один магнит и одинаковый способ поднесения. Пройдите исходный металл, сгиб, шов и другие зоны обработки. Задача пробы — найти различия между зонами и отметить их на эскизе детали. Усилие бытового магнита марку не называет и решение о годности не закрывает.
 
-У типов 302 и 304 после сильного наклёпа проницаемость вырастает заметно, сталь становится слабоферромагнитной. Никель повышает устойчивость аустенита и замедляет этот рост. У 03Х17Н14М3 в обозначении никеля около 14%, у 08Х18Н10 около 10%. При той же гибке марка с большим никелем держит аустенит устойчивее.
+Сначала очистите поверхность и осмотрите изделие. Уберите соседние ферромагнитные предметы. Крепёж и детали сборки учтите отдельно.
 
-### Сварка
+Дальше обойдите выбранные точки в одном порядке. Держите магнит одинаково. Покрытие, зазор, толщина стенки и форма меняют контакт: плоскость и кромка ощущаются по-разному.
 
-Шов и полоса рядом с ним могут слабо магнититься: сварка поднимает долю феррита. Ручной магнит отличит шов от ровной плоскости и на этом остановится. Если доля феррита в шве ограничена чертежом, метод замера согласуют до запуска.
+Перенесите результаты на эскиз.
 
-## Как проверить нержавейку магнитом и где тест врёт
+В записи укажите магнит, точки и наблюдение: нет отклика, слабое или сильное притяжение. Оценкам «слабо» и «сильно» не придавайте смысл измеренной величины.
 
-Проверка магнитом занимает минуту и отвечает, какая структура сейчас в этой точке. Марку тест не называет: 304 и 316L обе аустенитные и в поставке почти не магнитятся. Сильное удержание и едва заметное цепляние — два разных результата. Путать их нельзя.
+Отдельно отметьте, тянется ли участок к магниту. Если после удаления магнита заметно остаточное поле, его измеряют, когда это важно для узла.
 
-1. Очистите поверхность. Стальная пыль липнет к магниту и даёт ложное «да»: отожжённую 304 легко принять за 430.
-2. Возьмите сильный магнит. Слабый не чувствует лёгкий наклёп, и гнутую 304 записывают как полностью немагнитную.
-3. Проверьте плоскость, гиб, кромку реза и шов. Замер только на сгибе путает наклёпанную 304 с ферритной 12Х17.
-4. Сравните силу: не берёт, едва цепляется или висит сам. Один жест «чуть-чуть» без сравнения зон ничего не решает.
+## Заготовка не магнитилась, а деталь магнитится: что проверять
 
-Ровная отожжённая плоскость без отклика похожа на аустенит: 304, 316L, 08Х18Н10. Слабый отклик только на сгибе, кромке и шве — тот же аустенит после обработки. Магнит висит уже на ровном месте — феррит, мартенсит или дуплекс: 12Х17, 20Х13, 03Х22Н5АМ3. Если деталь уже намагничена, тест покажет её историю, а не структуру: учитывайте это при замере.
+Сопоставьте карту магнитного отклика с маршрутом изготовления детали. Отклик на сгибе ведёт к проверке деформации, отклик на шве — к металлу соединения. Если магнитной стала вся деталь, проверьте исходное состояние и прослеживаемость. Место участка подсказывает, какой документ или замер взять следующим шагом.
 
-Неясный итог закрывают составом.
+Поднимите маркировку заготовки, сертификат плавки и запись передачи в производство. Нужна связь этой детали с этой партией. Сертификат на соседний лист такую связь не создаёт.
 
-## Чем подтвердить марку, если магнита мало
+Сверьте, та ли заготовка ушла в работу.
 
-Магнит показывает структуру в точке замера. Имя марки даёт химический состав партии.
+Дальше метод выбирают под задачу: состав, структура или показатель из чертежа. Подтверждённая марка отвечает на вопрос о материале. Требование к остаточному полю готовой детали закрывают отдельным измерением.
 
-Состав по маркировочному анализу обязан совпасть с таблицей 1 ГОСТ 5632-2014. Сертификат плавки называет марку и химический состав партии, и номер на металле должен совпасть с номером в документе. Сколько мартенсита добавила гибка, в сертификате не написано. Тип сертификата и способ контроля состава, если они нужны, пишут в заявке отдельно.
+Очистку и травление ведут по требованию чертежа к поверхности.
 
-## Как магнитность влияет на обработку детали
+До выяснения причины зафиксируйте результат и статус проверки. Несоответствие — это нарушение согласованного требования. Если договор задаёт порядок для спорного результата, ведите проверку по нему и храните исходные наблюдения.
 
-Для цеха магнитность решает, чем крепить заготовку. Магнитная плита держит ферромагнитный металл: ферритную 12Х17 и мартенситную 20Х13 она удержит, отожжённую аустенитную 08Х18Н10 почти нет.
+## Проницаемость, остаточное поле и феррит: что измерять
 
-Для 08Х18Н10 нужны прихваты или тиски. Другое крепление меняет подготовку, и это закладывают в расчёт обработки.
+Относительная магнитная проницаемость описывает, как материал откликается на приложенное поле. Остаточная намагниченность — это поле, которое деталь сохраняет после снятия внешнего магнита. Контроль феррита оценивает структуру в зоне, которую задаёт методика. Эти три разные задачи одним бытовым замером «на магнит» не закрыть.
 
-> Магнитная плита не удержит отожжённую аустенитную заготовку. Класс стали поэтому входит в способ закрепления и в подготовку обработки.
+Проницаемость согласуют, когда деталь работает в оборудовании, чувствительном к полю. Тогда фиксируют прибор, условия замера и допустимое значение.
 
-Холодная деформация растит мартенсит, поэтому у аустенитной детали после обработки магнитность может отличаться от магнитности заготовки. Режимы резания и сварки собраны отдельно: [режимы обработки и сварка нержавеющей стали](/blog/obrabotka-nerzhaveyushchey-stali-rezhimy-titan-svarka).
+Для остаточного поля заранее задают точки, расстояние и положение датчика. Без этой геометрии повторный замер с первым не сравнить.
 
-## Нужна немагнитная деталь: что записать в чертёж и заказ
+Единицы феррита берут из согласованной методики контроля.
 
-Если деталь должна остаться немагнитной, например в узле рядом с МРТ, предельную магнитную проницаемость согласуют с поставщиком металла и пишут в заказ. Порог в таких задачах доходит до 1,004. В чертёж ставят марку по ГОСТ 5632-2014, состояние поставки, число проницаемости, метод и место контроля: плоскость, сгиб, шов или кромка реза.
+> Требование «немагнитная деталь» переводят в показатель, допустимое значение и воспроизводимый метод.
 
-Без этих строк приёмка превращается в спор. Гибка, резание и сварка поднимают магнитность. Ручной магнит проницаемость не измеряет. Для порога 1,004 нужен прибор, метод — ASTM A342.
+До записи метода в заказ запросите документацию прибора: область применения, ограничения по форме и толщине, порядок настройки. Критерий выбирают по функции узла. Слово «нержавейка» само по себе техническое требование не заменяет.
 
-Термообработку после обработки оговаривают отдельно: режим, коробление и кто мерит деталь после печи. Без согласованного режима результат не обещают.
+## Как подтвердить марку стали, если магнит не даёт ответа
 
-До запуска сверяют марку, состояние и точки замера. Что ещё положить в заявку: [что указать в заявке на обработку нержавейки на ЧПУ](/blog/obrabotka-nerzhaveyuschey-stali-na-chpu-chto-ukazat-v-zayavke).
+Подтверждение материала начинают с прослеживаемости. Маркировка заготовки должна выводить деталь на сертификат плавки. Если документов мало или сомнение обосновано, анализ выбирают под элемент, которым марки различаются. Состав, структура и стойкость в среде — разные оценки, и один результат анализатора их не заменяет.
 
-> Слово «немагнитная» без числа проницаемости и метода контроля на приёмке ничего не фиксирует.
+Сначала связка детали с плавкой, потом выбор анализа.
 
-> **Мнение.** Если после гибки деталь обязана остаться немагнитной, пишите число проницаемости и точку замера. Слова «нержавейка» для такой приёмки мало.
+Практический порядок проверки:
 
-## Мифы о магнитной нержавейке
+- Сопоставьте идентификаторы детали, заготовки, партии и сертификата плавки.
+- Определите, какие марки нужно различить и какой элемент даст ответ.
+- Согласуйте метод анализа, подготовку поверхности и место измерения.
+- Сравните результат с требованиями к заказанному материалу.
 
-По магниту часто делают вывод, которого в нём нет. Магнит показывает структуру в точке касания. Марку и контакт с продуктом он не называет.
+Возможности анализа по каждому элементу берите из документации прибора или из методики лаборатории. Без методики прибора надпись марки на экране состав не подтверждает. Сравнение близких марок для выбора материала — в статье [чем отличаются AISI 304 и 316 при выборе материала детали](/blog/aisi-304-i-316-raznica-vybor-nerzhaveyki).
 
-- «Прилип — подделка.» 12Х17 и AISI 430 — ферритная нержавейка. Никеля в обозначении нет. Магнит показывает класс.
-- «Не липнет — значит пищевая.» Марку выбирают по среде и нагрузке. 08Х18Н10 и 12Х17 обе нержавеющие, магнит у них разный.
-- «201 — почти 304.» Серия 200 — аустенит с марганцем. В ГОСТ 5632-2014 это 12Х17Г9АН4: марганец около 9%, никель около 4%. Марки с разным составом нельзя считать взаимозаменяемыми только по виду и по магниту.
-- «Дуплекс магнитится — перед вами чёрная сталь.» В аустенито-ферритном классе феррита больше 10%. Для 03Х22Н5АМ3 притяжение — норма класса.
+## Можно ли убрать магнитность без изменения детали
 
-## Итог: как не ошибиться с маркой
+Деформационный мартенсит аустенитной стали и мартенсит стали 420 довольно магнитотвёрдые: остаточное поле после намагничивания снимается трудно. Магнитный эффект наклёпа убирают растворяющим отжигом с охлаждением в воде. Нагрев снижает прочностные свойства и может покоробить деталь. У точной готовой детали сначала называют причину и нужный результат, затем выбирают обработку.
 
-Три правила закрывают спор о магните на нержавейке. Смотрят класс стали: одного слова на бирке мало. Магнит показывает структуру в точке замера. Гибка и сварка эту структуру двигают. Марку подтверждает состав партии и сертификат плавки. Сила, с которой магнит висит на углу готовой детали, в этот список не входит.
+Для приёмки мало слова «размагнитили». В протоколе нужно допустимое поле или проницаемость и способ замера.
 
-Если от магнитности зависит работа детали, в чертёж пишут число проницаемости, метод и место замера. Для пары 304 и 430 этого хватает, чтобы не спорить на готовой детали.
+Для детали с жёсткими допусками главный риск отжига — потеря размеров.
 
-Для расчёта пришлите чертёж с маркой и с требованием по магнитности, если оно есть: [изготовление деталей из нержавейки по чертежам](/kontakty.html) считается от марки и от того, как заготовку можно закрепить.
+> **Мнение.** Если магнитные свойства критичны для точного узла, марку и маршрут согласуют до изготовления. Повторный отжиг может изменить размеры и прочность, и проверку придётся повторить.
+
+Температуру нагрева под все марки одной цифрой не задают. Режим и охлаждение технолог выбирает для конкретной стали и её состояния. После цикла заново проверяют прочность, размеры и поверхность, которые затронул нагрев.
+
+## Что указать в чертеже и заявке на изготовление
+
+В заявке укажите марку, состояние поставки и причину ограничения по магниту. Дальше согласуйте показатель, допустимое значение, методику и состояние детали в момент проверки. В приёмку входят все операции маршрута, включая гибку и сварку. Свойства готового узла подтверждают проверкой уже этого узла.
+
+Перед передачей заказа подготовьте:
+
+- Марку и стандарт материала, состояние поставки и требование к сертификату плавки.
+- Назначение детали и условия, в которых магнитный отклик мешает работе.
+- Контролируемый показатель: проницаемость, остаточное поле или другой согласованный параметр.
+- Допустимое значение, методику измерения и условия настройки прибора.
+- Точки на основном металле, сгибах и швах, если они важны для узла.
+- Форму протокола: деталь, прибор, условия замера и результат.
+
+Пределы берут из функции изделия. Число из чужой таблицы опасно ставить в чертёж: условия того замера могут отличаться от контроля вашей детали. Какие измерения войдут в протокол, фиксируют до запуска.
+
+Передайте чертёж и требования к контролю, чтобы обсудить [изготовление деталей по чертежам с согласованными требованиями](/).
 
 ## Частые вопросы
 
-### Магнитится ли пищевая нержавейка?
+На приёмке обычно спрашивают одно и то же: какая сталь притянулась к магниту и в какой момент это началось. Ниже то же, что выше, только короче: класс стали, деформация, шов и отжиг. Для спорной детали смотрят сертификат, маршрут и показатель из чертежа. Проба магнитом — первое наблюдение при приёмке.
 
-Зависит от марки в изделии. 304, в поставке это обычно лист типа 08Х18Н10, магнит почти не берёт. 430, рядом ферритная 12Х17, магнит держит. Притяжение не отвечает, можно ли сталью касаться продукта: это решают марка и условия контакта.
+### Какая нержавейка магнитится?
 
-### Почему нержавейка 304 магнитится после гибки?
+Ферритные стали 409 и 3Cr12/5Cr12, мартенситная 420, дуплекс и супердуплекс притягиваются к магниту уже по структуре. Аустенитные 304 и 316 после отжига практически не притягиваются. Холодная деформация даёт в них мартенсит и отклик на магнит. Шов и аустенитное литьё реагируют из-за феррита, но проба магнитом марку не называет.
 
-Холодная гибка переводит часть аустенита в мартенсит, а мартенсит магнит берёт. Сильнее всего это видно в углах штамповки. Сварка растит феррит в шве, и шов может слегка притянуться. Плоский участок той же детали при этом остаётся почти тихим.
+### Почему деталь из нержавейки начинает магнититься после гибки?
 
-### Как проверить нержавейку магнитом дома?
+Холодная гибка и вытяжка переводят часть аустенита в деформационный мартенсит. У 304 и 316 после этого появляется притяжение к магниту. Никель, азот и углерод ослабляют эффект, если их в стали больше. Сильнолегированные аустенитные марки, включая азотистые, такой мартенсит при наклёпе обычно не образуют.
 
-Очистите металл и поднесите сильный магнит к плоскости, сгибу, кромке и шву. Тихая плоскость и слабый отклик только на сгибе похожи на аустенит после наклёпа. Сильный отклик по всей плоскости похож на феррит или мартенсит. Марку по магниту не назвать: для этого нужен состав партии.
+### Можно ли снять магнитность нержавейки отжигом?
+
+Магнитный эффект наклёпа снимают растворяющим отжигом с охлаждением в воде. Прочность при этом падает, деталь может покоробиться. Деформационный мартенсит и мартенсит стали 420 довольно магнитотвёрдые, размагнитить их трудно. Режим для точной детали технолог задаёт до нагрева.
+
+### Почему магнитится сварной шов аустенитной стали?
+
+В металле аустенитного шва обычно есть небольшая доля феррита. Она даёт горячую прочность и сдерживает горячие трещины. Слабое притяжение шва ещё не доказывает выделение карбидов. Долю феррита назначают под конкретное соединение.
 
 ## Источники
 
-- [Why is Stainless Steel Not Magnetic?](https://www.meadmetals.com/blog/why-is-stainless-steel-not-magnetic) — Mead Metals
-- [ГОСТ 5632-2014. Нержавеющие стали и сплавы коррозионно-стойкие, жаростойкие и жаропрочные. Марки](https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/1/gost_5632-2014_mezhgosudarstvennyy_standart_nerzhaveyushchie.html) — межгосударственный стандарт
-- [Magnetic Properties of Stainless Steels](https://www.carpentertechnology.com/blog/magnetic-properties-of-stainless-steels) — Carpenter Technology
+Магнитные свойства классов нержавейки в статье опираются на технический обзор ASSDA. В нём показано, как холодная деформация меняет аустенитные 304 и 316. Там же объяснено, почему ферритные, мартенситные и дуплексные стали притягиваются к магниту уже после отжига. Отдельно разобраны феррит шва, аустенитное литьё и отжиг с охлаждением в воде.
+
+- [Magnetic Effects of Stainless Steels](https://www.assda.asn.au/publications/technical-faqs/magnetic-effects-of-stainless-steels) — Australian Stainless Steel Development Association, ASSDA.
