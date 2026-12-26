@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Что означает типоразмер и как читать его в документации</title>
+      <link>https://ironex.tech/blog/tiporazmer.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/tiporazmer.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Что означает типоразмер, чем отличается от размера и артикула. Как читать обозначения, проверять совместимость и описывать деталь в заказе по чертежу.</description>
+    </item>
+    <item>
+      <title>Как оформить технические требования на чертеже для передачи в производство</title>
+      <link>https://ironex.tech/blog/tehnicheskie-trebovaniya-na-chertezhe.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/tehnicheskie-trebovaniya-na-chertezhe.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Чертежи и допуски</category>
+      <description>Как составить технические требования на чертеже, связать их с поверхностями детали и проверить комплект перед передачей подрядчику.</description>
+    </item>
+    <item>
+      <title>Как работает токарная обработка: от заготовки до детали по чертежу</title>
+      <link>https://ironex.tech/blog/sut-tokarnoy-obrabotki.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/sut-tokarnoy-obrabotki.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Технологии</category>
+      <description>Суть токарной обработки на примере детали по чертежу: движения инструмента, виды операций, оборудование, режимы резания и проверка результата.</description>
+    </item>
     <item>
       <title>Как читать виды и разрезы на чертеже детали</title>
       <link>https://ironex.tech/blog/vidy-v-cherchenii-razrezy-i-oboznacheniya.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Основные методы точения: наружные поверхности, отверстия, торцы, канавки и резьба. Выбор операций по чертежу, ограничения зажима и контроль результата.</description>
-    </item>
-    <item>
-      <title>Что такое СОЖ и как её выбирают для обработки деталей</title>
-      <link>https://ironex.tech/blog/sozh-eto.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/sozh-eto.html</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Что входит в состав СОЖ, чем отличаются масляные жидкости и эмульсии. Как выбирают подачу, готовят раствор и проверяют его состояние при обработке деталей.</description>
-    </item>
-    <item>
-      <title>Как выбрать шероховатость после токарной обработки для разных поверхностей вала</title>
-      <link>https://ironex.tech/blog/sherohovatost-tokarnoy-obrabotki.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/sherohovatost-tokarnoy-obrabotki.html</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Чертежи и допуски</category>
-      <description>Как назначить шероховатость шеек вала, выбрать между точением и шлифованием и согласовать контроль. Разбор требований к чертежу без лишних затрат.</description>
-    </item>
-    <item>
-      <title>Как шероховатость поверхности влияет на силу трения в деталях</title>
-      <link>https://ironex.tech/blog/sherohovatost-poverhnosti-treniya.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/sherohovatost-poverhnosti-treniya.html</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Чертежи и допуски</category>
-      <description>Как микронеровности, смазка и материал меняют силу трения. Какие параметры поверхности учитывать при заказе вала, втулки и направляющей по чертежу.</description>
     </item>
   </channel>
 </rss>
