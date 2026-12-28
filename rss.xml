@@ -5,7 +5,31 @@
     <link>https://ironex.tech/blog.html</link>
     <description>Практические материалы для закупщиков и инженеров о заказном изготовлении металлических деталей.</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Как выбрать режим закалки и отпуска стали 45 под твёрдость детали</title>
+      <link>https://ironex.tech/blog/rezhimy-zakalki-stali-45.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/rezhimy-zakalki-stali-45.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Как выбрать закалку и отпуск стали 45 под требуемую HRC: влияние сечения, воды и масла, причины недокала и требования к контролю готовой детали.</description>
+    </item>
+    <item>
+      <title>Что относится к огневым работам и как организовать их безопасно</title>
+      <link>https://ironex.tech/blog/ognevye-raboty-eto.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/ognevye-raboty-eto.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Заказчику</category>
+      <description>Какие операции относятся к огневым работам и что проверить на участке до сварки, резки или пайки, во время них и после завершения.</description>
+    </item>
+    <item>
+      <title>Из каких металлов состоит мельхиор и как выбрать его для детали</title>
+      <link>https://ironex.tech/blog/melhior-sostav-svoystva-primenenie.html</link>
+      <guid isPermaLink="true">https://ironex.tech/blog/melhior-sostav-svoystva-primenenie.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0300</pubDate>
+      <category>Материалы</category>
+      <description>Медь и никель в составе мельхиора: чем отличаются марки, от чего зависят свойства и как проверить материал перед заказом детали по чертежу.</description>
+    </item>
     <item>
       <title>Как выбрать стальную бесшовную трубу для изготовления детали</title>
       <link>https://ironex.tech/blog/truba-stalnaya-besshovnaya.html</link>
@@ -141,30 +165,6 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0300</pubDate>
       <category>Технологии</category>
       <description>Как выбрать зачистку для кромок, сварных швов и поверхности металла. Что согласовать по чертежу и проверить перед сборкой или нанесением покрытия.</description>
-    </item>
-    <item>
-      <title>Что такое нержавейка и как состав стали определяет свойства детали</title>
-      <link>https://ironex.tech/blog/nerzhaveyka-eto-kakoy-metall.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/nerzhaveyka-eto-kakoy-metall.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Материалы</category>
-      <description>Нержавейка — сталь на основе железа с хромом от 10,5 %. Чем отличаются группы марок и что указать, чтобы изготовить деталь по чертежу.</description>
-    </item>
-    <item>
-      <title>Как выполнить задания по черчению: от плоской детали до разреза</title>
-      <link>https://ironex.tech/blog/zadaniya-po-chercheniyu.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/zadaniya-po-chercheniyu.html</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Заказчику</category>
-      <description>Упражнения по черчению с условиями, порядком построения и самопроверкой: плоская деталь, недостающий вид, разрез и нанесение размеров.</description>
-    </item>
-    <item>
-      <title>Зачем нужна выточка в детали и как её выполняют на станке</title>
-      <link>https://ironex.tech/blog/vytochka-v-metallicheskoy-detali.html</link>
-      <guid isPermaLink="true">https://ironex.tech/blog/vytochka-v-metallicheskoy-detali.html</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0300</pubDate>
-      <category>Технологии</category>
-      <description>Для чего делают выточки в металлических деталях, как выбирают инструмент и контролируют результат. Геометрия, требования чертежа и ошибки обработки.</description>
     </item>
   </channel>
 </rss>
